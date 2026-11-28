@@ -141,6 +141,90 @@
       ]
     },
     {
+      "nome": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "ativo": true,
+      "preco_maximo": 900,
+      "preco_minimo": 350,
+      "termos": [
+        "placa mae|placa-mae|motherboard",
+        "b650|b850|b840|a620",
+        "am5"
+      ],
+      "excluir": [
+        "pc gamer",
+        "computador",
+        "notebook",
+        "kit"
+      ]
+    },
+    {
+      "nome": "Fonte 650W+ 80 Plus",
+      "ativo": true,
+      "preco_maximo": 400,
+      "preco_minimo": 180,
+      "termos": [
+        "fonte",
+        "650w|700w|750w|650 w|750 w",
+        "80 plus|80plus"
+      ],
+      "excluir": [
+        "pc gamer",
+        "computador",
+        "notebook",
+        "carregador"
+      ]
+    },
+    {
+      "nome": "Gabinete (para o PC novo)",
+      "ativo": true,
+      "preco_maximo": 200,
+      "preco_minimo": 80,
+      "termos": [
+        "gabinete"
+      ],
+      "excluir": [
+        "pc gamer",
+        "computador",
+        "fonte inclusa",
+        "com fonte"
+      ]
+    },
+    {
+      "nome": "Ryzen 7 5700X / 5700X3D (opção AM4)",
+      "ativo": true,
+      "preco_maximo": 900,
+      "preco_minimo": 400,
+      "termos": [
+        "ryzen",
+        "5700x"
+      ],
+      "excluir": [
+        "pc gamer",
+        "computador",
+        "notebook",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "Kit upgrade Ryzen 7 5700X + placa AM4 (opção AM4)",
+      "ativo": true,
+      "preco_maximo": 1500,
+      "preco_minimo": 700,
+      "termos": [
+        "kit",
+        "5700x",
+        "b550|b450|a520|placa"
+      ],
+      "excluir": [
+        "16gb",
+        "32gb",
+        "8gb",
+        "pc gamer",
+        "computador",
+        "notebook"
+      ]
+    },
+    {
       "nome": "SSD NVMe 1TB",
       "ativo": true,
       "preco_maximo": 800,
