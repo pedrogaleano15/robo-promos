@@ -357,6 +357,26 @@
         "live|ao vivo|aovivo|youtube.com/live|twitch.tv"
       ],
       "excluir": []
+    },
+    {
+      "nome": "Almofada de assento viscoelástica (para a cadeira)",
+      "ativo": true,
+      "preco_maximo": 120,
+      "preco_minimo": 30,
+      "termos": [
+        "almofada",
+        "assento|cadeira|coccix|ortopedica",
+        "viscoelastica|memory|memoria|nasa|espuma"
+      ],
+      "excluir": [
+        "pet",
+        "cachorro",
+        "gato",
+        "sofa",
+        "decorativa",
+        "capa de almofada",
+        "travesseiro"
+      ]
     }
   ]
 }
