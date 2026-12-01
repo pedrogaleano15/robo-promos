@@ -1,12 +1,12 @@
 {
   "pichauofertas": 55755,
   "ofertaskabum": 9222,
-  "pelandobr": 103862,
+  "pelandobr": 103863,
   "cupons_desconto": 84975,
   "MerOliveira": 78675,
-  "_atualizado": "2026-12-01T13:06:24+00:00",
+  "_atualizado": "2026-12-01T13:07:22+00:00",
   "terabyteshopoficial": 129988,
-  "OQMDVPROMO": 49739,
+  "OQMDVPROMO": 49740,
   "OQMDVCADEIRAS": 870,
   "TJGOFERTASs": 107385,
   "PROMOSGERAISTJ": 38560,
@@ -296,6 +296,19 @@
         "ref",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 114.0,
+      "t": 1796130434.938,
+      "w": [
+        "fone",
+        "fuxi",
+        "gamer",
+        "havit",
+        "headset",
+        "ouvido"
       ]
     }
   ]
