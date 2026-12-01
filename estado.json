@@ -3,9 +3,9 @@
   "ofertaskabum": 9222,
   "pelandobr": 103899,
   "cupons_desconto": 84982,
-  "MerOliveira": 78718,
-  "_atualizado": "2026-12-01T17:21:35+00:00",
-  "terabyteshopoficial": 130025,
+  "MerOliveira": 78719,
+  "_atualizado": "2026-12-01T17:22:30+00:00",
+  "terabyteshopoficial": 130027,
   "OQMDVPROMO": 49761,
   "OQMDVCADEIRAS": 870,
   "TJGOFERTASs": 107411,
@@ -13,7 +13,7 @@
   "kleitechpromos": 135562,
   "bizoi_ofertas": 375959,
   "gtOFERTAS": 195406,
-  "pcdofafapromo": 74243,
+  "pcdofafapromo": 74244,
   "promotop": 263317,
   "betechofertas": 61127,
   "marcustech": 29909,
@@ -811,6 +811,35 @@
         "rapida",
         "tune",
         "valor"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 139.99,
+      "t": 1796145735.304344,
+      "w": [
+        "abnt2",
+        "adquira",
+        "agora",
+        "black",
+        "blue",
+        "cyberweek",
+        "gamer",
+        "https",
+        "mecanico",
+        "outemu",
+        "partir",
+        "pcyes",
+        "preto",
+        "produto",
+        "rgb",
+        "shiyan",
+        "switch",
+        "teclado",
+        "terabyteshop",
+        "tpshbvbl",
+        "vulcan",
+        "www"
       ]
     }
   ]
