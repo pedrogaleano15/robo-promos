@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 55767,
+  "pichauofertas": 55768,
   "ofertaskabum": 9226,
   "pelandobr": 103936,
   "cupons_desconto": 84989,
   "MerOliveira": 78763,
-  "_atualizado": "2026-12-01T21:01:23+00:00",
+  "_atualizado": "2026-12-01T21:02:25+00:00",
   "terabyteshopoficial": 130181,
   "OQMDVPROMO": 49769,
   "OQMDVCADEIRAS": 871,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 38622,
   "kleitechpromos": 135631,
   "bizoi_ofertas": 376177,
-  "gtOFERTAS": 195483,
+  "gtOFERTAS": 195484,
   "pcdofafapromo": 74269,
   "promotop": 263332,
   "betechofertas": 61138,
@@ -1616,6 +1616,18 @@
         "ps4",
         "variam",
         "xbox"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 65.99,
+      "t": 1796158932.953816,
+      "w": [
+        "k120",
+        "logitech",
+        "preto",
+        "teclado",
+        "usb"
       ]
     }
   ]
