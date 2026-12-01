@@ -174,6 +174,64 @@ def analisar_mensagem(texto: str, produtos: list):
     return achados
 
 
+# ---------------------------------------------------------------- repetidas
+# A mesma oferta costuma ser postada em vários canais. Guardamos os avisos
+# recentes (produto, preço e palavras principais) e não repetimos se aparecer
+# de novo, com preço quase igual e texto parecido, dentro da janela de horas.
+JANELA_REPETIDAS_H = float(os.environ.get("JANELA_REPETIDAS_H", "12"))
+PALAVRAS_IGNORADAS = set("""de da do das dos e em para por com sem no na nos nas o a os as um uma r
+pix vista oferta promo promocao cupom frete gratis link aqui compre corre loja ate off desconto preco
+""".split())
+
+
+MARCAS = set("""msi asus gigabyte zotac palit pny galax inno3d colorful gainward sapphire powercolor xfx asrock
+biostar kingston adata xpg corsair crucial sandisk lexar netac teamgroup patriot rise superframe pcyes
+redragon logitech hyperx razer jbl sennheiser edifier philco multilaser aoc philips samsung lg dell acer
+husky deepcool thermaltake mancer gamdias montech lian nzxt sony microsoft xbox flexispot thunderx3 dt3
+elements fortrek keytime cougar attack shark machenike aula motospeed hoopson""".split())
+
+
+def marcas(texto: str):
+    return {w for w in re.findall(r"[a-z0-9]+", normalizar(texto)) if w in MARCAS}
+
+
+def palavras_chave(texto: str):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", normalizar(texto))
+            if w not in PALAVRAS_IGNORADAS and not w.isdigit()}
+
+
+class Repetidas:
+    def __init__(self, registros=None):
+        self.registros = list(registros or [])
+
+    def _limpar(self):
+        limite = datetime.now().timestamp() - JANELA_REPETIDAS_H * 3600
+        self.registros = [r for r in self.registros if r["t"] >= limite]
+
+    def ja_avisou(self, produto: dict, preco: float, trecho: str) -> bool:
+        self._limpar()
+        palavras = palavras_chave(trecho)
+        minhas_marcas = marcas(trecho)
+        for r in self.registros:
+            if r["p"] != produto["nome"]:
+                continue
+            if not produto.get("so_palavras") and abs(r["v"] - preco) > max(2.0, preco * 0.01):
+                continue
+            outras = set(r["w"])
+            marcas_outra = {w for w in outras if w in MARCAS}
+            if minhas_marcas and marcas_outra and not (minhas_marcas & marcas_outra):
+                continue  # mesmo preço, mas marcas diferentes: é outra oferta
+            uniao = palavras | outras
+            if not uniao or len(palavras & outras) / len(uniao) >= 0.3:
+                return True
+        return False
+
+    def registrar(self, produto: dict, preco: float, trecho: str):
+        self.registros.append({"p": produto["nome"], "v": round(preco, 2),
+                               "t": datetime.now().timestamp(),
+                               "w": sorted(palavras_chave(trecho))[:40]})
+
+
 # ---------------------------------------------------------------- avisos
 def agora():
     return datetime.now().strftime("%d/%m %H:%M:%S")
@@ -268,6 +326,11 @@ async def rodar():
 
     lista = Lista(ARQ_LISTA)
     vistos = Vistos(ARQ_DB)
+    arq_rep = PASTA / "repetidas.json"
+    repetidas = Repetidas(json.loads(arq_rep.read_text(encoding="utf-8")) if arq_rep.exists() else [])
+
+    def salvar_repetidas():
+        arq_rep.write_text(json.dumps(repetidas.registros, ensure_ascii=False), encoding="utf-8")
     cliente = TelegramClient(str(PASTA / "sessao_robo"), int(api_id), api_hash)
     await cliente.start()  # na 1ª vez pede seu telefone e o código do Telegram
 
@@ -335,6 +398,11 @@ async def rodar():
             chave = f"{msg.chat_id}:{msg.id}:{produto['nome']}"
             if vistos.ja_viu(chave):
                 continue
+            if repetidas.ja_avisou(produto, preco, trecho):
+                print(f"[{agora()}] repetida (já avisada por outro canal): {produto['nome']} em {canal_nome}")
+                continue
+            repetidas.registrar(produto, preco, trecho)
+            salvar_repetidas()
             print(f"[{agora()}] ACHOU: {produto['nome']} por R$ {preco:.2f} em {canal_nome}")
             await avisar(montar_aviso(produto, preco, trecho, canal_nome, link))
 

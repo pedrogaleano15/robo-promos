@@ -3,3 +3,4 @@
 *.session-journal
 vistos.db
 __pycache__/
+repetidas.json

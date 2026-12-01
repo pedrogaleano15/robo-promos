@@ -27,7 +27,7 @@ except ImportError:
     pass
 
 from promo_bot import (  # reaproveita as regras do robô
-    ARQ_LISTA, Lista, analisar_mensagem, avisar_por_bot, carregar_env, checar_bot, montar_aviso,
+    ARQ_LISTA, Lista, Repetidas, analisar_mensagem, avisar_por_bot, carregar_env, checar_bot, montar_aviso,
 )
 
 PASTA = Path(__file__).resolve().parent
@@ -80,6 +80,7 @@ def main():
         print("Mensagem de teste enviada!" if ok else "FALHA ao enviar teste: confira o secret CHAT_ID")
     lista = Lista(ARQ_LISTA)
     estado = carregar_estado()
+    repetidas = Repetidas(estado.get("_enviados", []))
     avisos = 0
     falhas = []
 
@@ -109,15 +110,20 @@ def main():
                               if not p.get("so_canais") or canal in p["so_canais"]]
             for produto, preco, trecho in analisar_mensagem(texto, produtos_canal):
                 link = f"https://t.me/{canal}/{pid}"
+                if repetidas.ja_avisou(produto, preco, trecho):
+                    print(f"  REPETIDA (já avisada por outro canal): {produto['nome']} ({link})")
+                    continue
                 print(f"  ACHOU: {produto['nome']}" + ("" if produto.get("so_palavras") else f" por R$ {preco:.2f}") + f" ({link})")
                 if bot_ok and avisar_por_bot(montar_aviso(produto, preco, trecho, canal, link)):
                     avisos += 1
+                    repetidas.registrar(produto, preco, trecho)
                 else:
                     falhas.append(link)
                     falhas_canal.append(pid)
         # Se algum aviso falhou, volta o marcador para tentar de novo na próxima execução.
         estado[canal] = (min(falhas_canal) - 1) if falhas_canal else max(ultimo, maior)
 
+    estado["_enviados"] = repetidas.registros
     estado["_atualizado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     ARQ_ESTADO.write_text(json.dumps(estado, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Concluído. {avisos} aviso(s) enviado(s).")
