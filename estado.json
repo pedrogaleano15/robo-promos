@@ -4,15 +4,15 @@
   "pelandobr": 103934,
   "cupons_desconto": 84989,
   "MerOliveira": 78763,
-  "_atualizado": "2026-12-01T20:53:28+00:00",
+  "_atualizado": "2026-12-01T20:54:32+00:00",
   "terabyteshopoficial": 130180,
   "OQMDVPROMO": 49769,
   "OQMDVCADEIRAS": 871,
   "TJGOFERTASs": 107435,
   "PROMOSGERAISTJ": 38621,
-  "kleitechpromos": 135627,
-  "bizoi_ofertas": 376175,
-  "gtOFERTAS": 195480,
+  "kleitechpromos": 135628,
+  "bizoi_ofertas": 376177,
+  "gtOFERTAS": 195482,
   "pcdofafapromo": 74268,
   "promotop": 263332,
   "betechofertas": 61138,
@@ -1590,6 +1590,32 @@
         "removivel",
         "signature",
         "valor"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 119.99,
+      "t": 1796158464.356051,
+      "w": [
+        "4lguwhg",
+        "53mm",
+        "5mm",
+        "amzn",
+        "anuncio",
+        "cartao",
+        "compativel",
+        "conector",
+        "estoque",
+        "gamer",
+        "h2002d",
+        "havit",
+        "headset",
+        "https",
+        "microfone",
+        "one",
+        "ps4",
+        "variam",
+        "xbox"
       ]
     }
   ]
