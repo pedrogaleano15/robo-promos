@@ -4,21 +4,21 @@
   "pelandobr": 103872,
   "cupons_desconto": 84976,
   "MerOliveira": 78693,
-  "_atualizado": "2026-12-01T14:25:23+00:00",
+  "_atualizado": "2026-12-01T14:26:39+00:00",
   "terabyteshopoficial": 129995,
   "OQMDVPROMO": 49749,
   "OQMDVCADEIRAS": 870,
   "TJGOFERTASs": 107396,
   "PROMOSGERAISTJ": 38566,
-  "kleitechpromos": 135512,
+  "kleitechpromos": 135513,
   "bizoi_ofertas": 375841,
-  "gtOFERTAS": 195351,
+  "gtOFERTAS": 195352,
   "pcdofafapromo": 74227,
   "promotop": 263306,
-  "betechofertas": 61118,
+  "betechofertas": 61119,
   "marcustech": 29906,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107248,
+  "ofertasbenevides": 107249,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -430,6 +430,29 @@
         "ouvido",
         "ruido",
         "samsung"
+      ]
+    },
+    {
+      "p": "Suporte de TV (parede)",
+      "v": 89.0,
+      "t": 1796135191.467419,
+      "w": [
+        "3eb2fa",
+        "ajuste",
+        "articulado",
+        "c036p",
+        "eioferta",
+        "ergofirst",
+        "g16",
+        "gas",
+        "https",
+        "kabum",
+        "mesa",
+        "monitores",
+        "pistao",
+        "preto",
+        "suporte",
+        "vin"
       ]
     }
   ]
