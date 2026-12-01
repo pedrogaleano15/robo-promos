@@ -4,13 +4,13 @@
   "pelandobr": 103905,
   "cupons_desconto": 84982,
   "MerOliveira": 78724,
-  "_atualizado": "2026-12-01T17:55:28+00:00",
-  "terabyteshopoficial": 130052,
+  "_atualizado": "2026-12-01T17:56:30+00:00",
+  "terabyteshopoficial": 130054,
   "OQMDVPROMO": 49762,
   "OQMDVCADEIRAS": 871,
-  "TJGOFERTASs": 107415,
+  "TJGOFERTASs": 107416,
   "PROMOSGERAISTJ": 38581,
-  "kleitechpromos": 135577,
+  "kleitechpromos": 135578,
   "bizoi_ofertas": 375992,
   "gtOFERTAS": 195406,
   "pcdofafapromo": 74246,
@@ -18,7 +18,7 @@
   "betechofertas": 61129,
   "marcustech": 29909,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107271,
+  "ofertasbenevides": 107272,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -1022,6 +1022,34 @@
         "spectrum",
         "terabyte",
         "vin"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.0,
+      "t": 1796147783.14786,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "auricular",
+        "b0dhlblfxq",
+        "buds",
+        "fio",
+        "fone",
+        "https",
+        "intra",
+        "jbl",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "ouvido",
+        "produto",
+        "ptbr",
+        "ref",
+        "tag",
+        "wave",
+        "www"
       ]
     }
   ]
