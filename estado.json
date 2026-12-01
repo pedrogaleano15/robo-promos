@@ -4,7 +4,7 @@
   "pelandobr": 103933,
   "cupons_desconto": 84989,
   "MerOliveira": 78753,
-  "_atualizado": "2026-12-01T20:43:24+00:00",
+  "_atualizado": "2026-12-01T20:44:25+00:00",
   "terabyteshopoficial": 130180,
   "OQMDVPROMO": 49769,
   "OQMDVCADEIRAS": 871,
@@ -13,12 +13,12 @@
   "kleitechpromos": 135627,
   "bizoi_ofertas": 376154,
   "gtOFERTAS": 195476,
-  "pcdofafapromo": 74267,
+  "pcdofafapromo": 74268,
   "promotop": 263332,
   "betechofertas": 61137,
   "marcustech": 29914,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107287,
+  "ofertasbenevides": 107288,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -1552,6 +1552,44 @@
         "tgt",
         "valor",
         "vermelho"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 146.14,
+      "t": 1796157862.120762,
+      "w": [
+        "100m2",
+        "2p7rgcj",
+        "40mm",
+        "adm",
+        "alerta",
+        "boom",
+        "bot",
+        "compativel",
+        "conferiu",
+        "consoles",
+        "criar",
+        "descontos",
+        "driver",
+        "fafapromobot",
+        "fio",
+        "fone",
+        "gamer",
+        "geovani",
+        "https",
+        "jbl",
+        "manualmente",
+        "meli",
+        "microfone",
+        "nosso",
+        "ouvido",
+        "preto",
+        "quantum",
+        "quantumsound",
+        "removivel",
+        "signature",
+        "valor"
       ]
     }
   ]
