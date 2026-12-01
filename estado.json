@@ -4,13 +4,13 @@
   "pelandobr": 103955,
   "cupons_desconto": 84993,
   "MerOliveira": 78779,
-  "_atualizado": "2026-12-01T22:59:21+00:00",
+  "_atualizado": "2026-12-01T23:00:31+00:00",
   "terabyteshopoficial": 130190,
   "OQMDVPROMO": 49773,
   "OQMDVCADEIRAS": 871,
   "TJGOFERTASs": 107457,
   "PROMOSGERAISTJ": 38640,
-  "kleitechpromos": 135670,
+  "kleitechpromos": 135671,
   "bizoi_ofertas": 376261,
   "gtOFERTAS": 195515,
   "pcdofafapromo": 74276,
@@ -1656,6 +1656,32 @@
         "usb",
         "variam",
         "wireless"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 129.99,
+      "t": 1796166027.475521,
+      "w": [
+        "akyra",
+        "atx",
+        "e5505e",
+        "eioferta",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "mab2fakyra",
+        "mid",
+        "ninja",
+        "preto",
+        "produto",
+        "temperado",
+        "terabyte",
+        "tower",
+        "vidro",
+        "vin"
       ]
     }
   ]
