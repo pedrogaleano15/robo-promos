@@ -1,18 +1,18 @@
 {
   "pichauofertas": 55764,
   "ofertaskabum": 9224,
-  "pelandobr": 103914,
+  "pelandobr": 103915,
   "cupons_desconto": 84985,
   "MerOliveira": 78731,
-  "_atualizado": "2026-12-01T18:54:30+00:00",
+  "_atualizado": "2026-12-01T18:55:25+00:00",
   "terabyteshopoficial": 130110,
   "OQMDVPROMO": 49766,
   "OQMDVCADEIRAS": 871,
   "TJGOFERTASs": 107421,
-  "PROMOSGERAISTJ": 38592,
+  "PROMOSGERAISTJ": 38593,
   "kleitechpromos": 135595,
   "bizoi_ofertas": 376040,
-  "gtOFERTAS": 195423,
+  "gtOFERTAS": 195424,
   "pcdofafapromo": 74254,
   "promotop": 263324,
   "betechofertas": 61132,
@@ -1241,6 +1241,24 @@
         "terabyteshop",
         "usb",
         "www"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 130.31,
+      "t": 1796151321.757938,
+      "w": [
+        "completo",
+        "gamer",
+        "hub",
+        "kit",
+        "mobilador",
+        "mouse",
+        "pad",
+        "rgb",
+        "teclado",
+        "tipo",
+        "tripe"
       ]
     }
   ]
