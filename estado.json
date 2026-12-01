@@ -4,8 +4,8 @@
   "pelandobr": 103895,
   "cupons_desconto": 84982,
   "MerOliveira": 78714,
-  "_atualizado": "2026-12-01T16:52:33+00:00",
-  "terabyteshopoficial": 130006,
+  "_atualizado": "2026-12-01T16:53:30+00:00",
+  "terabyteshopoficial": 130008,
   "OQMDVPROMO": 49761,
   "OQMDVCADEIRAS": 870,
   "TJGOFERTASs": 107410,
@@ -674,6 +674,24 @@
         "resgate",
         "shopee",
         "todos"
+      ]
+    },
+    {
+      "p": "Suporte de TV (parede)",
+      "v": 82.99,
+      "t": 1796143995.61671,
+      "w": [
+        "articulado",
+        "https",
+        "mesa",
+        "monitores",
+        "pol",
+        "preto",
+        "produto",
+        "suporte",
+        "terabyteshop",
+        "www",
+        "xtrike"
       ]
     }
   ]
