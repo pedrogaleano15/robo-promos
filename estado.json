@@ -1,11 +1,11 @@
 {
   "pichauofertas": 55761,
   "ofertaskabum": 9222,
-  "pelandobr": 103899,
+  "pelandobr": 103900,
   "cupons_desconto": 84982,
-  "MerOliveira": 78719,
-  "_atualizado": "2026-12-01T17:24:31+00:00",
-  "terabyteshopoficial": 130027,
+  "MerOliveira": 78720,
+  "_atualizado": "2026-12-01T17:25:54+00:00",
+  "terabyteshopoficial": 130029,
   "OQMDVPROMO": 49761,
   "OQMDVCADEIRAS": 870,
   "TJGOFERTASs": 107411,
@@ -14,11 +14,11 @@
   "bizoi_ofertas": 375959,
   "gtOFERTAS": 195406,
   "pcdofafapromo": 74244,
-  "promotop": 263317,
-  "betechofertas": 61127,
+  "promotop": 263318,
+  "betechofertas": 61128,
   "marcustech": 29909,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107267,
+  "ofertasbenevides": 107268,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -840,6 +840,57 @@
         "tpshbvbl",
         "vulcan",
         "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 699.99,
+      "t": 1796145939.098353,
+      "w": [
+        "adquira",
+        "agora",
+        "am5",
+        "amd",
+        "b650",
+        "b650m",
+        "chipset",
+        "cyberweek",
+        "ddr5",
+        "https",
+        "ice",
+        "mae",
+        "matx",
+        "maxsun",
+        "partir",
+        "placa",
+        "produto",
+        "terabyteshop",
+        "terminator",
+        "wifi",
+        "www"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 121.46,
+      "t": 1796145951.277817,
+      "w": [
+        "amzlink",
+        "az0kwxrwsvcvk",
+        "blue",
+        "ghost",
+        "https",
+        "kuromori",
+        "led",
+        "limitadas",
+        "mecanico",
+        "ofertas",
+        "pcyes",
+        "ptkmwg60bl",
+        "rainbow",
+        "switch",
+        "teclado",
+        "white"
       ]
     }
   ]
