@@ -4,7 +4,7 @@
   "pelandobr": 103955,
   "cupons_desconto": 84993,
   "MerOliveira": 78779,
-  "_atualizado": "2026-12-01T22:55:27+00:00",
+  "_atualizado": "2026-12-01T22:56:36+00:00",
   "terabyteshopoficial": 130190,
   "OQMDVPROMO": 49773,
   "OQMDVCADEIRAS": 871,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 38640,
   "kleitechpromos": 135669,
   "bizoi_ofertas": 376261,
-  "gtOFERTAS": 195514,
+  "gtOFERTAS": 195515,
   "pcdofafapromo": 74276,
   "promotop": 263332,
   "betechofertas": 61144,
@@ -1628,6 +1628,34 @@
         "preto",
         "teclado",
         "usb"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 98.99,
+      "t": 1796165790.759918,
+      "w": [
+        "3l1e7aa",
+        "4jfjv6i",
+        "amzn",
+        "anuncio",
+        "bateria",
+        "design",
+        "digitacao",
+        "dongle",
+        "elegante",
+        "estoque",
+        "fio",
+        "https",
+        "layout",
+        "meses",
+        "precisa",
+        "preto",
+        "silenciosa",
+        "teclado",
+        "usb",
+        "variam",
+        "wireless"
       ]
     }
   ]
