@@ -4,12 +4,12 @@
   "pelandobr": 103921,
   "cupons_desconto": 84986,
   "MerOliveira": 78735,
-  "_atualizado": "2026-12-01T19:31:26+00:00",
-  "terabyteshopoficial": 130144,
+  "_atualizado": "2026-12-01T19:32:28+00:00",
+  "terabyteshopoficial": 130147,
   "OQMDVPROMO": 49766,
   "OQMDVCADEIRAS": 871,
   "TJGOFERTASs": 107425,
-  "PROMOSGERAISTJ": 38602,
+  "PROMOSGERAISTJ": 38603,
   "kleitechpromos": 135607,
   "bizoi_ofertas": 376072,
   "gtOFERTAS": 195449,
@@ -1404,6 +1404,31 @@
         "terabyteshop",
         "virtual",
         "wireless",
+        "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 149.99,
+      "t": 1796153534.918156,
+      "w": [
+        "40mm",
+        "adquira",
+        "agora",
+        "aurora",
+        "cyberweek",
+        "drivers",
+        "gamer",
+        "h376br",
+        "headset",
+        "https",
+        "partir",
+        "preto",
+        "produto",
+        "redragon",
+        "surround",
+        "terabyteshop",
+        "usb",
         "www"
       ]
     }
