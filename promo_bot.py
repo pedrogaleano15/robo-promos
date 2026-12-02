@@ -92,11 +92,24 @@ RE_PRECO = re.compile(
 )
 
 
+# Valores que não são o preço do produto: cupom, desconto, cashback, frete,
+# parcela ("10x de R$ 99"), economia etc.
+RE_ANTES_NAO_PRECO = re.compile(
+    r"(cupo[mn]s? de|desconto de|cashback de|economi[az]e?|economia de|frete( gratis)?( acima de| a partir de)?|"
+    r"parcelas? de|\d+\s*x\s*(de)?|ganhe|bonus de|off de|minimo de|acima de)\s*[:\-]?\s*$"
+)
+RE_DEPOIS_NAO_PRECO = re.compile(r"^\s*(off|de desconto|de cashback|de volta|em cupom|na primeira)")
+
+
 def extrair_precos(texto_norm: str):
     precos = []
-    for bruto in RE_PRECO.findall(texto_norm):
+    for m in RE_PRECO.finditer(texto_norm):
+        antes = texto_norm[max(0, m.start() - 30):m.start()]
+        depois = texto_norm[m.end():m.end() + 20]
+        if RE_ANTES_NAO_PRECO.search(antes) or RE_DEPOIS_NAO_PRECO.match(depois):
+            continue
         try:
-            valor = float(bruto.replace(".", "").replace(",", "."))
+            valor = float(m.group(1).replace(".", "").replace(",", "."))
         except ValueError:
             continue
         if valor >= 1:

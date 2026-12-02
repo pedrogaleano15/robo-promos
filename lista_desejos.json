@@ -37,7 +37,8 @@
       "ativo": true,
       "preco_maximo": 300,
       "termos": [
-        "monitor"
+        "monitor",
+        "21,5|21.5|22\"|22 pol|22 |23\"|23 pol|23,8|23.8|24\"|24 pol|24 |24pol"
       ],
       "excluir": [
         "suporte",
@@ -46,8 +47,17 @@
         "bebe",
         "cardiaco",
         "pressao",
-        "notebook"
-      ]
+        "notebook",
+        "27\"",
+        "27 pol",
+        "32\"",
+        "32 pol",
+        "34\"",
+        "34 pol",
+        "ultrawide",
+        "49\""
+      ],
+      "preco_minimo": 180
     },
     {
       "nome": "Teclado",
