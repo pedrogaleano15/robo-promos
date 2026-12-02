@@ -4,13 +4,13 @@
   "pelandobr": 104056,
   "cupons_desconto": 85007,
   "MerOliveira": 79012,
-  "_atualizado": "2026-12-02T18:39:27+00:00",
+  "_atualizado": "2026-12-02T18:40:37+00:00",
   "terabyteshopoficial": 130239,
   "OQMDVPROMO": 49908,
   "OQMDVCADEIRAS": 875,
-  "TJGOFERTASs": 107645,
-  "PROMOSGERAISTJ": 38748,
-  "kleitechpromos": 136001,
+  "TJGOFERTASs": 107646,
+  "PROMOSGERAISTJ": 38749,
+  "kleitechpromos": 136003,
   "bizoi_ofertas": 376650,
   "gtOFERTAS": 195684,
   "pcdofafapromo": 74369,
@@ -18,7 +18,7 @@
   "betechofertas": 61168,
   "marcustech": 29931,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107547,
+  "ofertasbenevides": 107549,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -1045,6 +1045,27 @@
         "shopee",
         "switch",
         "teclado"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 331.55,
+      "t": 1796236829.07208,
+      "w": [
+        "60td9zvemb",
+        "70d3d3sc0nt0",
+        "750w",
+        "bkcbr",
+        "cabo",
+        "fonte",
+        "gold",
+        "https",
+        "kyber",
+        "kyber750g",
+        "plus",
+        "preto",
+        "shopee",
+        "xpg"
       ]
     }
   ]
