@@ -4,13 +4,13 @@
   "pelandobr": 104107,
   "cupons_desconto": 85016,
   "MerOliveira": 79091,
-  "_atualizado": "2026-12-02T23:50:24+00:00",
+  "_atualizado": "2026-12-02T23:51:26+00:00",
   "terabyteshopoficial": 130257,
   "OQMDVPROMO": 49929,
   "OQMDVCADEIRAS": 877,
   "TJGOFERTASs": 107698,
   "PROMOSGERAISTJ": 38779,
-  "kleitechpromos": 136096,
+  "kleitechpromos": 136097,
   "bizoi_ofertas": 376729,
   "gtOFERTAS": 195757,
   "pcdofafapromo": 74399,
@@ -1413,6 +1413,33 @@
         "mae",
         "matx",
         "placa"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 121.0,
+      "t": 1796255479.449833,
+      "w": [
+        "120mm",
+        "5auwvqzwji",
+        "907dixfwsp",
+        "a60",
+        "air",
+        "amd",
+        "argb",
+        "branco",
+        "cooler",
+        "cupons",
+        "desta",
+        "https",
+        "intel",
+        "mach1",
+        "pagina",
+        "produto",
+        "resgate",
+        "shopee",
+        "todos",
+        "typhoon"
       ]
     }
   ]
