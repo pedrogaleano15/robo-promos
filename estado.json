@@ -4,21 +4,21 @@
   "pelandobr": 104100,
   "cupons_desconto": 85016,
   "MerOliveira": 79061,
-  "_atualizado": "2026-12-02T23:09:21+00:00",
+  "_atualizado": "2026-12-02T23:10:33+00:00",
   "terabyteshopoficial": 130255,
-  "OQMDVPROMO": 49921,
+  "OQMDVPROMO": 49924,
   "OQMDVCADEIRAS": 876,
-  "TJGOFERTASs": 107688,
+  "TJGOFERTASs": 107689,
   "PROMOSGERAISTJ": 38774,
-  "kleitechpromos": 136080,
+  "kleitechpromos": 136082,
   "bizoi_ofertas": 376705,
   "gtOFERTAS": 195753,
-  "pcdofafapromo": 74393,
+  "pcdofafapromo": 74394,
   "promotop": 263403,
   "betechofertas": 61182,
   "marcustech": 29934,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107582,
+  "ofertasbenevides": 107583,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -1403,6 +1403,28 @@
         "todos",
         "tuf",
         "vg279qm5f"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 100.0,
+      "t": 1796253022.49006,
+      "w": [
+        "250hz",
+        "5ms",
+        "ajustavel",
+        "altura",
+        "asus",
+        "curvo",
+        "fast",
+        "freesync",
+        "gamer",
+        "integrado",
+        "monitor",
+        "premium",
+        "som",
+        "tuf",
+        "wqhd"
       ]
     }
   ]
