@@ -1,24 +1,24 @@
 {
-  "pichauofertas": 55786,
+  "pichauofertas": 55787,
   "ofertaskabum": 9231,
-  "pelandobr": 104022,
+  "pelandobr": 104023,
   "cupons_desconto": 85003,
-  "MerOliveira": 78956,
-  "_atualizado": "2026-12-02T15:06:30+00:00",
+  "MerOliveira": 78957,
+  "_atualizado": "2026-12-02T15:07:43+00:00",
   "terabyteshopoficial": 130224,
   "OQMDVPROMO": 49881,
   "OQMDVCADEIRAS": 874,
-  "TJGOFERTASs": 107599,
+  "TJGOFERTASs": 107602,
   "PROMOSGERAISTJ": 38723,
-  "kleitechpromos": 135909,
-  "bizoi_ofertas": 376527,
-  "gtOFERTAS": 195636,
+  "kleitechpromos": 135910,
+  "bizoi_ofertas": 376530,
+  "gtOFERTAS": 195637,
   "pcdofafapromo": 74350,
   "promotop": 263365,
   "betechofertas": 61158,
   "marcustech": 29931,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107493,
+  "ofertasbenevides": 107494,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -1021,6 +1021,25 @@
         "ultraconfortaveis",
         "v20i",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 169.99,
+      "t": 1796224045.882464,
+      "w": [
+        "a275",
+        "aigo",
+        "fans",
+        "gabinete",
+        "gamer",
+        "lateral",
+        "luna",
+        "mini",
+        "preto",
+        "rainbow",
+        "tower",
+        "vidro"
       ]
     }
   ]
