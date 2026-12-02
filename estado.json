@@ -1,24 +1,24 @@
 {
-  "pichauofertas": 55796,
+  "pichauofertas": 55797,
   "ofertaskabum": 9235,
   "pelandobr": 104080,
   "cupons_desconto": 85013,
   "MerOliveira": 79041,
-  "_atualizado": "2026-12-02T21:03:21+00:00",
+  "_atualizado": "2026-12-02T21:04:25+00:00",
   "terabyteshopoficial": 130249,
   "OQMDVPROMO": 49920,
   "OQMDVCADEIRAS": 875,
-  "TJGOFERTASs": 107672,
+  "TJGOFERTASs": 107673,
   "PROMOSGERAISTJ": 38768,
-  "kleitechpromos": 136046,
+  "kleitechpromos": 136047,
   "bizoi_ofertas": 376676,
   "gtOFERTAS": 195718,
-  "pcdofafapromo": 74382,
+  "pcdofafapromo": 74383,
   "promotop": 263400,
   "betechofertas": 61175,
   "marcustech": 29934,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107574,
+  "ofertasbenevides": 107575,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -1304,6 +1304,36 @@
         "pro",
         "tech",
         "valor"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 91.0,
+      "t": 1796245465.586225,
+      "w": [
+        "120mm",
+        "7vhvwumxpx",
+        "air",
+        "aliexpress",
+        "amd",
+        "argb",
+        "b40",
+        "benevidespromobot",
+        "boreal",
+        "bot",
+        "cooler",
+        "descontos",
+        "dig",
+        "digital",
+        "https",
+        "intel",
+        "mach1",
+        "ofertas",
+        "ofertasbenevides",
+        "preto",
+        "shopee",
+        "telegram",
+        "ult1m0d0d14"
       ]
     }
   ]
