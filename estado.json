@@ -4,7 +4,7 @@
   "pelandobr": 104002,
   "cupons_desconto": 84999,
   "MerOliveira": 78899,
-  "_atualizado": "2026-12-02T12:49:25+00:00",
+  "_atualizado": "2026-12-02T12:50:27+00:00",
   "terabyteshopoficial": 130212,
   "OQMDVPROMO": 49864,
   "OQMDVCADEIRAS": 872,
@@ -12,13 +12,13 @@
   "PROMOSGERAISTJ": 38709,
   "kleitechpromos": 135863,
   "bizoi_ofertas": 376419,
-  "gtOFERTAS": 195590,
-  "pcdofafapromo": 74333,
+  "gtOFERTAS": 195591,
+  "pcdofafapromo": 74334,
   "promotop": 263354,
   "betechofertas": 61151,
   "marcustech": 29929,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107464,
+  "ofertasbenevides": 107466,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -843,6 +843,33 @@
         "tjgofertass",
         "tower",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 160.0,
+      "t": 1796215827.291596,
+      "w": [
+        "40n0c4rr1nh0",
+        "6q2h186ie0",
+        "aliexpress",
+        "benevidespromobot",
+        "bluecase",
+        "bot",
+        "descontos",
+        "gabinete",
+        "gamer",
+        "https",
+        "lateral",
+        "mini",
+        "ofertas",
+        "ofertasbenevides",
+        "preto",
+        "shopee",
+        "telegram",
+        "tokyo",
+        "tower",
+        "vidro"
       ]
     }
   ]
