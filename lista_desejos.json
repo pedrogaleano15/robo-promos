@@ -225,6 +225,191 @@
       ]
     },
     {
+      "nome": "RX 9060 XT 16GB (alternativa à 5060)",
+      "ativo": true,
+      "preco_maximo": 2800,
+      "preco_minimo": 1500,
+      "termos": [
+        "9060 xt|9060xt",
+        "16gb|16 gb"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit "
+      ]
+    },
+    {
+      "nome": "RX 9060 XT 8GB (alternativa mais barata)",
+      "ativo": true,
+      "preco_maximo": 2200,
+      "preco_minimo": 1200,
+      "termos": [
+        "9060 xt|9060xt",
+        "8gb|8 gb"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit ",
+        "16gb",
+        "16 gb"
+      ]
+    },
+    {
+      "nome": "RTX 5060 Ti 16GB",
+      "ativo": true,
+      "preco_maximo": 3800,
+      "preco_minimo": 2000,
+      "termos": [
+        "5060 ti|5060ti",
+        "16gb|16 gb"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit "
+      ]
+    },
+    {
+      "nome": "RTX 5060 Ti 8GB",
+      "ativo": true,
+      "preco_maximo": 2900,
+      "preco_minimo": 1600,
+      "termos": [
+        "5060 ti|5060ti",
+        "8gb|8 gb"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit ",
+        "16gb",
+        "16 gb"
+      ]
+    },
+    {
+      "nome": "Ryzen 5 7600X",
+      "ativo": true,
+      "preco_maximo": 950,
+      "preco_minimo": 500,
+      "termos": [
+        "ryzen",
+        "7600x"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit ",
+        "x3d",
+        "rx 7600"
+      ]
+    },
+    {
+      "nome": "Ryzen 5 8400F (opção barata)",
+      "ativo": true,
+      "preco_maximo": 650,
+      "preco_minimo": 300,
+      "termos": [
+        "ryzen",
+        "8400f"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit "
+      ]
+    },
+    {
+      "nome": "Ryzen 5 8600G",
+      "ativo": true,
+      "preco_maximo": 850,
+      "preco_minimo": 400,
+      "termos": [
+        "ryzen",
+        "8600g"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit "
+      ]
+    },
+    {
+      "nome": "Ryzen 7 7700 / 7700X / 9700X",
+      "ativo": true,
+      "preco_maximo": 1400,
+      "preco_minimo": 700,
+      "termos": [
+        "ryzen",
+        "7700|9700x"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit ",
+        "rx 7700",
+        "x3d"
+      ]
+    },
+    {
+      "nome": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
+      "ativo": true,
+      "preco_maximo": 1800,
+      "preco_minimo": 900,
+      "termos": [
+        "ryzen",
+        "7800x3d|7600x3d"
+      ],
+      "excluir": [
+        "notebook",
+        "pc gamer",
+        "computador",
+        "desktop",
+        "kit upgrade",
+        "kit "
+      ]
+    },
+    {
+      "nome": "Air cooler para processador",
+      "ativo": true,
+      "preco_maximo": 160,
+      "preco_minimo": 60,
+      "termos": [
+        "ak400|ag400|ak500|ag620|ak620|assassin|phantom spirit|se-224|se 224|hyper 212|air cooler"
+      ],
+      "excluir": [
+        "water",
+        "notebook",
+        "pc gamer",
+        "computador"
+      ]
+    },
+    {
       "nome": "SSD NVMe 1TB",
       "ativo": true,
       "preco_maximo": 800,
