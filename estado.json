@@ -4,18 +4,18 @@
   "pelandobr": 104014,
   "cupons_desconto": 84999,
   "MerOliveira": 78930,
-  "_atualizado": "2026-12-02T14:04:35+00:00",
+  "_atualizado": "2026-12-02T14:05:43+00:00",
   "terabyteshopoficial": 130219,
   "OQMDVPROMO": 49877,
   "OQMDVCADEIRAS": 874,
   "TJGOFERTASs": 107591,
   "PROMOSGERAISTJ": 38720,
   "kleitechpromos": 135895,
-  "bizoi_ofertas": 376469,
+  "bizoi_ofertas": 376470,
   "gtOFERTAS": 195619,
   "pcdofafapromo": 74344,
   "promotop": 263363,
-  "betechofertas": 61154,
+  "betechofertas": 61155,
   "marcustech": 29931,
   "marcustechofertas": 1072,
   "ofertasbenevides": 107485,
@@ -917,6 +917,27 @@
         "vidro",
         "white",
         "www"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 112.5,
+      "t": 1796220337.199395,
+      "w": [
+        "amzlink",
+        "az0zno0pfiway",
+        "combo",
+        "dell",
+        "fio",
+        "ghz",
+        "https",
+        "km3322w",
+        "limitadas",
+        "mouse",
+        "ofertas",
+        "receptor",
+        "teclado",
+        "usb"
       ]
     }
   ]
