@@ -1,11 +1,11 @@
 {
   "pichauofertas": 55781,
   "ofertaskabum": 9228,
-  "pelandobr": 103999,
+  "pelandobr": 104000,
   "cupons_desconto": 84996,
   "MerOliveira": 78891,
-  "_atualizado": "2026-12-02T12:30:33+00:00",
-  "terabyteshopoficial": 130210,
+  "_atualizado": "2026-12-02T12:31:24+00:00",
+  "terabyteshopoficial": 130211,
   "OQMDVPROMO": 49857,
   "OQMDVCADEIRAS": 872,
   "TJGOFERTASs": 107559,
@@ -14,7 +14,7 @@
   "bizoi_ofertas": 376406,
   "gtOFERTAS": 195580,
   "pcdofafapromo": 74329,
-  "promotop": 263352,
+  "promotop": 263353,
   "betechofertas": 61150,
   "marcustech": 29926,
   "marcustechofertas": 1072,
@@ -772,6 +772,28 @@
         "player",
         "rainbow",
         "teclado"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 345.99,
+      "t": 1796214672.762001,
+      "w": [
+        "750w",
+        "a750bn",
+        "ativo",
+        "bronze",
+        "fonte",
+        "https",
+        "mag",
+        "msi",
+        "pcie5",
+        "pfc",
+        "plus",
+        "preto",
+        "produto",
+        "terabyteshop",
+        "www"
       ]
     }
   ]
