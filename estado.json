@@ -1,24 +1,24 @@
 {
-  "pichauofertas": 55780,
+  "pichauofertas": 55781,
   "ofertaskabum": 9228,
   "pelandobr": 103997,
   "cupons_desconto": 84996,
-  "MerOliveira": 78870,
-  "_atualizado": "2026-12-02T12:16:27+00:00",
+  "MerOliveira": 78874,
+  "_atualizado": "2026-12-02T12:17:24+00:00",
   "terabyteshopoficial": 130209,
   "OQMDVPROMO": 49841,
   "OQMDVCADEIRAS": 872,
-  "TJGOFERTASs": 107542,
-  "PROMOSGERAISTJ": 38699,
-  "kleitechpromos": 135831,
+  "TJGOFERTASs": 107543,
+  "PROMOSGERAISTJ": 38700,
+  "kleitechpromos": 135833,
   "bizoi_ofertas": 376396,
   "gtOFERTAS": 195569,
   "pcdofafapromo": 74318,
-  "promotop": 263347,
+  "promotop": 263348,
   "betechofertas": 61149,
   "marcustech": 29926,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107430,
+  "ofertasbenevides": 107433,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -751,6 +751,27 @@
         "shopee",
         "valor",
         "vidro"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 89.99,
+      "t": 1796213831.495918,
+      "w": [
+        "200x180x3",
+        "40mm",
+        "4x1",
+        "abnt2",
+        "dpi",
+        "drivers",
+        "headset",
+        "kit",
+        "mancer",
+        "mouse",
+        "mousepad",
+        "player",
+        "rainbow",
+        "teclado"
       ]
     }
   ]
