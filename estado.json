@@ -1,15 +1,15 @@
 {
   "pichauofertas": 55778,
   "ofertaskabum": 9227,
-  "pelandobr": 103989,
+  "pelandobr": 103990,
   "cupons_desconto": 84996,
   "MerOliveira": 78865,
-  "_atualizado": "2026-12-02T11:30:32+00:00",
+  "_atualizado": "2026-12-02T11:31:30+00:00",
   "terabyteshopoficial": 130204,
   "OQMDVPROMO": 49828,
   "OQMDVCADEIRAS": 872,
   "TJGOFERTASs": 107527,
-  "PROMOSGERAISTJ": 38688,
+  "PROMOSGERAISTJ": 38689,
   "kleitechpromos": 135806,
   "bizoi_ofertas": 376348,
   "gtOFERTAS": 195555,
@@ -20,60 +20,6 @@
   "marcustechofertas": 1072,
   "ofertasbenevides": 107406,
   "_enviados": [
-    {
-      "p": "Teclado",
-      "v": 98.99,
-      "t": 1796165790.759918,
-      "w": [
-        "3l1e7aa",
-        "4jfjv6i",
-        "amzn",
-        "anuncio",
-        "bateria",
-        "design",
-        "digitacao",
-        "dongle",
-        "elegante",
-        "estoque",
-        "fio",
-        "https",
-        "layout",
-        "meses",
-        "precisa",
-        "preto",
-        "silenciosa",
-        "teclado",
-        "usb",
-        "variam",
-        "wireless"
-      ]
-    },
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 129.99,
-      "t": 1796166027.475521,
-      "w": [
-        "akyra",
-        "atx",
-        "e5505e",
-        "eioferta",
-        "fans",
-        "fonte",
-        "gabinete",
-        "gamer",
-        "https",
-        "mab2fakyra",
-        "mid",
-        "ninja",
-        "preto",
-        "produto",
-        "temperado",
-        "terabyte",
-        "tower",
-        "vidro",
-        "vin"
-      ]
-    },
     {
       "p": "Monitor provisório 21,5–24\"",
       "v": 100.0,
@@ -629,6 +575,29 @@
         "tws",
         "via",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 96.0,
+      "t": 1796211076.016754,
+      "w": [
+        "30h",
+        "33huz",
+        "acabar",
+        "amazon",
+        "anker",
+        "bass",
+        "bluetooth",
+        "essa",
+        "fone",
+        "https",
+        "ipx5",
+        "momento",
+        "p20i",
+        "pelando",
+        "pode",
+        "qualquer"
       ]
     }
   ]
