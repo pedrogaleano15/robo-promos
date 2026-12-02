@@ -4,7 +4,7 @@
   "pelandobr": 104089,
   "cupons_desconto": 85013,
   "MerOliveira": 79047,
-  "_atualizado": "2026-12-02T21:56:30+00:00",
+  "_atualizado": "2026-12-02T21:57:27+00:00",
   "terabyteshopoficial": 130251,
   "OQMDVPROMO": 49920,
   "OQMDVCADEIRAS": 875,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 38773,
   "kleitechpromos": 136060,
   "bizoi_ofertas": 376676,
-  "gtOFERTAS": 195733,
+  "gtOFERTAS": 195734,
   "pcdofafapromo": 74388,
   "promotop": 263401,
   "betechofertas": 61178,
@@ -1389,6 +1389,33 @@
         "tag",
         "www",
         "zeus"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 99.88,
+      "t": 1796248642.398456,
+      "w": [
+        "114xpw9jwa",
+        "1gkeaiozpl",
+        "anti",
+        "anuncio",
+        "blue",
+        "compacto",
+        "estoque",
+        "gamer",
+        "ghosting",
+        "https",
+        "mecanico",
+        "rainbow",
+        "resgate",
+        "rgb",
+        "shopee",
+        "switch",
+        "teclado",
+        "teclas",
+        "usb",
+        "variam"
       ]
     }
   ]
