@@ -4,13 +4,13 @@
   "pelandobr": 104071,
   "cupons_desconto": 85010,
   "MerOliveira": 79030,
-  "_atualizado": "2026-12-02T20:10:30+00:00",
+  "_atualizado": "2026-12-02T20:11:24+00:00",
   "terabyteshopoficial": 130245,
   "OQMDVPROMO": 49919,
   "OQMDVCADEIRAS": 875,
   "TJGOFERTASs": 107662,
   "PROMOSGERAISTJ": 38763,
-  "kleitechpromos": 136037,
+  "kleitechpromos": 136039,
   "bizoi_ofertas": 376676,
   "gtOFERTAS": 195704,
   "pcdofafapromo": 74375,
@@ -1210,6 +1210,25 @@
         "placa",
         "plus",
         "tuf"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 197.99,
+      "t": 1796242278.511117,
+      "w": [
+        "a03759",
+        "branco",
+        "eioferta",
+        "fio",
+        "h2002d",
+        "havit",
+        "headset",
+        "https",
+        "kabum",
+        "korujao",
+        "pro",
+        "vin"
       ]
     }
   ]
