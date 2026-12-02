@@ -4,13 +4,13 @@
   "pelandobr": 104026,
   "cupons_desconto": 85003,
   "MerOliveira": 78967,
-  "_atualizado": "2026-12-02T15:28:26+00:00",
+  "_atualizado": "2026-12-02T15:29:21+00:00",
   "terabyteshopoficial": 130225,
   "OQMDVPROMO": 49883,
   "OQMDVCADEIRAS": 874,
   "TJGOFERTASs": 107605,
   "PROMOSGERAISTJ": 38723,
-  "kleitechpromos": 135916,
+  "kleitechpromos": 135917,
   "bizoi_ofertas": 376552,
   "gtOFERTAS": 195643,
   "pcdofafapromo": 74354,
@@ -18,36 +18,8 @@
   "betechofertas": 61159,
   "marcustech": 29931,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107502,
+  "ofertasbenevides": 107504,
   "_enviados": [
-    {
-      "p": "Air cooler para processador",
-      "v": 91.0,
-      "t": 1796182044.844736,
-      "w": [
-        "120mm",
-        "5qa9kr2gep",
-        "air",
-        "amd",
-        "argb",
-        "b40",
-        "boreal",
-        "cooler",
-        "cupons",
-        "desta",
-        "dig",
-        "digital",
-        "https",
-        "intel",
-        "lpfow6zbl",
-        "mach1",
-        "pagina",
-        "preto",
-        "resgate",
-        "shopee",
-        "todos"
-      ]
-    },
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
       "v": 545.86,
@@ -862,6 +834,33 @@
         "suporte",
         "telegram",
         "todos"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 149.0,
+      "t": 1796225356.627262,
+      "w": [
+        "7fbqvzqpnu",
+        "7viqjgvrts",
+        "attack",
+        "branco",
+        "cheese",
+        "compacto",
+        "cupons",
+        "desta",
+        "gamer",
+        "https",
+        "m86",
+        "mecanico",
+        "pagina",
+        "resgate",
+        "rgb",
+        "shark",
+        "shopee",
+        "teclado",
+        "todos",
+        "white"
       ]
     }
   ]
