@@ -2,15 +2,15 @@
   "pichauofertas": 55791,
   "ofertaskabum": 9232,
   "pelandobr": 104051,
-  "cupons_desconto": 85006,
+  "cupons_desconto": 85007,
   "MerOliveira": 79007,
-  "_atualizado": "2026-12-02T18:10:29+00:00",
+  "_atualizado": "2026-12-02T18:11:27+00:00",
   "terabyteshopoficial": 130236,
   "OQMDVPROMO": 49907,
   "OQMDVCADEIRAS": 875,
   "TJGOFERTASs": 107638,
   "PROMOSGERAISTJ": 38741,
-  "kleitechpromos": 135989,
+  "kleitechpromos": 135992,
   "bizoi_ofertas": 376616,
   "gtOFERTAS": 195682,
   "pcdofafapromo": 74368,
@@ -18,7 +18,7 @@
   "betechofertas": 61167,
   "marcustech": 29931,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107545,
+  "ofertasbenevides": 107546,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -956,6 +956,73 @@
         "tws",
         "via",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 133.0,
+      "t": 1796235080.516243,
+      "w": [
+        "8pnkmqwq2v",
+        "aquario",
+        "atom",
+        "fans",
+        "gabinete",
+        "gamer",
+        "https",
+        "lateral",
+        "mini",
+        "pichau",
+        "shopee",
+        "su4c0mpr4150ff",
+        "tower",
+        "vidro"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 128.16,
+      "t": 1796235080.999711,
+      "w": [
+        "9pgirc7tdf",
+        "fans",
+        "gabinete",
+        "gamer",
+        "gladiator",
+        "https",
+        "lateral",
+        "mid",
+        "rainbow",
+        "shopee",
+        "su4c0mpr4150ff",
+        "tgt",
+        "tower",
+        "vidro"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 79.0,
+      "t": 1796235081.5644,
+      "w": [
+        "20xumh2xqh",
+        "abnt",
+        "ampliado",
+        "brown",
+        "gamer",
+        "hotswap",
+        "htg100ptma",
+        "https",
+        "huano",
+        "husky",
+        "mecanico",
+        "preto",
+        "prince",
+        "rgb",
+        "shopee",
+        "su4c0mpr4150ff",
+        "switch",
+        "teclado"
       ]
     }
   ]
