@@ -1,16 +1,16 @@
 {
   "pichauofertas": 55801,
   "ofertaskabum": 9237,
-  "pelandobr": 104102,
+  "pelandobr": 104103,
   "cupons_desconto": 85016,
-  "MerOliveira": 79080,
-  "_atualizado": "2026-12-02T23:24:24+00:00",
+  "MerOliveira": 79081,
+  "_atualizado": "2026-12-02T23:25:25+00:00",
   "terabyteshopoficial": 130256,
   "OQMDVPROMO": 49926,
   "OQMDVCADEIRAS": 877,
-  "TJGOFERTASs": 107690,
+  "TJGOFERTASs": 107691,
   "PROMOSGERAISTJ": 38776,
-  "kleitechpromos": 136088,
+  "kleitechpromos": 136089,
   "bizoi_ofertas": 376706,
   "gtOFERTAS": 195755,
   "pcdofafapromo": 74397,
@@ -18,7 +18,7 @@
   "betechofertas": 61182,
   "marcustech": 29934,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107589,
+  "ofertasbenevides": 107590,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -1451,6 +1451,24 @@
         "suporte",
         "todos",
         "zinnia"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 670.0,
+      "t": 1796253918.682199,
+      "w": [
+        "90mb1ki0",
+        "am5",
+        "asus",
+        "ayw",
+        "b650m",
+        "bluetooth",
+        "ddr5",
+        "m0eay0",
+        "mae",
+        "matx",
+        "placa"
       ]
     }
   ]
