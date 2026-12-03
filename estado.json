@@ -2,15 +2,15 @@
   "pichauofertas": 55810,
   "ofertaskabum": 9241,
   "pelandobr": 104146,
-  "cupons_desconto": 85019,
+  "cupons_desconto": 85022,
   "MerOliveira": 79163,
-  "_atualizado": "2026-12-03T12:40:27+00:00",
-  "terabyteshopoficial": 130269,
-  "OQMDVPROMO": 49969,
+  "_atualizado": "2026-12-03T12:41:29+00:00",
+  "terabyteshopoficial": 130270,
+  "OQMDVPROMO": 49973,
   "OQMDVCADEIRAS": 877,
-  "TJGOFERTASs": 107818,
+  "TJGOFERTASs": 107819,
   "PROMOSGERAISTJ": 38824,
-  "kleitechpromos": 136245,
+  "kleitechpromos": 136248,
   "bizoi_ofertas": 376796,
   "gtOFERTAS": 195791,
   "pcdofafapromo": 74426,
@@ -18,37 +18,8 @@
   "betechofertas": 61187,
   "marcustech": 29952,
   "marcustechofertas": 1074,
-  "ofertasbenevides": 107667,
+  "ofertasbenevides": 107670,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 152.99,
-      "t": 1796258473.343343,
-      "w": [
-        "ative",
-        "avisarmos",
-        "c142fopr0ohf",
-        "chegando",
-        "fans",
-        "fume",
-        "gabinete",
-        "gamer",
-        "glass",
-        "https",
-        "kabum",
-        "lateral",
-        "mode",
-        "notificacoes",
-        "preto",
-        "promoby",
-        "quando",
-        "rgb",
-        "rise",
-        "tem",
-        "ver",
-        "vidro"
-      ]
-    },
     {
       "p": "Teclado",
       "v": 69.99,
@@ -368,6 +339,27 @@
         "sera",
         "tjgofertass",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 335.0,
+      "t": 1796301678.1055,
+      "w": [
+        "2fmkwhh",
+        "750w",
+        "alimentacao",
+        "anuncio",
+        "cabo",
+        "casameli",
+        "fonte",
+        "gold",
+        "https",
+        "kyber",
+        "meli",
+        "plus",
+        "preto",
+        "xpg"
       ]
     }
   ]
