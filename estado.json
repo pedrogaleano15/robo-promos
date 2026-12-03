@@ -4,13 +4,13 @@
   "pelandobr": 104118,
   "cupons_desconto": 85019,
   "MerOliveira": 79122,
-  "_atualizado": "2026-12-03T02:34:25+00:00",
+  "_atualizado": "2026-12-03T02:35:29+00:00",
   "terabyteshopoficial": 130260,
   "OQMDVPROMO": 49942,
   "OQMDVCADEIRAS": 877,
   "TJGOFERTASs": 107763,
   "PROMOSGERAISTJ": 38785,
-  "kleitechpromos": 136183,
+  "kleitechpromos": 136184,
   "bizoi_ofertas": 376758,
   "gtOFERTAS": 195758,
   "pcdofafapromo": 74411,
@@ -1615,6 +1615,37 @@
         "ouvido",
         "quantum",
         "turquesa"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 99.99,
+      "t": 1796265325.809322,
+      "w": [
+        "50mm",
+        "9cf18a",
+        "bom",
+        "drivers",
+        "earpad",
+        "eioferta",
+        "falta",
+        "fuxi",
+        "gamer",
+        "havit",
+        "headset",
+        "https",
+        "melhor",
+        "que",
+        "rgb",
+        "superframe",
+        "tecido",
+        "terabyte",
+        "versao",
+        "vin",
+        "wd7wru",
+        "white",
+        "wind",
+        "wireless"
       ]
     }
   ]
