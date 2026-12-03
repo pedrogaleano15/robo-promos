@@ -1,24 +1,24 @@
 {
   "pichauofertas": 55822,
   "ofertaskabum": 9249,
-  "pelandobr": 104218,
+  "pelandobr": 104219,
   "cupons_desconto": 85033,
-  "MerOliveira": 79273,
-  "_atualizado": "2026-12-03T20:24:22+00:00",
+  "MerOliveira": 79274,
+  "_atualizado": "2026-12-03T20:25:37+00:00",
   "terabyteshopoficial": 130316,
   "OQMDVPROMO": 50018,
   "OQMDVCADEIRAS": 879,
   "TJGOFERTASs": 107880,
   "PROMOSGERAISTJ": 38884,
-  "kleitechpromos": 136397,
+  "kleitechpromos": 136398,
   "bizoi_ofertas": 377018,
   "gtOFERTAS": 195895,
   "pcdofafapromo": 74455,
   "promotop": 263457,
-  "betechofertas": 61210,
+  "betechofertas": 61211,
   "marcustech": 29957,
   "marcustechofertas": 1074,
-  "ofertasbenevides": 107752,
+  "ofertasbenevides": 107753,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -534,6 +534,31 @@
         "vidro",
         "vingar",
         "www"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 273.0,
+      "t": 1796329520.158693,
+      "w": [
+        "1000g",
+        "1tb",
+        "4000mb",
+        "4ca2qmt",
+        "6000mb",
+        "anuncio",
+        "gravacao",
+        "https",
+        "kingston",
+        "leitura",
+        "nv3",
+        "nvme",
+        "pcie",
+        "rapido",
+        "snv3s",
+        "ssd",
+        "tidd",
+        "ultra"
       ]
     }
   ]
