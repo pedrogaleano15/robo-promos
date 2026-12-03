@@ -4,13 +4,13 @@
   "pelandobr": 104113,
   "cupons_desconto": 85016,
   "MerOliveira": 79097,
-  "_atualizado": "2026-12-03T00:26:30+00:00",
+  "_atualizado": "2026-12-03T00:27:22+00:00",
   "terabyteshopoficial": 130259,
   "OQMDVPROMO": 49932,
   "OQMDVCADEIRAS": 877,
-  "TJGOFERTASs": 107707,
+  "TJGOFERTASs": 107709,
   "PROMOSGERAISTJ": 38782,
-  "kleitechpromos": 136113,
+  "kleitechpromos": 136117,
   "bizoi_ofertas": 376748,
   "gtOFERTAS": 195757,
   "pcdofafapromo": 74404,
@@ -18,7 +18,7 @@
   "betechofertas": 61185,
   "marcustech": 29939,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107600,
+  "ofertasbenevides": 107603,
   "_enviados": [
     {
       "p": "Fonte 650W+ 80 Plus",
@@ -1345,6 +1345,41 @@
         "utmmedium",
         "utmsource",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 103.0,
+      "t": 1796257642.471429,
+      "w": [
+        "aliexpress",
+        "app",
+        "auricular",
+        "benevidespromobot",
+        "bluetooth",
+        "bot",
+        "branco",
+        "buds",
+        "cancelamento",
+        "core",
+        "cupommagalu99",
+        "descontos",
+        "ebv4",
+        "esportivo",
+        "fone",
+        "https",
+        "intra",
+        "magalu",
+        "microfone",
+        "ofertas",
+        "ofertasbenevides",
+        "ofertou",
+        "ouvido",
+        "ruido",
+        "samsung",
+        "telegram",
+        "true",
+        "wireless"
       ]
     }
   ]
