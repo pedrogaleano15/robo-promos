@@ -1,10 +1,10 @@
 {
   "pichauofertas": 55806,
-  "ofertaskabum": 9238,
+  "ofertaskabum": 9239,
   "pelandobr": 104118,
   "cupons_desconto": 85019,
   "MerOliveira": 79122,
-  "_atualizado": "2026-12-03T02:32:24+00:00",
+  "_atualizado": "2026-12-03T02:33:26+00:00",
   "terabyteshopoficial": 130260,
   "OQMDVPROMO": 49942,
   "OQMDVCADEIRAS": 877,
@@ -1601,6 +1601,20 @@
         "resolucao",
         "ruido",
         "s40"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 206.1,
+      "t": 1796265192.194173,
+      "w": [
+        "100m2",
+        "fone",
+        "headset",
+        "jbl",
+        "ouvido",
+        "quantum",
+        "turquesa"
       ]
     }
   ]
