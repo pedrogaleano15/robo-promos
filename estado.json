@@ -4,11 +4,11 @@
   "pelandobr": 104238,
   "cupons_desconto": 85036,
   "MerOliveira": 79285,
-  "_atualizado": "2026-12-03T22:25:22+00:00",
-  "terabyteshopoficial": 130325,
+  "_atualizado": "2026-12-03T22:26:36+00:00",
+  "terabyteshopoficial": 130326,
   "OQMDVPROMO": 50019,
   "OQMDVCADEIRAS": 879,
-  "TJGOFERTASs": 107891,
+  "TJGOFERTASs": 107892,
   "PROMOSGERAISTJ": 38890,
   "kleitechpromos": 136435,
   "bizoi_ofertas": 377085,
@@ -20,36 +20,6 @@
   "marcustechofertas": 1074,
   "ofertasbenevides": 107758,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 109.99,
-      "t": 1796293276.162833,
-      "w": [
-        "120mm",
-        "antecipa",
-        "chegando",
-        "controle",
-        "cooler",
-        "estacao",
-        "gabinete",
-        "grey",
-        "https",
-        "junto",
-        "noctua",
-        "p12",
-        "prepara",
-        "produto",
-        "qualquer",
-        "redux",
-        "sob",
-        "temperatura",
-        "terabyteshop",
-        "thermal",
-        "throttling",
-        "verao",
-        "www"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 170.05,
@@ -683,6 +653,31 @@
         "tjgofertass",
         "whatsapp",
         "zeus"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 199.99,
+      "t": 1796336781.474252,
+      "w": [
+        "akyra",
+        "atx",
+        "branco",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "mab3fakyrawh",
+        "mid",
+        "ninja",
+        "produto",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "white",
+        "www"
       ]
     }
   ]
