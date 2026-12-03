@@ -1,16 +1,16 @@
 {
-  "pichauofertas": 55801,
+  "pichauofertas": 55802,
   "ofertaskabum": 9238,
   "pelandobr": 104118,
   "cupons_desconto": 85019,
   "MerOliveira": 79115,
-  "_atualizado": "2026-12-03T01:05:26+00:00",
+  "_atualizado": "2026-12-03T01:06:26+00:00",
   "terabyteshopoficial": 130260,
   "OQMDVPROMO": 49941,
   "OQMDVCADEIRAS": 877,
   "TJGOFERTASs": 107739,
   "PROMOSGERAISTJ": 38784,
-  "kleitechpromos": 136150,
+  "kleitechpromos": 136151,
   "bizoi_ofertas": 376756,
   "gtOFERTAS": 195757,
   "pcdofafapromo": 74407,
@@ -20,82 +20,6 @@
   "marcustechofertas": 1072,
   "ofertasbenevides": 107623,
   "_enviados": [
-    {
-      "p": "Suporte de TV (parede)",
-      "v": 59.99,
-      "t": 1796215630.478613,
-      "w": [
-        "articulado",
-        "monitores",
-        "pol",
-        "preto",
-        "suporte",
-        "tms",
-        "zinnia"
-      ]
-    },
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 161.0,
-      "t": 1796215757.545126,
-      "w": [
-        "40n0c4rr1nh0",
-        "4kt1vnz",
-        "7fbqkc60iu",
-        "anuncio",
-        "bit",
-        "branco",
-        "canal",
-        "cv100",
-        "edition",
-        "fans",
-        "gabinete",
-        "gamer",
-        "gerais",
-        "grupo",
-        "https",
-        "informatica",
-        "mancer",
-        "mcr",
-        "mid",
-        "ofertas",
-        "pew",
-        "produto",
-        "promosgeraistj",
-        "purple",
-        "shopee",
-        "tjgofertass",
-        "tower",
-        "whatsapp"
-      ]
-    },
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 160.0,
-      "t": 1796215827.291596,
-      "w": [
-        "40n0c4rr1nh0",
-        "6q2h186ie0",
-        "aliexpress",
-        "benevidespromobot",
-        "bluecase",
-        "bot",
-        "descontos",
-        "gabinete",
-        "gamer",
-        "https",
-        "lateral",
-        "mini",
-        "ofertas",
-        "ofertasbenevides",
-        "preto",
-        "shopee",
-        "telegram",
-        "tokyo",
-        "tower",
-        "vidro"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 105.0,
@@ -1677,6 +1601,27 @@
         "tem",
         "ver",
         "vidro"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 69.99,
+      "t": 1796259973.352802,
+      "w": [
+        "200x180x3",
+        "40mm",
+        "4x1",
+        "abnt2",
+        "dpi",
+        "drivers",
+        "headset",
+        "kit",
+        "mouse",
+        "mousepad",
+        "player",
+        "rainbow",
+        "teclado",
+        "tgt"
       ]
     }
   ]
