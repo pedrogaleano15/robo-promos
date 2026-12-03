@@ -4,13 +4,13 @@
   "pelandobr": 104113,
   "cupons_desconto": 85016,
   "MerOliveira": 79097,
-  "_atualizado": "2026-12-03T00:28:27+00:00",
+  "_atualizado": "2026-12-03T00:29:27+00:00",
   "terabyteshopoficial": 130259,
   "OQMDVPROMO": 49932,
   "OQMDVCADEIRAS": 877,
-  "TJGOFERTASs": 107712,
+  "TJGOFERTASs": 107718,
   "PROMOSGERAISTJ": 38782,
-  "kleitechpromos": 136119,
+  "kleitechpromos": 136123,
   "bizoi_ofertas": 376748,
   "gtOFERTAS": 195757,
   "pcdofafapromo": 74404,
@@ -18,7 +18,7 @@
   "betechofertas": 61185,
   "marcustech": 29939,
   "marcustechofertas": 1072,
-  "ofertasbenevides": 107609,
+  "ofertasbenevides": 107613,
   "_enviados": [
     {
       "p": "Fonte 650W+ 80 Plus",
@@ -1478,6 +1478,38 @@
         "teclado",
         "telegram",
         "w8se"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 95.0,
+      "t": 1796257767.291399,
+      "w": [
+        "40mm",
+        "aliexpress",
+        "app",
+        "benevidespromobot",
+        "black",
+        "bluetooth",
+        "bot",
+        "cupommagalu99",
+        "descontos",
+        "driver",
+        "fio",
+        "fuxi",
+        "gamer",
+        "havit",
+        "headset",
+        "https",
+        "magalu",
+        "ofertas",
+        "ofertasbenevides",
+        "ofertou",
+        "preto",
+        "surround",
+        "telegram",
+        "usb",
+        "xpyx"
       ]
     }
   ]
