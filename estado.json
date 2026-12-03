@@ -4,11 +4,11 @@
   "pelandobr": 104193,
   "cupons_desconto": 85028,
   "MerOliveira": 79234,
-  "_atualizado": "2026-12-03T17:49:39+00:00",
-  "terabyteshopoficial": 130295,
+  "_atualizado": "2026-12-03T17:50:30+00:00",
+  "terabyteshopoficial": 130296,
   "OQMDVPROMO": 50006,
   "OQMDVCADEIRAS": 879,
-  "TJGOFERTASs": 107862,
+  "TJGOFERTASs": 107863,
   "PROMOSGERAISTJ": 38867,
   "kleitechpromos": 136342,
   "bizoi_ofertas": 376944,
@@ -422,6 +422,30 @@
         "ruido",
         "samsung",
         "tag",
+        "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 129.99,
+      "t": 1796320217.809831,
+      "w": [
+        "akyra",
+        "atx",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "mab2fakyra",
+        "mid",
+        "ninja",
+        "preto",
+        "produto",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
         "www"
       ]
     }
