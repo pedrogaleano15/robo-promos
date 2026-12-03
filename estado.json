@@ -4,13 +4,13 @@
   "pelandobr": 104184,
   "cupons_desconto": 85028,
   "MerOliveira": 79212,
-  "_atualizado": "2026-12-03T16:45:35+00:00",
+  "_atualizado": "2026-12-03T16:46:27+00:00",
   "terabyteshopoficial": 130290,
   "OQMDVPROMO": 49995,
   "OQMDVCADEIRAS": 879,
   "TJGOFERTASs": 107853,
   "PROMOSGERAISTJ": 38859,
-  "kleitechpromos": 136316,
+  "kleitechpromos": 136317,
   "bizoi_ofertas": 376913,
   "gtOFERTAS": 195850,
   "pcdofafapromo": 74449,
@@ -18,26 +18,8 @@
   "betechofertas": 61200,
   "marcustech": 29956,
   "marcustechofertas": 1074,
-  "ofertasbenevides": 107704,
+  "ofertasbenevides": 107705,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 185.0,
-      "t": 1796269044.096088,
-      "w": [
-        "2uekcuj",
-        "buds",
-        "cancelamento",
-        "core",
-        "galaxy",
-        "https",
-        "meli",
-        "preto",
-        "produto",
-        "ruido",
-        "samsung"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 109.99,
@@ -308,6 +290,34 @@
         "tjgofertass",
         "use",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 774.0,
+      "t": 1796316383.153417,
+      "w": [
+        "1000g",
+        "1tb",
+        "4000mb",
+        "4qhheb4orf",
+        "6000mb",
+        "8ay9ciwscf",
+        "cupons",
+        "desta",
+        "gravacao",
+        "https",
+        "kingston",
+        "leitura",
+        "nv3",
+        "nvme",
+        "pagina",
+        "pcie",
+        "resgate",
+        "shopee",
+        "snv3s",
+        "ssd",
+        "todos"
       ]
     }
   ]
