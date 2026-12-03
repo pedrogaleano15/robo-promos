@@ -4,7 +4,7 @@
   "pelandobr": 104185,
   "cupons_desconto": 85028,
   "MerOliveira": 79214,
-  "_atualizado": "2026-12-03T16:51:22+00:00",
+  "_atualizado": "2026-12-03T16:52:31+00:00",
   "terabyteshopoficial": 130291,
   "OQMDVPROMO": 49999,
   "OQMDVCADEIRAS": 879,
@@ -18,7 +18,7 @@
   "betechofertas": 61200,
   "marcustech": 29956,
   "marcustechofertas": 1074,
-  "ofertasbenevides": 107707,
+  "ofertasbenevides": 107708,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -318,6 +318,36 @@
         "snv3s",
         "ssd",
         "todos"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 47.0,
+      "t": 1796316751.605469,
+      "w": [
+        "aliexpress",
+        "anuncio",
+        "benevidespromobot",
+        "bot",
+        "combo",
+        "czlc",
+        "descontos",
+        "gamer",
+        "https",
+        "legacy",
+        "mouse",
+        "mousepad",
+        "ninja",
+        "ofertas",
+        "ofertasbenevides",
+        "ofertou",
+        "preto",
+        "resgate",
+        "rgb",
+        "teclado",
+        "telegram",
+        "terabyte",
+        "usb"
       ]
     }
   ]
