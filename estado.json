@@ -4,13 +4,13 @@
   "pelandobr": 104227,
   "cupons_desconto": 85036,
   "MerOliveira": 79281,
-  "_atualizado": "2026-12-03T21:23:26+00:00",
-  "terabyteshopoficial": 130320,
+  "_atualizado": "2026-12-03T21:24:22+00:00",
+  "terabyteshopoficial": 130321,
   "OQMDVPROMO": 50019,
   "OQMDVCADEIRAS": 879,
   "TJGOFERTASs": 107881,
   "PROMOSGERAISTJ": 38887,
-  "kleitechpromos": 136420,
+  "kleitechpromos": 136421,
   "bizoi_ofertas": 377071,
   "gtOFERTAS": 195915,
   "pcdofafapromo": 74457,
@@ -609,6 +609,29 @@
         "preto",
         "produto",
         "shopee"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 109.99,
+      "t": 1796333053.594689,
+      "w": [
+        "branco",
+        "combo",
+        "gamer",
+        "headset",
+        "https",
+        "mouse",
+        "mousepad",
+        "ninja",
+        "produto",
+        "rainbow",
+        "sqtmphw",
+        "squad",
+        "teclado",
+        "terabyteshop",
+        "usb",
+        "www"
       ]
     }
   ]
