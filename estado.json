@@ -1,19 +1,19 @@
 {
-  "pichauofertas": 55810,
+  "pichauofertas": 55811,
   "ofertaskabum": 9241,
   "pelandobr": 104147,
   "cupons_desconto": 85022,
-  "MerOliveira": 79164,
-  "_atualizado": "2026-12-03T12:46:29+00:00",
+  "MerOliveira": 79165,
+  "_atualizado": "2026-12-03T12:47:26+00:00",
   "terabyteshopoficial": 130271,
   "OQMDVPROMO": 49974,
   "OQMDVCADEIRAS": 877,
   "TJGOFERTASs": 107821,
   "PROMOSGERAISTJ": 38825,
-  "kleitechpromos": 136252,
+  "kleitechpromos": 136253,
   "bizoi_ofertas": 376798,
   "gtOFERTAS": 195794,
-  "pcdofafapromo": 74429,
+  "pcdofafapromo": 74430,
   "promotop": 263415,
   "betechofertas": 61188,
   "marcustech": 29952,
@@ -360,6 +360,23 @@
         "plus",
         "preto",
         "xpg"
+      ]
+    },
+    {
+      "p": "Suporte de TV (parede)",
+      "v": 88.99,
+      "t": 1796302031.794398,
+      "w": [
+        "articulado",
+        "blue",
+        "edition",
+        "monitor",
+        "navy",
+        "nimbo",
+        "pol",
+        "preto",
+        "suporte",
+        "zinnia"
       ]
     }
   ]
