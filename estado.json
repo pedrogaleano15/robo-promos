@@ -4,13 +4,13 @@
   "pelandobr": 104326,
   "cupons_desconto": 85051,
   "MerOliveira": 79408,
-  "_atualizado": "2026-12-04T17:39:19+00:00",
-  "terabyteshopoficial": 130423,
-  "OQMDVPROMO": 50065,
+  "_atualizado": "2026-12-04T17:40:25+00:00",
+  "terabyteshopoficial": 130437,
+  "OQMDVPROMO": 50066,
   "OQMDVCADEIRAS": 883,
   "TJGOFERTASs": 107989,
-  "PROMOSGERAISTJ": 38964,
-  "kleitechpromos": 136640,
+  "PROMOSGERAISTJ": 38965,
+  "kleitechpromos": 136641,
   "bizoi_ofertas": 377409,
   "gtOFERTAS": 196057,
   "pcdofafapromo": 74487,
@@ -18,7 +18,7 @@
   "betechofertas": 61239,
   "marcustech": 29971,
   "marcustechofertas": 1074,
-  "ofertasbenevides": 107827,
+  "ofertasbenevides": 107828,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -473,6 +473,33 @@
         "teclado",
         "terabyteshop",
         "usb",
+        "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 869.99,
+      "t": 1796406016.578096,
+      "w": [
+        "adquira",
+        "agora",
+        "am5",
+        "amd",
+        "b850",
+        "b850m",
+        "chipset",
+        "ddr5",
+        "https",
+        "mae",
+        "matx",
+        "maxsun",
+        "partir",
+        "placa",
+        "pro",
+        "produto",
+        "terabyteshop",
+        "terminator",
+        "wifi",
         "www"
       ]
     }
