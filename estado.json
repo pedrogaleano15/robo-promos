@@ -1,20 +1,20 @@
 {
-  "pichauofertas": 55827,
+  "pichauofertas": 55828,
   "ofertaskabum": 9251,
   "pelandobr": 104251,
   "cupons_desconto": 85042,
   "MerOliveira": 79294,
-  "_atualizado": "2026-12-04T01:01:30+00:00",
+  "_atualizado": "2026-12-04T01:05:36+00:00",
   "terabyteshopoficial": 130338,
   "OQMDVPROMO": 50024,
   "OQMDVCADEIRAS": 881,
-  "TJGOFERTASs": 107911,
+  "TJGOFERTASs": 107912,
   "PROMOSGERAISTJ": 38896,
-  "kleitechpromos": 136481,
+  "kleitechpromos": 136483,
   "bizoi_ofertas": 377169,
   "gtOFERTAS": 195966,
   "pcdofafapromo": 74463,
-  "promotop": 263461,
+  "promotop": 263462,
   "betechofertas": 61222,
   "marcustech": 29963,
   "marcustechofertas": 1074,
@@ -805,6 +805,28 @@
         "soundcore",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 69.99,
+      "t": 1796346327.550417,
+      "w": [
+        "1600dpi",
+        "40mm",
+        "4x1",
+        "abnt",
+        "ariete",
+        "combo",
+        "drivers",
+        "gamer",
+        "headset",
+        "mouse",
+        "mousepad",
+        "pequeno",
+        "rainbow",
+        "teclado",
+        "tgt"
       ]
     }
   ]
