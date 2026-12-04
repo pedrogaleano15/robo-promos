@@ -4,11 +4,11 @@
   "pelandobr": 104362,
   "cupons_desconto": 85057,
   "MerOliveira": 79461,
-  "_atualizado": "2026-12-04T21:56:21+00:00",
+  "_atualizado": "2026-12-04T21:57:21+00:00",
   "terabyteshopoficial": 130598,
   "OQMDVPROMO": 50070,
   "OQMDVCADEIRAS": 883,
-  "TJGOFERTASs": 108004,
+  "TJGOFERTASs": 108005,
   "PROMOSGERAISTJ": 38981,
   "kleitechpromos": 136703,
   "bizoi_ofertas": 377524,
@@ -924,6 +924,36 @@
         "tag",
         "teclado",
         "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 331.0,
+      "t": 1796421434.568534,
+      "w": [
+        "4kt1vnz",
+        "4tbmn16",
+        "750w",
+        "amzn",
+        "anuncio",
+        "atx",
+        "bit",
+        "bronze",
+        "canal",
+        "charge",
+        "fonte",
+        "frc",
+        "gerais",
+        "grupo",
+        "https",
+        "informatica",
+        "juros",
+        "ofertas",
+        "plus",
+        "promosgeraistj",
+        "redragon",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
