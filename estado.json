@@ -1,24 +1,24 @@
 {
   "pichauofertas": 55835,
   "ofertaskabum": 9251,
-  "pelandobr": 104275,
+  "pelandobr": 104276,
   "cupons_desconto": 85042,
   "MerOliveira": 79325,
-  "_atualizado": "2026-12-04T12:18:21+00:00",
+  "_atualizado": "2026-12-04T12:19:23+00:00",
   "terabyteshopoficial": 130346,
-  "OQMDVPROMO": 50031,
+  "OQMDVPROMO": 50034,
   "OQMDVCADEIRAS": 881,
-  "TJGOFERTASs": 107953,
+  "TJGOFERTASs": 107955,
   "PROMOSGERAISTJ": 38929,
-  "kleitechpromos": 136544,
-  "bizoi_ofertas": 377281,
-  "gtOFERTAS": 195996,
+  "kleitechpromos": 136549,
+  "bizoi_ofertas": 377285,
+  "gtOFERTAS": 195997,
   "pcdofafapromo": 74474,
-  "promotop": 263464,
+  "promotop": 263465,
   "betechofertas": 61223,
   "marcustech": 29966,
   "marcustechofertas": 1074,
-  "ofertasbenevides": 107778,
+  "ofertasbenevides": 107779,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -457,6 +457,23 @@
         "som",
         "soundcore",
         "via"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 185.0,
+      "t": 1796386757.397812,
+      "w": [
+        "2uekcuj",
+        "bluetooth",
+        "buds",
+        "core",
+        "fone",
+        "galaxy",
+        "https",
+        "meli",
+        "preto",
+        "samsung"
       ]
     }
   ]
