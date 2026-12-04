@@ -4,14 +4,14 @@
   "pelandobr": 104279,
   "cupons_desconto": 85042,
   "MerOliveira": 79329,
-  "_atualizado": "2026-12-04T12:36:21+00:00",
+  "_atualizado": "2026-12-04T12:37:21+00:00",
   "terabyteshopoficial": 130348,
   "OQMDVPROMO": 50038,
   "OQMDVCADEIRAS": 882,
   "TJGOFERTASs": 107963,
   "PROMOSGERAISTJ": 38934,
-  "kleitechpromos": 136560,
-  "bizoi_ofertas": 377300,
+  "kleitechpromos": 136561,
+  "bizoi_ofertas": 377307,
   "gtOFERTAS": 196009,
   "pcdofafapromo": 74475,
   "promotop": 263467,
@@ -477,6 +477,26 @@
         "preto",
         "suporte",
         "zinnia"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 203.0,
+      "t": 1796387836.930576,
+      "w": [
+        "1eptdza",
+        "bluetooth",
+        "buds",
+        "core",
+        "fone",
+        "galaxy",
+        "https",
+        "mais",
+        "meli",
+        "ofertas",
+        "preto",
+        "samsung",
+        "zedesconto"
       ]
     }
   ]
