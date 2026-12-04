@@ -4,13 +4,13 @@
   "pelandobr": 104347,
   "cupons_desconto": 85054,
   "MerOliveira": 79449,
-  "_atualizado": "2026-12-04T20:23:42+00:00",
+  "_atualizado": "2026-12-04T20:24:31+00:00",
   "terabyteshopoficial": 130592,
   "OQMDVPROMO": 50070,
   "OQMDVCADEIRAS": 883,
   "TJGOFERTASs": 107998,
   "PROMOSGERAISTJ": 38979,
-  "kleitechpromos": 136688,
+  "kleitechpromos": 136689,
   "bizoi_ofertas": 377489,
   "gtOFERTAS": 196101,
   "pcdofafapromo": 74496,
@@ -898,6 +898,31 @@
         "redragon",
         "terabyteshop",
         "usb",
+        "www"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 149.0,
+      "t": 1796415864.392888,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0fknl7z2y",
+        "gamer",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "membrana",
+        "ptbr",
+        "redragon",
+        "ref",
+        "rgb",
+        "shiva",
+        "tag",
+        "teclado",
         "www"
       ]
     }
