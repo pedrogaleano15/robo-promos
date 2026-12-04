@@ -1,18 +1,18 @@
 {
-  "pichauofertas": 55835,
+  "pichauofertas": 55836,
   "ofertaskabum": 9251,
   "pelandobr": 104278,
   "cupons_desconto": 85042,
-  "MerOliveira": 79328,
-  "_atualizado": "2026-12-04T12:31:23+00:00",
+  "MerOliveira": 79329,
+  "_atualizado": "2026-12-04T12:32:24+00:00",
   "terabyteshopoficial": 130348,
-  "OQMDVPROMO": 50035,
+  "OQMDVPROMO": 50037,
   "OQMDVCADEIRAS": 882,
-  "TJGOFERTASs": 107962,
+  "TJGOFERTASs": 107963,
   "PROMOSGERAISTJ": 38932,
   "kleitechpromos": 136555,
   "bizoi_ofertas": 377297,
-  "gtOFERTAS": 196006,
+  "gtOFERTAS": 196008,
   "pcdofafapromo": 74475,
   "promotop": 263466,
   "betechofertas": 61224,
@@ -460,6 +460,23 @@
         "preto",
         "samsung",
         "variam"
+      ]
+    },
+    {
+      "p": "Suporte de TV (parede)",
+      "v": 85.99,
+      "t": 1796387531.597397,
+      "w": [
+        "articulado",
+        "fortress",
+        "gas",
+        "monitor",
+        "parede",
+        "pistao",
+        "pol",
+        "preto",
+        "suporte",
+        "zinnia"
       ]
     }
   ]
