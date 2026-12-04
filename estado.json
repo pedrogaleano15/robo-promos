@@ -4,8 +4,8 @@
   "pelandobr": 104324,
   "cupons_desconto": 85051,
   "MerOliveira": 79406,
-  "_atualizado": "2026-12-04T17:20:24+00:00",
-  "terabyteshopoficial": 130388,
+  "_atualizado": "2026-12-04T17:21:21+00:00",
+  "terabyteshopoficial": 130391,
   "OQMDVPROMO": 50065,
   "OQMDVCADEIRAS": 883,
   "TJGOFERTASs": 107988,
@@ -280,6 +280,34 @@
         "plus",
         "produto",
         "terabyteshop",
+        "www"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 139.99,
+      "t": 1796404871.332603,
+      "w": [
+        "abnt2",
+        "adquira",
+        "agora",
+        "black",
+        "blue",
+        "gamer",
+        "https",
+        "mecanico",
+        "outemu",
+        "partir",
+        "pcyes",
+        "preto",
+        "produto",
+        "rgb",
+        "shiyan",
+        "switch",
+        "teclado",
+        "terabyteshop",
+        "tpshbvbl",
+        "vulcan",
         "www"
       ]
     }
