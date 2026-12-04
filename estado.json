@@ -4,13 +4,13 @@
   "pelandobr": 104248,
   "cupons_desconto": 85039,
   "MerOliveira": 79293,
-  "_atualizado": "2026-12-04T00:05:25+00:00",
+  "_atualizado": "2026-12-04T00:06:30+00:00",
   "terabyteshopoficial": 130334,
   "OQMDVPROMO": 50022,
   "OQMDVCADEIRAS": 881,
   "TJGOFERTASs": 107904,
   "PROMOSGERAISTJ": 38896,
-  "kleitechpromos": 136467,
+  "kleitechpromos": 136469,
   "bizoi_ofertas": 377163,
   "gtOFERTAS": 195959,
   "pcdofafapromo": 74460,
@@ -18,7 +18,7 @@
   "betechofertas": 61222,
   "marcustech": 29962,
   "marcustechofertas": 1074,
-  "ofertasbenevides": 107762,
+  "ofertasbenevides": 107763,
   "_enviados": [
     {
       "p": "Ryzen 7 7700 / 7700X / 9700X",
@@ -748,6 +748,30 @@
         "ref",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 74.0,
+      "t": 1796342782.324959,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0db52x2zw",
+        "buds",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "play",
+        "produto",
+        "ptbr",
+        "redmi",
+        "ref",
+        "tag",
+        "www",
+        "xiaomi"
       ]
     }
   ]
