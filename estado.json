@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 55893,
+  "pichauofertas": 55894,
   "ofertaskabum": 9271,
   "pelandobr": 104472,
   "cupons_desconto": 85081,
   "MerOliveira": 79554,
-  "_atualizado": "2026-12-05T21:34:34+00:00",
+  "_atualizado": "2026-12-05T21:35:28+00:00",
   "terabyteshopoficial": 130660,
   "OQMDVPROMO": 50091,
   "OQMDVCADEIRAS": 884,
@@ -907,6 +907,21 @@
         "suspenso",
         "tjgofertass",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Suporte de TV (parede)",
+      "v": 89.99,
+      "t": 1796506512.432935,
+      "w": [
+        "articulado",
+        "brateck",
+        "c012e",
+        "ldt13",
+        "monitor",
+        "pol",
+        "preto",
+        "suporte"
       ]
     }
   ]
