@@ -1,11 +1,11 @@
 {
-  "pichauofertas": 55885,
+  "pichauofertas": 55886,
   "ofertaskabum": 9265,
   "pelandobr": 104421,
   "cupons_desconto": 85072,
   "MerOliveira": 79534,
-  "_atualizado": "2026-12-05T15:20:29+00:00",
-  "terabyteshopoficial": 130628,
+  "_atualizado": "2026-12-05T15:21:26+00:00",
+  "terabyteshopoficial": 130629,
   "OQMDVPROMO": 50088,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108079,
@@ -20,67 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107884,
   "_enviados": [
-    {
-      "p": "SSD NVMe 1TB",
-      "v": 774.0,
-      "t": 1796440703.280103,
-      "w": [
-        "1tb",
-        "4veqpxsxpd",
-        "aliexpress",
-        "benevidespromobot",
-        "bot",
-        "descontos",
-        "https",
-        "kingston",
-        "nv3",
-        "nvme",
-        "ofertas",
-        "ofertasbenevides",
-        "pcie",
-        "shopee",
-        "ssd",
-        "telegram"
-      ]
-    },
-    {
-      "p": "SSD NVMe 1TB",
-      "v": 774.0,
-      "t": 1796440754.252167,
-      "w": [
-        "1000g",
-        "1tb",
-        "40icx4jja8",
-        "4kt1vnz",
-        "5fqqwqjjj0",
-        "anuncio",
-        "bit",
-        "canal",
-        "cupons",
-        "desta",
-        "gerais",
-        "gravacao",
-        "grupo",
-        "https",
-        "informatica",
-        "kingston",
-        "leitura",
-        "nv3",
-        "nvme",
-        "ofertas",
-        "pagina",
-        "pcie",
-        "produto",
-        "promosgeraistj",
-        "resgate",
-        "shopee",
-        "snv3s",
-        "ssd",
-        "tjgofertass",
-        "todos",
-        "whatsapp"
-      ]
-    },
     {
       "p": "Teclado",
       "v": 98.0,
@@ -579,6 +518,25 @@
         "preto",
         "serie",
         "telegram"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 199.99,
+      "t": 1796484070.425473,
+      "w": [
+        "aigo",
+        "argb",
+        "branco",
+        "darkflash",
+        "dk353",
+        "fans",
+        "gabinete",
+        "gamer",
+        "lateral",
+        "mid",
+        "tower",
+        "vidro"
       ]
     }
   ]
