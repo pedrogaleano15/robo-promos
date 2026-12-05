@@ -4,13 +4,13 @@
   "pelandobr": 104409,
   "cupons_desconto": 85069,
   "MerOliveira": 79521,
-  "_atualizado": "2026-12-05T13:27:24+00:00",
+  "_atualizado": "2026-12-05T13:28:28+00:00",
   "terabyteshopoficial": 130619,
   "OQMDVPROMO": 50083,
   "OQMDVCADEIRAS": 884,
-  "TJGOFERTASs": 108070,
+  "TJGOFERTASs": 108071,
   "PROMOSGERAISTJ": 39017,
-  "kleitechpromos": 136884,
+  "kleitechpromos": 136886,
   "bizoi_ofertas": 377676,
   "gtOFERTAS": 196174,
   "pcdofafapromo": 74530,
@@ -20,23 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107873,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 215.0,
-      "t": 1796433857.827323,
-      "w": [
-        "19c1r99",
-        "branco",
-        "buds",
-        "core",
-        "galaxy",
-        "https",
-        "meli",
-        "oficial",
-        "samsung",
-        "vendido"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 133.0,
@@ -431,6 +414,43 @@
         "soundcore",
         "sujeitos",
         "tech"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 92.0,
+      "t": 1796477299.245425,
+      "w": [
+        "10mm",
+        "30h",
+        "4kt1vnz",
+        "8aycaqvz2x",
+        "anker",
+        "anuncio",
+        "aproveit4af",
+        "bass",
+        "bit",
+        "bluetooth",
+        "canal",
+        "drivers",
+        "fio",
+        "fone",
+        "gerais",
+        "graves",
+        "grupo",
+        "https",
+        "informatica",
+        "mics",
+        "ofertas",
+        "ouvido",
+        "p20i",
+        "potentes",
+        "produto",
+        "promosgeraistj",
+        "shopee",
+        "soundcore",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
