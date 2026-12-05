@@ -4,7 +4,7 @@
   "pelandobr": 104482,
   "cupons_desconto": 85084,
   "MerOliveira": 79559,
-  "_atualizado": "2026-12-05T23:53:26+00:00",
+  "_atualizado": "2026-12-05T23:54:19+00:00",
   "terabyteshopoficial": 130671,
   "OQMDVPROMO": 50091,
   "OQMDVCADEIRAS": 884,
@@ -13,40 +13,13 @@
   "kleitechpromos": 137040,
   "bizoi_ofertas": 377883,
   "gtOFERTAS": 196241,
-  "pcdofafapromo": 74556,
+  "pcdofafapromo": 74557,
   "promotop": 263557,
   "betechofertas": 61259,
   "marcustech": 29987,
   "marcustechofertas": 1081,
   "ofertasbenevides": 107889,
   "_enviados": [
-    {
-      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
-      "v": 869.0,
-      "t": 1796471482.654718,
-      "w": [
-        "aliexpress",
-        "am5",
-        "b850m",
-        "benevidespromobot",
-        "bot",
-        "ddr5",
-        "descontos",
-        "https",
-        "mae",
-        "maxsun",
-        "ofertas",
-        "ofertasbenevides",
-        "ofertou",
-        "placa",
-        "pro",
-        "telegram",
-        "terabyte",
-        "terminator",
-        "txty",
-        "wifi"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 139.99,
@@ -1043,6 +1016,32 @@
         "signature",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 124.99,
+      "t": 1796514856.554079,
+      "w": [
+        "adm",
+        "alerta",
+        "conferiu",
+        "criar",
+        "cube",
+        "gabinete",
+        "gamer",
+        "geovani",
+        "https",
+        "manualmente",
+        "mid",
+        "nosso",
+        "pcdofafa",
+        "spectrum",
+        "terabyte",
+        "tower",
+        "ukt9wg",
+        "valor",
+        "vidro"
       ]
     }
   ]
