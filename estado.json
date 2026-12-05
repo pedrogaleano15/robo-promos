@@ -1,16 +1,16 @@
 {
-  "pichauofertas": 55884,
+  "pichauofertas": 55885,
   "ofertaskabum": 9264,
   "pelandobr": 104419,
   "cupons_desconto": 85072,
   "MerOliveira": 79533,
-  "_atualizado": "2026-12-05T15:04:36+00:00",
+  "_atualizado": "2026-12-05T15:05:28+00:00",
   "terabyteshopoficial": 130628,
   "OQMDVPROMO": 50087,
   "OQMDVCADEIRAS": 884,
-  "TJGOFERTASs": 108077,
+  "TJGOFERTASs": 108078,
   "PROMOSGERAISTJ": 39026,
-  "kleitechpromos": 136928,
+  "kleitechpromos": 136929,
   "bizoi_ofertas": 377723,
   "gtOFERTAS": 196193,
   "pcdofafapromo": 74532,
@@ -20,42 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107882,
   "_enviados": [
-    {
-      "p": "Teclado",
-      "v": 144.5,
-      "t": 1796438544.20063,
-      "w": [
-        "adm",
-        "alerta",
-        "amazon",
-        "amazonprime",
-        "avenger",
-        "b089b7z8zd",
-        "conferiu",
-        "criar",
-        "dark",
-        "dias",
-        "geovani",
-        "geovani0d",
-        "https",
-        "iluminacao",
-        "juros",
-        "k568r",
-        "manualmente",
-        "marrom",
-        "mecanico",
-        "nosso",
-        "preto",
-        "prime",
-        "rainbow",
-        "redragon",
-        "switch",
-        "tag",
-        "teclado",
-        "valor",
-        "www"
-      ]
-    },
     {
       "p": "SSD NVMe 1TB",
       "v": 774.0,
@@ -566,6 +530,25 @@
         "tag",
         "vulcan",
         "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 499.99,
+      "t": 1796483113.494058,
+      "w": [
+        "am5",
+        "amd",
+        "atx",
+        "b840",
+        "b840m",
+        "chipset",
+        "ddr5",
+        "mae",
+        "msi",
+        "placa",
+        "pro",
+        "socket"
       ]
     }
   ]
