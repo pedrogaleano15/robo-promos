@@ -1,19 +1,19 @@
 {
-  "pichauofertas": 55878,
+  "pichauofertas": 55879,
   "ofertaskabum": 9262,
   "pelandobr": 104401,
   "cupons_desconto": 85067,
   "MerOliveira": 79506,
-  "_atualizado": "2026-12-05T12:15:23+00:00",
+  "_atualizado": "2026-12-05T12:16:19+00:00",
   "terabyteshopoficial": 130614,
   "OQMDVPROMO": 50078,
   "OQMDVCADEIRAS": 884,
-  "TJGOFERTASs": 108059,
+  "TJGOFERTASs": 108060,
   "PROMOSGERAISTJ": 39009,
   "kleitechpromos": 136845,
   "bizoi_ofertas": 377651,
   "gtOFERTAS": 196165,
-  "pcdofafapromo": 74523,
+  "pcdofafapromo": 74525,
   "promotop": 263525,
   "betechofertas": 61259,
   "marcustech": 29980,
@@ -345,6 +345,22 @@
         "tjgofertass",
         "tower",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 399.99,
+      "t": 1796472969.030376,
+      "w": [
+        "750w",
+        "atx",
+        "cooler",
+        "fonte",
+        "gold",
+        "master",
+        "mwe",
+        "plus",
+        "preto"
       ]
     }
   ]
