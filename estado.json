@@ -4,7 +4,7 @@
   "pelandobr": 104482,
   "cupons_desconto": 85084,
   "MerOliveira": 79559,
-  "_atualizado": "2026-12-05T23:28:20+00:00",
+  "_atualizado": "2026-12-05T23:29:27+00:00",
   "terabyteshopoficial": 130669,
   "OQMDVPROMO": 50091,
   "OQMDVCADEIRAS": 884,
@@ -13,7 +13,7 @@
   "kleitechpromos": 137036,
   "bizoi_ofertas": 377866,
   "gtOFERTAS": 196239,
-  "pcdofafapromo": 74555,
+  "pcdofafapromo": 74556,
   "promotop": 263557,
   "betechofertas": 61259,
   "marcustech": 29987,
@@ -1009,6 +1009,37 @@
         "valor",
         "www",
         "xbox"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 112.1,
+      "t": 1796513363.176938,
+      "w": [
+        "50mm",
+        "5mm",
+        "adm",
+        "alerta",
+        "amazon",
+        "amazonprime",
+        "b07kbmhwlk",
+        "conferiu",
+        "criar",
+        "dias",
+        "drivers",
+        "fuxi",
+        "geovani",
+        "geovanitech0",
+        "h5d",
+        "havit",
+        "headset",
+        "https",
+        "manualmente",
+        "nosso",
+        "prime",
+        "tag",
+        "valor",
+        "www"
       ]
     }
   ]
