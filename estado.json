@@ -4,12 +4,12 @@
   "pelandobr": 104470,
   "cupons_desconto": 85081,
   "MerOliveira": 79550,
-  "_atualizado": "2026-12-05T21:19:23+00:00",
+  "_atualizado": "2026-12-05T21:20:28+00:00",
   "terabyteshopoficial": 130658,
   "OQMDVPROMO": 50091,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108091,
-  "PROMOSGERAISTJ": 39037,
+  "PROMOSGERAISTJ": 39038,
   "kleitechpromos": 137019,
   "bizoi_ofertas": 377858,
   "gtOFERTAS": 196232,
@@ -880,6 +880,33 @@
         "tat1109wt",
         "tws",
         "variam"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 104.94,
+      "t": 1796505621.316043,
+      "w": [
+        "1dm7acw",
+        "4kt1vnz",
+        "anuncio",
+        "armario",
+        "banheiro",
+        "bit",
+        "canal",
+        "cuba",
+        "gabinete",
+        "gerais",
+        "grupo",
+        "https",
+        "informatica",
+        "meli",
+        "ofertas",
+        "pequeno",
+        "promosgeraistj",
+        "suspenso",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
