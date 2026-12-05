@@ -4,7 +4,7 @@
   "pelandobr": 104398,
   "cupons_desconto": 85067,
   "MerOliveira": 79500,
-  "_atualizado": "2026-12-05T11:50:25+00:00",
+  "_atualizado": "2026-12-05T11:51:22+00:00",
   "terabyteshopoficial": 130613,
   "OQMDVPROMO": 50073,
   "OQMDVCADEIRAS": 884,
@@ -18,7 +18,7 @@
   "betechofertas": 61259,
   "marcustech": 29979,
   "marcustechofertas": 1079,
-  "ofertasbenevides": 107858,
+  "ofertasbenevides": 107859,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -312,6 +312,33 @@
         "usb",
         "wireless",
         "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 869.0,
+      "t": 1796471482.654718,
+      "w": [
+        "aliexpress",
+        "am5",
+        "b850m",
+        "benevidespromobot",
+        "bot",
+        "ddr5",
+        "descontos",
+        "https",
+        "mae",
+        "maxsun",
+        "ofertas",
+        "ofertasbenevides",
+        "ofertou",
+        "placa",
+        "pro",
+        "telegram",
+        "terabyte",
+        "terminator",
+        "txty",
+        "wifi"
       ]
     }
   ]
