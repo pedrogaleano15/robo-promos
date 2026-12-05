@@ -4,13 +4,13 @@
   "pelandobr": 104379,
   "cupons_desconto": 85063,
   "MerOliveira": 79488,
-  "_atualizado": "2026-12-05T01:47:20+00:00",
+  "_atualizado": "2026-12-05T01:48:27+00:00",
   "terabyteshopoficial": 130607,
   "OQMDVPROMO": 50071,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108031,
   "PROMOSGERAISTJ": 38994,
-  "kleitechpromos": 136773,
+  "kleitechpromos": 136774,
   "bizoi_ofertas": 377622,
   "gtOFERTAS": 196156,
   "pcdofafapromo": 74510,
@@ -1138,6 +1138,32 @@
         "oficial",
         "samsung",
         "vendido"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 133.0,
+      "t": 1796435303.656907,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0f1c3mrmf",
+        "gamer",
+        "h510",
+        "headset",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "lite",
+        "ll1",
+        "preto",
+        "ptbr",
+        "redragon",
+        "ref",
+        "tag",
+        "www",
+        "zeus"
       ]
     }
   ]
