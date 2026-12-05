@@ -4,13 +4,13 @@
   "pelandobr": 104423,
   "cupons_desconto": 85072,
   "MerOliveira": 79535,
-  "_atualizado": "2026-12-05T15:33:23+00:00",
+  "_atualizado": "2026-12-05T15:34:33+00:00",
   "terabyteshopoficial": 130629,
   "OQMDVPROMO": 50088,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108079,
   "PROMOSGERAISTJ": 39028,
-  "kleitechpromos": 136939,
+  "kleitechpromos": 136940,
   "bizoi_ofertas": 377733,
   "gtOFERTAS": 196196,
   "pcdofafapromo": 74534,
@@ -537,6 +537,26 @@
         "mid",
         "tower",
         "vidro"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 132.77,
+      "t": 1796484866.153814,
+      "w": [
+        "120mm",
+        "1zx5g1x",
+        "a60",
+        "air",
+        "anuncio",
+        "argb",
+        "branco",
+        "cooler",
+        "https",
+        "mach1",
+        "meli",
+        "resgate",
+        "typhoon"
       ]
     }
   ]
