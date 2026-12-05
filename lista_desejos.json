@@ -60,24 +60,6 @@
       "preco_minimo": 180
     },
     {
-      "nome": "Teclado",
-      "ativo": true,
-      "preco_maximo": 150,
-      "preco_minimo": 40,
-      "termos": [
-        "teclado"
-      ],
-      "excluir": [
-        "keycap",
-        "capa",
-        "pulseira",
-        "piano",
-        "musical",
-        "tablet",
-        "case"
-      ]
-    },
-    {
       "nome": "RTX 5060 8GB",
       "ativo": true,
       "preco_maximo": 2600,
