@@ -4,13 +4,13 @@
   "pelandobr": 104410,
   "cupons_desconto": 85069,
   "MerOliveira": 79521,
-  "_atualizado": "2026-12-05T13:34:27+00:00",
+  "_atualizado": "2026-12-05T13:35:23+00:00",
   "terabyteshopoficial": 130620,
   "OQMDVPROMO": 50083,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108071,
   "PROMOSGERAISTJ": 39017,
-  "kleitechpromos": 136890,
+  "kleitechpromos": 136893,
   "bizoi_ofertas": 377677,
   "gtOFERTAS": 196176,
   "pcdofafapromo": 74531,
@@ -499,6 +499,28 @@
         "preto",
         "produto",
         "shopee"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 121.0,
+      "t": 1796477718.527579,
+      "w": [
+        "120mm",
+        "907jarp8qq",
+        "a60",
+        "air",
+        "amd",
+        "aproveit4af",
+        "argb",
+        "branco",
+        "cooler",
+        "https",
+        "intel",
+        "mach1",
+        "produto",
+        "shopee",
+        "typhoon"
       ]
     }
   ]
