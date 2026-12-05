@@ -4,21 +4,21 @@
   "pelandobr": 104419,
   "cupons_desconto": 85072,
   "MerOliveira": 79533,
-  "_atualizado": "2026-12-05T15:10:26+00:00",
+  "_atualizado": "2026-12-05T15:11:21+00:00",
   "terabyteshopoficial": 130628,
   "OQMDVPROMO": 50087,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108078,
   "PROMOSGERAISTJ": 39027,
-  "kleitechpromos": 136929,
+  "kleitechpromos": 136930,
   "bizoi_ofertas": 377729,
-  "gtOFERTAS": 196193,
+  "gtOFERTAS": 196194,
   "pcdofafapromo": 74533,
   "promotop": 263541,
   "betechofertas": 61259,
   "marcustech": 29985,
   "marcustechofertas": 1081,
-  "ofertasbenevides": 107883,
+  "ofertasbenevides": 107884,
   "_enviados": [
     {
       "p": "SSD NVMe 1TB",
@@ -549,6 +549,36 @@
         "placa",
         "pro",
         "socket"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 288.0,
+      "t": 1796483481.152051,
+      "w": [
+        "120hz",
+        "1ms",
+        "22b30hm23",
+        "245qvmp",
+        "aliexpress",
+        "aoc",
+        "b30",
+        "benevidespromobot",
+        "bot",
+        "cor",
+        "descontos",
+        "full",
+        "gamer",
+        "gaming",
+        "https",
+        "larconectado",
+        "meli",
+        "monitor",
+        "ofertas",
+        "ofertasbenevides",
+        "preto",
+        "serie",
+        "telegram"
       ]
     }
   ]
