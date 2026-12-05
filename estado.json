@@ -4,13 +4,13 @@
   "pelandobr": 104379,
   "cupons_desconto": 85063,
   "MerOliveira": 79488,
-  "_atualizado": "2026-12-05T02:09:21+00:00",
+  "_atualizado": "2026-12-05T02:10:29+00:00",
   "terabyteshopoficial": 130607,
   "OQMDVPROMO": 50071,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108032,
   "PROMOSGERAISTJ": 38994,
-  "kleitechpromos": 136781,
+  "kleitechpromos": 136782,
   "bizoi_ofertas": 377622,
   "gtOFERTAS": 196156,
   "pcdofafapromo": 74511,
@@ -20,35 +20,6 @@
   "marcustechofertas": 1074,
   "ofertasbenevides": 107846,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 109.99,
-      "t": 1796392876.844909,
-      "w": [
-        "120mm",
-        "comeca",
-        "cooler",
-        "estavel",
-        "extrai",
-        "gabinete",
-        "grey",
-        "hardware",
-        "https",
-        "mais",
-        "noctua",
-        "overclock",
-        "p12",
-        "produto",
-        "que",
-        "redux",
-        "refrigeracao",
-        "tem",
-        "terabyteshop",
-        "tudo",
-        "voce",
-        "www"
-      ]
-    },
     {
       "p": "Teclado",
       "v": 109.99,
@@ -1164,6 +1135,30 @@
         "tag",
         "www",
         "zeus"
+      ]
+    },
+    {
+      "p": "Teclado",
+      "v": 49.99,
+      "t": 1796436623.115128,
+      "w": [
+        "47612f",
+        "combo",
+        "eioferta",
+        "gamer",
+        "https",
+        "legacy",
+        "lgtmpb",
+        "mouse",
+        "mousepad",
+        "ninja",
+        "preto",
+        "produto",
+        "rgb",
+        "teclado",
+        "terabyte",
+        "usb",
+        "vin"
       ]
     }
   ]
