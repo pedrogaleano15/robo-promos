@@ -4,13 +4,13 @@
   "pelandobr": 104485,
   "cupons_desconto": 85093,
   "MerOliveira": 79584,
-  "_atualizado": "2026-12-06T12:43:21+00:00",
+  "_atualizado": "2026-12-06T12:44:22+00:00",
   "terabyteshopoficial": 130686,
   "OQMDVPROMO": 50098,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108115,
   "PROMOSGERAISTJ": 39058,
-  "kleitechpromos": 137086,
+  "kleitechpromos": 137088,
   "bizoi_ofertas": 377918,
   "gtOFERTAS": 196244,
   "pcdofafapromo": 74576,
@@ -20,26 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107902,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 119.0,
-      "t": 1796517075.996744,
-      "w": [
-        "akyra",
-        "atx",
-        "eioferta",
-        "ff3c39",
-        "gabinete",
-        "gamer",
-        "https",
-        "mid",
-        "ninja",
-        "terabyte",
-        "tower",
-        "vidro",
-        "vin"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 185.0,
@@ -188,6 +168,25 @@
         "mwe",
         "plus",
         "preto"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 247.0,
+      "t": 1796561057.543745,
+      "w": [
+        "750w",
+        "7viwvriu6o",
+        "ativo",
+        "bronze",
+        "fonte",
+        "https",
+        "mach1",
+        "pfc",
+        "plus",
+        "preto",
+        "shopee",
+        "steady"
       ]
     }
   ]
