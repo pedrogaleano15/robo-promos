@@ -4,8 +4,8 @@
   "pelandobr": 104492,
   "cupons_desconto": 85103,
   "MerOliveira": 79642,
-  "_atualizado": "2026-12-06T20:02:24+00:00",
-  "terabyteshopoficial": 130723,
+  "_atualizado": "2026-12-06T20:03:20+00:00",
+  "terabyteshopoficial": 130724,
   "OQMDVPROMO": 50104,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108136,
@@ -520,6 +520,34 @@
         "terabyteshop",
         "tower",
         "vidro",
+        "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 129.99,
+      "t": 1796587390.871583,
+      "w": [
+        "adquira",
+        "agora",
+        "akyra",
+        "atx",
+        "branco",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "mab2fakyrawh",
+        "mid",
+        "ninja",
+        "partir",
+        "produto",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "white",
         "www"
       ]
     }
