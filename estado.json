@@ -4,13 +4,13 @@
   "pelandobr": 104485,
   "cupons_desconto": 85093,
   "MerOliveira": 79589,
-  "_atualizado": "2026-12-06T14:07:23+00:00",
+  "_atualizado": "2026-12-06T14:08:38+00:00",
   "terabyteshopoficial": 130693,
   "OQMDVPROMO": 50098,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108119,
   "PROMOSGERAISTJ": 39060,
-  "kleitechpromos": 137120,
+  "kleitechpromos": 137121,
   "bizoi_ofertas": 377932,
   "gtOFERTAS": 196246,
   "pcdofafapromo": 74577,
@@ -265,6 +265,37 @@
         "produto",
         "samsung",
         "vendido"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 260.0,
+      "t": 1796566110.411668,
+      "w": [
+        "15offeletro",
+        "1920x1080",
+        "240v",
+        "250cd",
+        "alto",
+        "amazon",
+        "aslisstl",
+        "b0fxrrj3gh",
+        "falantes",
+        "full",
+        "hdmi",
+        "https",
+        "integrados",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "monitor",
+        "polegadas",
+        "ptbr",
+        "ref",
+        "tag",
+        "vga",
+        "www"
       ]
     }
   ]
