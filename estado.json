@@ -4,7 +4,7 @@
   "pelandobr": 104485,
   "cupons_desconto": 85093,
   "MerOliveira": 79589,
-  "_atualizado": "2026-12-06T14:17:19+00:00",
+  "_atualizado": "2026-12-06T14:18:24+00:00",
   "terabyteshopoficial": 130693,
   "OQMDVPROMO": 50098,
   "OQMDVCADEIRAS": 885,
@@ -14,7 +14,7 @@
   "bizoi_ofertas": 377932,
   "gtOFERTAS": 196246,
   "pcdofafapromo": 74577,
-  "promotop": 263560,
+  "promotop": 263561,
   "betechofertas": 61259,
   "marcustech": 29987,
   "marcustechofertas": 1081,
@@ -296,6 +296,26 @@
         "tag",
         "vga",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 197.0,
+      "t": 1796566701.854363,
+      "w": [
+        "1jyufp7",
+        "abaixo",
+        "beneficio",
+        "branco",
+        "buds",
+        "core",
+        "custo",
+        "excelente",
+        "galaxy",
+        "https",
+        "meli",
+        "resgate",
+        "samsung"
       ]
     }
   ]
