@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 55906,
+  "pichauofertas": 55907,
   "ofertaskabum": 9277,
   "pelandobr": 104485,
   "cupons_desconto": 85097,
-  "MerOliveira": 79601,
-  "_atualizado": "2026-12-06T15:21:25+00:00",
+  "MerOliveira": 79602,
+  "_atualizado": "2026-12-06T15:22:23+00:00",
   "terabyteshopoficial": 130699,
   "OQMDVPROMO": 50100,
   "OQMDVCADEIRAS": 885,
@@ -20,32 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107903,
   "_enviados": [
-    {
-      "p": "SSD NVMe 1TB",
-      "v": 774.47,
-      "t": 1796527099.460823,
-      "w": [
-        "1tb",
-        "8pnsiiwqxi",
-        "adm",
-        "alerta",
-        "bot",
-        "conferiu",
-        "criar",
-        "descontos",
-        "fafapromobot",
-        "geovani",
-        "https",
-        "kingston",
-        "manualmente",
-        "nosso",
-        "nv3",
-        "pcie",
-        "shopee",
-        "ssd",
-        "valor"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 109.99,
@@ -339,6 +313,22 @@
         "ouvido",
         "ruido",
         "samsung"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 269.99,
+      "t": 1796570531.05312,
+      "w": [
+        "650w",
+        "ativo",
+        "c650",
+        "fonte",
+        "gold",
+        "nzxt",
+        "pfc",
+        "plus",
+        "preto"
       ]
     }
   ]
