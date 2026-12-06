@@ -4,7 +4,7 @@
   "pelandobr": 104485,
   "cupons_desconto": 85096,
   "MerOliveira": 79590,
-  "_atualizado": "2026-12-06T14:44:29+00:00",
+  "_atualizado": "2026-12-06T14:45:31+00:00",
   "terabyteshopoficial": 130696,
   "OQMDVPROMO": 50098,
   "OQMDVCADEIRAS": 885,
@@ -15,7 +15,7 @@
   "gtOFERTAS": 196246,
   "pcdofafapromo": 74577,
   "promotop": 263562,
-  "betechofertas": 61261,
+  "betechofertas": 61262,
   "marcustech": 29987,
   "marcustechofertas": 1081,
   "ofertasbenevides": 107902,
@@ -315,6 +315,29 @@
         "https",
         "meli",
         "resgate",
+        "samsung"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 185.39,
+      "t": 1796568329.245054,
+      "w": [
+        "amzlink",
+        "az09wtnzirnbm",
+        "buds",
+        "cancelamento",
+        "core",
+        "fio",
+        "fone",
+        "galaxy",
+        "https",
+        "inteligente",
+        "interprete",
+        "limitadas",
+        "ofertas",
+        "ouvido",
+        "ruido",
         "samsung"
       ]
     }
