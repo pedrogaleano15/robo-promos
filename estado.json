@@ -4,9 +4,9 @@
   "pelandobr": 104485,
   "cupons_desconto": 85103,
   "MerOliveira": 79639,
-  "_atualizado": "2026-12-06T18:43:21+00:00",
+  "_atualizado": "2026-12-06T18:44:27+00:00",
   "terabyteshopoficial": 130716,
-  "OQMDVPROMO": 50103,
+  "OQMDVPROMO": 50104,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108134,
   "PROMOSGERAISTJ": 39069,
@@ -18,7 +18,7 @@
   "betechofertas": 61273,
   "marcustech": 29988,
   "marcustechofertas": 1081,
-  "ofertasbenevides": 107908,
+  "ofertasbenevides": 107909,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -468,6 +468,32 @@
         "samsung",
         "www",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 753.0,
+      "t": 1796582657.535485,
+      "w": [
+        "10x",
+        "1tb",
+        "2500mb",
+        "3200mb",
+        "amazon",
+        "anuncio",
+        "b0cn3n3591",
+        "bless0ba",
+        "gravacao",
+        "https",
+        "juros",
+        "leitura",
+        "nvme",
+        "parcelado",
+        "plus",
+        "sandisk",
+        "ssd",
+        "tag",
+        "www"
       ]
     }
   ]
