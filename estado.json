@@ -4,13 +4,13 @@
   "pelandobr": 104485,
   "cupons_desconto": 85093,
   "MerOliveira": 79589,
-  "_atualizado": "2026-12-06T13:16:28+00:00",
+  "_atualizado": "2026-12-06T13:17:19+00:00",
   "terabyteshopoficial": 130688,
   "OQMDVPROMO": 50098,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108116,
   "PROMOSGERAISTJ": 39059,
-  "kleitechpromos": 137103,
+  "kleitechpromos": 137104,
   "bizoi_ofertas": 377918,
   "gtOFERTAS": 196244,
   "pcdofafapromo": 74576,
@@ -246,6 +246,28 @@
         "ryzen",
         "serie",
         "suporta"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 119.99,
+      "t": 1796563034.152274,
+      "w": [
+        "120mm",
+        "180w",
+        "1qexgaz",
+        "air",
+        "cooler",
+        "fan",
+        "frost",
+        "ghost",
+        "https",
+        "meli",
+        "pcyes",
+        "promotech",
+        "pulse",
+        "tdp",
+        "white"
       ]
     }
   ]
