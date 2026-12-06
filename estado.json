@@ -4,13 +4,13 @@
   "pelandobr": 104485,
   "cupons_desconto": 85097,
   "MerOliveira": 79621,
-  "_atualizado": "2026-12-06T16:27:26+00:00",
+  "_atualizado": "2026-12-06T16:28:22+00:00",
   "terabyteshopoficial": 130704,
   "OQMDVPROMO": 50101,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108128,
   "PROMOSGERAISTJ": 39064,
-  "kleitechpromos": 137153,
+  "kleitechpromos": 137154,
   "bizoi_ofertas": 377982,
   "gtOFERTAS": 196246,
   "pcdofafapromo": 74579,
@@ -393,6 +393,34 @@
         "tag",
         "www",
         "zeus"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 350.55,
+      "t": 1796574497.495056,
+      "w": [
+        "700w",
+        "amazon",
+        "aslisstl",
+        "ativo",
+        "b07v5vxn91",
+        "fonte",
+        "gamemax",
+        "gold",
+        "gx700",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "pfc",
+        "plus",
+        "preto",
+        "ptbr",
+        "ref",
+        "tag",
+        "www"
       ]
     }
   ]
