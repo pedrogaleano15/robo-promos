@@ -4,11 +4,11 @@
   "pelandobr": 104493,
   "cupons_desconto": 85103,
   "MerOliveira": 79643,
-  "_atualizado": "2026-12-06T20:24:27+00:00",
+  "_atualizado": "2026-12-06T20:25:25+00:00",
   "terabyteshopoficial": 130725,
   "OQMDVPROMO": 50104,
   "OQMDVCADEIRAS": 885,
-  "TJGOFERTASs": 108136,
+  "TJGOFERTASs": 108138,
   "PROMOSGERAISTJ": 39072,
   "kleitechpromos": 137173,
   "bizoi_ofertas": 378022,
@@ -549,6 +549,37 @@
         "vidro",
         "white",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 129.0,
+      "t": 1796588719.053174,
+      "w": [
+        "000rtjkd",
+        "4kt1vnz",
+        "akyra",
+        "anuncio",
+        "aoferta",
+        "atx",
+        "bit",
+        "canal",
+        "gabinete",
+        "gamer",
+        "gerais",
+        "grupo",
+        "https",
+        "informatica",
+        "mid",
+        "net",
+        "ninja",
+        "ofertas",
+        "promosgeraistj",
+        "terabyte",
+        "tjgofertass",
+        "tower",
+        "whatsapp",
+        "white"
       ]
     }
   ]
