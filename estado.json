@@ -4,69 +4,22 @@
   "pelandobr": 104483,
   "cupons_desconto": 85084,
   "MerOliveira": 79559,
-  "_atualizado": "2026-12-06T00:30:25+00:00",
+  "_atualizado": "2026-12-06T00:31:21+00:00",
   "terabyteshopoficial": 130674,
   "OQMDVPROMO": 50092,
   "OQMDVCADEIRAS": 884,
   "TJGOFERTASs": 108102,
   "PROMOSGERAISTJ": 39043,
-  "kleitechpromos": 137044,
+  "kleitechpromos": 137045,
   "bizoi_ofertas": 377885,
   "gtOFERTAS": 196242,
-  "pcdofafapromo": 74558,
+  "pcdofafapromo": 74559,
   "promotop": 263557,
   "betechofertas": 61259,
   "marcustech": 29987,
   "marcustechofertas": 1081,
   "ofertasbenevides": 107890,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 139.99,
-      "t": 1796472860.979664,
-      "w": [
-        "004olqpm",
-        "4kt1vnz",
-        "anuncio",
-        "aoferta",
-        "atx",
-        "bit",
-        "canal",
-        "gabinete",
-        "gamer",
-        "gerais",
-        "grupo",
-        "https",
-        "informatica",
-        "joturn",
-        "kalkan",
-        "mid",
-        "net",
-        "ofertas",
-        "pro",
-        "promosgeraistj",
-        "terabyte",
-        "tjgofertass",
-        "tower",
-        "whatsapp"
-      ]
-    },
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 399.99,
-      "t": 1796472969.030376,
-      "w": [
-        "750w",
-        "atx",
-        "cooler",
-        "fonte",
-        "gold",
-        "master",
-        "mwe",
-        "plus",
-        "preto"
-      ]
-    },
     {
       "p": "Fonte 650W+ 80 Plus",
       "v": 319.99,
@@ -1070,6 +1023,26 @@
         "promosgeraistj",
         "tjgofertass",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 119.0,
+      "t": 1796517075.996744,
+      "w": [
+        "akyra",
+        "atx",
+        "eioferta",
+        "ff3c39",
+        "gabinete",
+        "gamer",
+        "https",
+        "mid",
+        "ninja",
+        "terabyte",
+        "tower",
+        "vidro",
+        "vin"
       ]
     }
   ]
