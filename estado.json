@@ -4,13 +4,13 @@
   "pelandobr": 104485,
   "cupons_desconto": 85093,
   "MerOliveira": 79589,
-  "_atualizado": "2026-12-06T13:59:19+00:00",
+  "_atualizado": "2026-12-06T14:00:31+00:00",
   "terabyteshopoficial": 130691,
   "OQMDVPROMO": 50098,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108119,
   "PROMOSGERAISTJ": 39059,
-  "kleitechpromos": 137118,
+  "kleitechpromos": 137119,
   "bizoi_ofertas": 377932,
   "gtOFERTAS": 196244,
   "pcdofafapromo": 74576,
@@ -20,30 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107902,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 185.0,
-      "t": 1796520797.154477,
-      "w": [
-        "4jnxzgv",
-        "amzn",
-        "anuncio",
-        "buds",
-        "cancelamento",
-        "core",
-        "estoque",
-        "fio",
-        "fone",
-        "galaxy",
-        "https",
-        "inteligente",
-        "interprete",
-        "ouvido",
-        "ruido",
-        "samsung",
-        "variam"
-      ]
-    },
     {
       "p": "SSD NVMe 1TB",
       "v": 774.47,
@@ -268,6 +244,27 @@
         "pulse",
         "tdp",
         "white"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 197.0,
+      "t": 1796565626.854175,
+      "w": [
+        "19c1r99",
+        "ative",
+        "buds",
+        "core",
+        "fone",
+        "galaxy",
+        "https",
+        "meli",
+        "oficial",
+        "ouvido",
+        "pagina",
+        "produto",
+        "samsung",
+        "vendido"
       ]
     }
   ]
