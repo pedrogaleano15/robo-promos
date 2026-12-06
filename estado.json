@@ -4,14 +4,14 @@
   "pelandobr": 104485,
   "cupons_desconto": 85100,
   "MerOliveira": 79631,
-  "_atualizado": "2026-12-06T17:35:37+00:00",
+  "_atualizado": "2026-12-06T17:36:29+00:00",
   "terabyteshopoficial": 130710,
   "OQMDVPROMO": 50102,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108132,
   "PROMOSGERAISTJ": 39066,
   "kleitechpromos": 137162,
-  "bizoi_ofertas": 378000,
+  "bizoi_ofertas": 378004,
   "gtOFERTAS": 196250,
   "pcdofafapromo": 74580,
   "promotop": 263566,
@@ -449,6 +449,25 @@
         "tjgofertass",
         "whatsapp",
         "zeus"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 215.0,
+      "t": 1796578582.620318,
+      "w": [
+        "branco",
+        "buds",
+        "core",
+        "cupons",
+        "galaxy",
+        "https",
+        "livre",
+        "mercado",
+        "produto",
+        "samsung",
+        "www",
+        "zedesconto"
       ]
     }
   ]
