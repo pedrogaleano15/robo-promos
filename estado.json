@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 55901,
+  "pichauofertas": 55902,
   "ofertaskabum": 9277,
   "pelandobr": 104485,
   "cupons_desconto": 85093,
   "MerOliveira": 79584,
-  "_atualizado": "2026-12-06T12:45:28+00:00",
+  "_atualizado": "2026-12-06T12:46:24+00:00",
   "terabyteshopoficial": 130686,
   "OQMDVPROMO": 50098,
   "OQMDVCADEIRAS": 885,
@@ -187,6 +187,23 @@
         "preto",
         "shopee",
         "steady"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 139.99,
+      "t": 1796561172.990719,
+      "w": [
+        "aigo",
+        "darkflash",
+        "gabinete",
+        "gamer",
+        "lateral",
+        "m305",
+        "mid",
+        "preto",
+        "tower",
+        "vidro"
       ]
     }
   ]
