@@ -4,13 +4,13 @@
   "pelandobr": 104485,
   "cupons_desconto": 85100,
   "MerOliveira": 79631,
-  "_atualizado": "2026-12-06T17:10:24+00:00",
+  "_atualizado": "2026-12-06T17:11:26+00:00",
   "terabyteshopoficial": 130708,
   "OQMDVPROMO": 50102,
   "OQMDVCADEIRAS": 885,
-  "TJGOFERTASs": 108128,
+  "TJGOFERTASs": 108132,
   "PROMOSGERAISTJ": 39066,
-  "kleitechpromos": 137159,
+  "kleitechpromos": 137160,
   "bizoi_ofertas": 377982,
   "gtOFERTAS": 196250,
   "pcdofafapromo": 74579,
@@ -421,6 +421,34 @@
         "ref",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 130.0,
+      "t": 1796577079.274659,
+      "w": [
+        "4kt1vnz",
+        "4sx2w2z",
+        "amzn",
+        "anuncio",
+        "bit",
+        "canal",
+        "gamer",
+        "gerais",
+        "grupo",
+        "h510",
+        "headset",
+        "https",
+        "informatica",
+        "lite",
+        "ofertas",
+        "preto",
+        "promosgeraistj",
+        "redragon",
+        "tjgofertass",
+        "whatsapp",
+        "zeus"
       ]
     }
   ]
