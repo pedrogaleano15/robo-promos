@@ -4,13 +4,13 @@
   "pelandobr": 104657,
   "cupons_desconto": 85132,
   "MerOliveira": 80097,
-  "_atualizado": "2026-12-07T23:51:33+00:00",
+  "_atualizado": "2026-12-07T23:52:27+00:00",
   "terabyteshopoficial": 130820,
   "OQMDVPROMO": 50261,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108342,
   "PROMOSGERAISTJ": 39265,
-  "kleitechpromos": 137536,
+  "kleitechpromos": 137537,
   "bizoi_ofertas": 378698,
   "gtOFERTAS": 196469,
   "pcdofafapromo": 74667,
@@ -20,38 +20,6 @@
   "marcustechofertas": 1108,
   "ofertasbenevides": 108315,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 67.06,
-      "t": 1796643623.174151,
-      "w": [
-        "amazon",
-        "anuncio",
-        "aslisstl",
-        "b0dggt9plb",
-        "bateria",
-        "bluetooth",
-        "duracao",
-        "fio",
-        "fone",
-        "havit",
-        "horas",
-        "https",
-        "kleitostech",
-        "language",
-        "linkcode",
-        "ll1",
-        "ouvido",
-        "preto",
-        "produto",
-        "ptbr",
-        "ref",
-        "resgate",
-        "tag",
-        "tw982",
-        "www"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 63.0,
@@ -1024,6 +992,30 @@
         "site",
         "somente",
         "tdp2"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 109.0,
+      "t": 1796687539.93841,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0fjmhmcbz",
+        "bluetooth",
+        "headphone",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "philips",
+        "produto",
+        "ptbr",
+        "ref",
+        "tag",
+        "tah2300bk",
+        "www"
       ]
     }
   ]
