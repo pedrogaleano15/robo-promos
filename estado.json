@@ -1,17 +1,17 @@
 {
-  "pichauofertas": 55928,
+  "pichauofertas": 55929,
   "ofertaskabum": 9279,
   "pelandobr": 104577,
   "cupons_desconto": 85120,
   "MerOliveira": 79937,
-  "_atualizado": "2026-12-07T15:41:25+00:00",
+  "_atualizado": "2026-12-07T15:42:29+00:00",
   "terabyteshopoficial": 130778,
   "OQMDVPROMO": 50204,
   "OQMDVCADEIRAS": 890,
   "TJGOFERTASs": 108238,
   "PROMOSGERAISTJ": 39186,
   "kleitechpromos": 137363,
-  "bizoi_ofertas": 378367,
+  "bizoi_ofertas": 378368,
   "gtOFERTAS": 196345,
   "pcdofafapromo": 74627,
   "promotop": 263604,
@@ -429,6 +429,21 @@
         "preto",
         "redragon",
         "zeus"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 139.99,
+      "t": 1796658133.176278,
+      "w": [
+        "40mm",
+        "bluetooth",
+        "drivers",
+        "headphone",
+        "melobuds",
+        "preto",
+        "pro",
+        "qcy"
       ]
     }
   ]
