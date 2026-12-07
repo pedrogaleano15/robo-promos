@@ -4,8 +4,8 @@
   "pelandobr": 104520,
   "cupons_desconto": 85110,
   "MerOliveira": 79646,
-  "_atualizado": "2026-12-07T00:00:36+00:00",
-  "terabyteshopoficial": 130741,
+  "_atualizado": "2026-12-07T00:01:25+00:00",
+  "terabyteshopoficial": 130743,
   "OQMDVPROMO": 50108,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108142,
@@ -20,40 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107913,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 109.99,
-      "t": 1796557270.792578,
-      "w": [
-        "120mm",
-        "90da0090",
-        "ano",
-        "aplica",
-        "argb",
-        "asus",
-        "b00000",
-        "basica",
-        "cooler",
-        "desempenho",
-        "estavel",
-        "fisica",
-        "gabinete",
-        "gaming",
-        "https",
-        "inteiro",
-        "lento",
-        "preto",
-        "produto",
-        "pwm",
-        "quente",
-        "simples",
-        "solucao",
-        "terabyteshop",
-        "tr120",
-        "tuf",
-        "www"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 119.0,
@@ -580,6 +546,31 @@
         "tower",
         "whatsapp",
         "white"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 345.99,
+      "t": 1796601671.900489,
+      "w": [
+        "750w",
+        "a750bn",
+        "adquira",
+        "agora",
+        "ativo",
+        "bronze",
+        "fonte",
+        "https",
+        "mag",
+        "msi",
+        "partir",
+        "pcie5",
+        "pfc",
+        "plus",
+        "preto",
+        "produto",
+        "terabyteshop",
+        "www"
       ]
     }
   ]
