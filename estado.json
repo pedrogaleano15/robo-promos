@@ -4,47 +4,22 @@
   "pelandobr": 104520,
   "cupons_desconto": 85110,
   "MerOliveira": 79646,
-  "_atualizado": "2026-12-07T00:07:26+00:00",
+  "_atualizado": "2026-12-07T00:08:29+00:00",
   "terabyteshopoficial": 130743,
   "OQMDVPROMO": 50108,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108143,
   "PROMOSGERAISTJ": 39077,
   "kleitechpromos": 137190,
-  "bizoi_ofertas": 378122,
+  "bizoi_ofertas": 378129,
   "gtOFERTAS": 196250,
   "pcdofafapromo": 74588,
-  "promotop": 263568,
+  "promotop": 263569,
   "betechofertas": 61278,
   "marcustech": 29991,
   "marcustechofertas": 1081,
   "ofertasbenevides": 107914,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 119.0,
-      "t": 1796558840.959847,
-      "w": [
-        "amazon",
-        "aslisstl",
-        "b0ff6jkggv",
-        "fone",
-        "gamer",
-        "h2015d",
-        "havit",
-        "headset",
-        "https",
-        "kleitostech",
-        "language",
-        "linkcode",
-        "ll1",
-        "ouvido",
-        "ptbr",
-        "ref",
-        "tag",
-        "www"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 170.0,
@@ -571,6 +546,27 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 218.0,
+      "t": 1796602102.797825,
+      "w": [
+        "1eptdza",
+        "bluetooth",
+        "buds",
+        "core",
+        "cupons",
+        "fone",
+        "galaxy",
+        "https",
+        "mais",
+        "meli",
+        "ofertas",
+        "preto",
+        "samsung",
+        "zedesconto"
       ]
     }
   ]
