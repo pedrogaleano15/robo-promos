@@ -1,24 +1,24 @@
 {
   "pichauofertas": 55921,
   "ofertaskabum": 9277,
-  "pelandobr": 104556,
+  "pelandobr": 104557,
   "cupons_desconto": 85116,
-  "MerOliveira": 79874,
-  "_atualizado": "2026-12-07T13:29:20+00:00",
+  "MerOliveira": 79876,
+  "_atualizado": "2026-12-07T13:30:31+00:00",
   "terabyteshopoficial": 130766,
-  "OQMDVPROMO": 50195,
+  "OQMDVPROMO": 50196,
   "OQMDVCADEIRAS": 890,
-  "TJGOFERTASs": 108220,
+  "TJGOFERTASs": 108221,
   "PROMOSGERAISTJ": 39149,
   "kleitechpromos": 137319,
   "bizoi_ofertas": 378253,
   "gtOFERTAS": 196301,
-  "pcdofafapromo": 74616,
+  "pcdofafapromo": 74617,
   "promotop": 263595,
   "betechofertas": 61283,
   "marcustech": 30012,
   "marcustechofertas": 1086,
-  "ofertasbenevides": 108200,
+  "ofertasbenevides": 108202,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -460,6 +460,33 @@
         "soundcore",
         "sujeitos",
         "tech"
+      ]
+    },
+    {
+      "p": "Ryzen 7 7700 / 7700X / 9700X",
+      "v": 1349.0,
+      "t": 1796650224.19172,
+      "w": [
+        "9700x",
+        "97xlibretx",
+        "aba",
+        "aliexpress",
+        "amd",
+        "anuncio",
+        "aperte",
+        "app",
+        "brasil",
+        "c3g4eva5",
+        "click",
+        "funcionar",
+        "https",
+        "libretx97x",
+        "moedas",
+        "novo",
+        "processador",
+        "ryzen",
+        "site",
+        "tdp6"
       ]
     }
   ]
