@@ -4,8 +4,8 @@
   "pelandobr": 104520,
   "cupons_desconto": 85110,
   "MerOliveira": 79646,
-  "_atualizado": "2026-12-07T00:34:21+00:00",
-  "terabyteshopoficial": 130744,
+  "_atualizado": "2026-12-07T00:35:29+00:00",
+  "terabyteshopoficial": 130745,
   "OQMDVPROMO": 50108,
   "OQMDVCADEIRAS": 885,
   "TJGOFERTASs": 108143,
@@ -20,47 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107914,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 170.0,
-      "t": 1796559141.44192,
-      "w": [
-        "argb",
-        "barra",
-        "eioferta",
-        "esquenta",
-        "fans",
-        "fume",
-        "gabinete",
-        "gamer",
-        "glass",
-        "https",
-        "kabum",
-        "lateral",
-        "led",
-        "mode",
-        "preto",
-        "rise",
-        "vidro",
-        "vin"
-      ]
-    },
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 339.99,
-      "t": 1796559373.011132,
-      "w": [
-        "650w",
-        "atx",
-        "cooler",
-        "fonte",
-        "gold",
-        "master",
-        "mwe",
-        "plus",
-        "preto"
-      ]
-    },
     {
       "p": "Fonte 650W+ 80 Plus",
       "v": 247.0,
@@ -567,6 +526,31 @@
         "preto",
         "samsung",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 339.99,
+      "t": 1796603714.887568,
+      "w": [
+        "650w",
+        "a650gn",
+        "adquira",
+        "agora",
+        "ativo",
+        "atx",
+        "fonte",
+        "gold",
+        "https",
+        "mag",
+        "msi",
+        "partir",
+        "pfc",
+        "plus",
+        "preto",
+        "produto",
+        "terabyteshop",
+        "www"
       ]
     }
   ]
