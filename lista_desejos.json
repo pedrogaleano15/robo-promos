@@ -493,21 +493,73 @@
       ]
     },
     {
-      "nome": "Suporte de TV (parede)",
+      "nome": "Suporte TV/monitor (parede ou preso na mesa)",
       "ativo": true,
       "preco_maximo": 100,
       "preco_minimo": 25,
       "termos": [
         "suporte",
-        "tv|televis|monitor"
+        "tv|televis|monitor",
+        "parede|articulad|braco|morsa|grampo|fixacao|fixar|pistao|mola|vesa|giratorio|basculante|inclinavel"
       ],
       "excluir": [
-        "controle",
+        "elevado",
+        "elevador",
+        "prateleira",
+        "estante",
+        "mesinha",
+        "mesa portatil",
+        "mesa dobravel",
+        "base para monitor",
+        "base de monitor",
+        "organizador",
+        "gaveta",
+        "para cama",
+        "de colo",
         "celular",
-        "notebook",
+        "tablet",
+        "controle",
         "headset",
         "fone",
-        "teto"
+        "teto",
+        "caixa de som",
+        "notebook",
+        "duplo",
+        "dois monitores",
+        "2 monitores"
+      ]
+    },
+    {
+      "nome": "Suporte duplo ou monitor + notebook",
+      "ativo": true,
+      "preco_maximo": 220,
+      "preco_minimo": 50,
+      "termos": [
+        "suporte",
+        "duplo|dois monitores|2 monitores|monitor e notebook|monitor + notebook|monitor/notebook|com bandeja|bandeja para notebook|notebook e monitor|monitor com notebook",
+        "parede|articulad|braco|morsa|grampo|fixacao|fixar|pistao|mola|vesa|giratorio|basculante|inclinavel|mesa"
+      ],
+      "excluir": [
+        "elevado",
+        "elevador",
+        "prateleira",
+        "estante",
+        "mesinha",
+        "mesa portatil",
+        "mesa dobravel",
+        "base para monitor",
+        "base de monitor",
+        "organizador",
+        "gaveta",
+        "para cama",
+        "de colo",
+        "celular",
+        "tablet",
+        "controle",
+        "headset",
+        "fone",
+        "teto",
+        "caixa de som"
       ]
     },
     {
