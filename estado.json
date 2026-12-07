@@ -4,12 +4,12 @@
   "pelandobr": 104578,
   "cupons_desconto": 85120,
   "MerOliveira": 79938,
-  "_atualizado": "2026-12-07T15:47:22+00:00",
+  "_atualizado": "2026-12-07T15:48:28+00:00",
   "terabyteshopoficial": 130778,
   "OQMDVPROMO": 50204,
   "OQMDVCADEIRAS": 890,
-  "TJGOFERTASs": 108238,
-  "PROMOSGERAISTJ": 39189,
+  "TJGOFERTASs": 108239,
+  "PROMOSGERAISTJ": 39190,
   "kleitechpromos": 137363,
   "bizoi_ofertas": 378368,
   "gtOFERTAS": 196345,
@@ -18,7 +18,7 @@
   "betechofertas": 61290,
   "marcustech": 30014,
   "marcustechofertas": 1097,
-  "ofertasbenevides": 108227,
+  "ofertasbenevides": 108228,
   "_enviados": [
     {
       "p": "Monitor provisório 21,5–24\"",
@@ -444,6 +444,37 @@
         "preto",
         "pro",
         "qcy"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 208.0,
+      "t": 1796658499.688948,
+      "w": [
+        "2jz3j3c",
+        "4ghz",
+        "4kt1vnz",
+        "anuncio",
+        "bit",
+        "bluetooth",
+        "canal",
+        "fio",
+        "fuxi",
+        "gamer",
+        "gerais",
+        "grupo",
+        "h7se",
+        "havit",
+        "headset",
+        "https",
+        "informatica",
+        "juros",
+        "meli",
+        "ofertas",
+        "ofertatechcasa",
+        "promosgeraistj",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
