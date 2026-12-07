@@ -119,7 +119,16 @@ def extrair_precos(texto_norm: str):
 
 def termo_bate(termo: str, texto_norm: str) -> bool:
     """'a|b|c' = qualquer uma das alternativas aparece no texto."""
-    return any(normalizar(alt).strip() in texto_norm for alt in termo.split("|") if alt.strip())
+    # Cada alternativa precisa começar no início de uma palavra: "fone" não bate
+    # em "microfone", "5060" não bate em "15060" (mas bate em "rtx5060").
+    for alt in termo.split("|"):
+        alt = normalizar(alt).strip()
+        if not alt:
+            continue
+        borda = r"(?<![a-z0-9])" if alt[0].isalpha() else (r"(?<![0-9])" if alt[0].isdigit() else "")
+        if re.search(borda + re.escape(alt), texto_norm):
+            return True
+    return False
 
 
 def produto_bate(produto: dict, trecho_norm: str) -> bool:
