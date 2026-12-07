@@ -4,11 +4,11 @@
   "pelandobr": 104522,
   "cupons_desconto": 85113,
   "MerOliveira": 79655,
-  "_atualizado": "2026-12-07T02:24:24+00:00",
+  "_atualizado": "2026-12-07T02:25:23+00:00",
   "terabyteshopoficial": 130747,
   "OQMDVPROMO": 50110,
   "OQMDVCADEIRAS": 885,
-  "TJGOFERTASs": 108143,
+  "TJGOFERTASs": 108144,
   "PROMOSGERAISTJ": 39079,
   "kleitechpromos": 137192,
   "bizoi_ofertas": 378134,
@@ -20,178 +20,6 @@
   "marcustechofertas": 1081,
   "ofertasbenevides": 107914,
   "_enviados": [
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 247.0,
-      "t": 1796561057.543745,
-      "w": [
-        "750w",
-        "7viwvriu6o",
-        "ativo",
-        "bronze",
-        "fonte",
-        "https",
-        "mach1",
-        "pfc",
-        "plus",
-        "preto",
-        "shopee",
-        "steady"
-      ]
-    },
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 139.99,
-      "t": 1796561172.990719,
-      "w": [
-        "aigo",
-        "darkflash",
-        "gabinete",
-        "gamer",
-        "lateral",
-        "m305",
-        "mid",
-        "preto",
-        "tower",
-        "vidro"
-      ]
-    },
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 252.07,
-      "t": 1796561954.46418,
-      "w": [
-        "1dqz3r6",
-        "650w",
-        "airflow",
-        "atx",
-        "bronze",
-        "cabo",
-        "fonte",
-        "forca",
-        "gstorm",
-        "https",
-        "meli",
-        "plus",
-        "promotech"
-      ]
-    },
-    {
-      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
-      "v": 598.0,
-      "t": 1796562562.07207,
-      "w": [
-        "18m5wif",
-        "am5",
-        "asrock",
-        "b650m",
-        "ddr5",
-        "https",
-        "mae",
-        "matx",
-        "meli",
-        "pcie",
-        "placa",
-        "promotech",
-        "ryzen",
-        "serie",
-        "suporta"
-      ]
-    },
-    {
-      "p": "Air cooler para processador",
-      "v": 119.99,
-      "t": 1796563034.152274,
-      "w": [
-        "120mm",
-        "180w",
-        "1qexgaz",
-        "air",
-        "cooler",
-        "fan",
-        "frost",
-        "ghost",
-        "https",
-        "meli",
-        "pcyes",
-        "promotech",
-        "pulse",
-        "tdp",
-        "white"
-      ]
-    },
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 197.0,
-      "t": 1796565626.854175,
-      "w": [
-        "19c1r99",
-        "ative",
-        "buds",
-        "core",
-        "fone",
-        "galaxy",
-        "https",
-        "meli",
-        "oficial",
-        "ouvido",
-        "pagina",
-        "produto",
-        "samsung",
-        "vendido"
-      ]
-    },
-    {
-      "p": "Monitor provisório 21,5–24\"",
-      "v": 260.0,
-      "t": 1796566110.411668,
-      "w": [
-        "15offeletro",
-        "1920x1080",
-        "240v",
-        "250cd",
-        "alto",
-        "amazon",
-        "aslisstl",
-        "b0fxrrj3gh",
-        "falantes",
-        "full",
-        "hdmi",
-        "https",
-        "integrados",
-        "kleitostech",
-        "language",
-        "linkcode",
-        "ll1",
-        "monitor",
-        "polegadas",
-        "ptbr",
-        "ref",
-        "tag",
-        "vga",
-        "www"
-      ]
-    },
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 197.0,
-      "t": 1796566701.854363,
-      "w": [
-        "1jyufp7",
-        "abaixo",
-        "beneficio",
-        "branco",
-        "buds",
-        "core",
-        "custo",
-        "excelente",
-        "galaxy",
-        "https",
-        "meli",
-        "resgate",
-        "samsung"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 185.39,
@@ -551,6 +379,34 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 151.9,
+      "t": 1796610316.983203,
+      "w": [
+        "3xtirws",
+        "4kt1vnz",
+        "amzn",
+        "anuncio",
+        "bit",
+        "black",
+        "canal",
+        "gabinete",
+        "gamer",
+        "gerais",
+        "gkribv",
+        "grupo",
+        "https",
+        "informatica",
+        "kauri",
+        "ofertas",
+        "pcyes",
+        "promosgeraistj",
+        "tjgofertass",
+        "vulcan",
+        "whatsapp"
       ]
     }
   ]
