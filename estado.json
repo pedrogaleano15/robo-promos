@@ -4,9 +4,9 @@
   "pelandobr": 104755,
   "cupons_desconto": 85152,
   "MerOliveira": 80271,
-  "_atualizado": "2026-12-08T19:19:26+00:00",
+  "_atualizado": "2026-12-08T19:20:27+00:00",
   "terabyteshopoficial": 130985,
-  "OQMDVPROMO": 50341,
+  "OQMDVPROMO": 50342,
   "OQMDVCADEIRAS": 894,
   "TJGOFERTASs": 108462,
   "PROMOSGERAISTJ": 39370,
@@ -14,11 +14,11 @@
   "bizoi_ofertas": 379103,
   "gtOFERTAS": 196671,
   "pcdofafapromo": 74730,
-  "promotop": 263685,
+  "promotop": 263686,
   "betechofertas": 61337,
   "marcustech": 30045,
   "marcustechofertas": 1108,
-  "ofertasbenevides": 108442,
+  "ofertasbenevides": 108443,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -964,6 +964,36 @@
         "produto",
         "suporte",
         "terabyteshop",
+        "www"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 612.88,
+      "t": 1796757618.954142,
+      "w": [
+        "1tb",
+        "amazon",
+        "anuncio",
+        "armazenamento",
+        "b0brqrsm3k",
+        "bless0ba",
+        "desktop",
+        "estado",
+        "gen3x4",
+        "https",
+        "inland",
+        "interna",
+        "laptop",
+        "memoria",
+        "nand",
+        "nvme",
+        "pcie",
+        "solido",
+        "ssd",
+        "tag",
+        "tn320",
+        "unidade",
         "www"
       ]
     }
