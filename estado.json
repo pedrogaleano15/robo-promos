@@ -4,15 +4,15 @@
   "pelandobr": 104727,
   "cupons_desconto": 85146,
   "MerOliveira": 80229,
-  "_atualizado": "2026-12-08T16:17:21+00:00",
+  "_atualizado": "2026-12-08T16:18:28+00:00",
   "terabyteshopoficial": 130854,
   "OQMDVPROMO": 50324,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108437,
   "PROMOSGERAISTJ": 39348,
-  "kleitechpromos": 137699,
+  "kleitechpromos": 137700,
   "bizoi_ofertas": 379037,
-  "gtOFERTAS": 196630,
+  "gtOFERTAS": 196631,
   "pcdofafapromo": 74721,
   "promotop": 263667,
   "betechofertas": 61328,
@@ -638,6 +638,24 @@
         "vesa",
         "www",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 120.0,
+      "t": 1796746701.899446,
+      "w": [
+        "1eodwxk",
+        "anker",
+        "fone",
+        "https",
+        "meli",
+        "oficial",
+        "ouvido",
+        "p20i",
+        "parceladoo",
+        "soundcore",
+        "vendido"
       ]
     }
   ]
