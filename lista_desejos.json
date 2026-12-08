@@ -329,6 +329,24 @@
       ]
     },
     {
+      "nome": "Ryzen 5 9600X",
+      "ativo": true,
+      "preco_maximo": 1150,
+      "preco_minimo": 600,
+      "termos": [
+        "ryzen",
+        "9600x|9600 x"
+      ],
+      "excluir": [
+        "kit",
+        "computador",
+        "pc gamer",
+        "notebook",
+        "placa mae",
+        "placa-mae"
+      ]
+    },
+    {
       "nome": "Ryzen 5 8400F (opção barata)",
       "ativo": true,
       "preco_maximo": 650,
