@@ -484,8 +484,13 @@
         "so-dimm",
         "2x8",
         "pc gamer",
-        "computador"
-      ]
+        "computador",
+        "ddr4",
+        "ddr3",
+        "so dimm",
+        "laptop"
+      ],
+      "preco_minimo": 700
     },
     {
       "nome": "Fone de ouvido bom (marca confiável)",
