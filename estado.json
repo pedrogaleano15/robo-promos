@@ -3,8 +3,8 @@
   "ofertaskabum": 9301,
   "pelandobr": 104769,
   "cupons_desconto": 85155,
-  "MerOliveira": 80291,
-  "_atualizado": "2026-12-08T20:58:22+00:00",
+  "MerOliveira": 80292,
+  "_atualizado": "2026-12-08T20:59:21+00:00",
   "terabyteshopoficial": 131033,
   "OQMDVPROMO": 50349,
   "OQMDVCADEIRAS": 894,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 39377,
   "kleitechpromos": 137808,
   "bizoi_ofertas": 379144,
-  "gtOFERTAS": 196704,
+  "gtOFERTAS": 196706,
   "pcdofafapromo": 74737,
   "promotop": 263689,
   "betechofertas": 61342,
@@ -1171,6 +1171,20 @@
         "tag",
         "valor",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 129.0,
+      "t": 1796763557.14955,
+      "w": [
+        "50mm",
+        "5mm",
+        "drivers",
+        "fuxi",
+        "h5d",
+        "havit",
+        "headset"
       ]
     }
   ]
