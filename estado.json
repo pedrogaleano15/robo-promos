@@ -4,14 +4,14 @@
   "pelandobr": 104709,
   "cupons_desconto": 85141,
   "MerOliveira": 80185,
-  "_atualizado": "2026-12-08T14:13:21+00:00",
+  "_atualizado": "2026-12-08T14:14:23+00:00",
   "terabyteshopoficial": 130844,
   "OQMDVPROMO": 50314,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108432,
   "PROMOSGERAISTJ": 39330,
   "kleitechpromos": 137670,
-  "bizoi_ofertas": 378928,
+  "bizoi_ofertas": 378935,
   "gtOFERTAS": 196571,
   "pcdofafapromo": 74715,
   "promotop": 263659,
@@ -20,34 +20,6 @@
   "marcustechofertas": 1108,
   "ofertasbenevides": 108386,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 112.1,
-      "t": 1796695694.100347,
-      "w": [
-        "3wg6kqt",
-        "4kt1vnz",
-        "50mm",
-        "5mm",
-        "amzn",
-        "anuncio",
-        "bit",
-        "canal",
-        "drivers",
-        "fuxi",
-        "gerais",
-        "grupo",
-        "h5d",
-        "havit",
-        "headset",
-        "https",
-        "informatica",
-        "ofertas",
-        "promosgeraistj",
-        "tjgofertass",
-        "whatsapp"
-      ]
-    },
     {
       "p": "Memória DDR5 16GB (desktop)",
       "v": 853.0,
@@ -577,6 +549,31 @@
         "tws",
         "variam",
         "xiaomi"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 157.0,
+      "t": 1796739259.615531,
+      "w": [
+        "active",
+        "amazon",
+        "b08n5wp9np",
+        "bluetooth",
+        "buds",
+        "cupons",
+        "fio",
+        "fone",
+        "https",
+        "mais",
+        "ofertas",
+        "preto",
+        "redmi",
+        "tag",
+        "tws",
+        "www",
+        "xiaomi",
+        "zedesconto"
       ]
     }
   ]
