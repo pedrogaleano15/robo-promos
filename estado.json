@@ -4,14 +4,14 @@
   "pelandobr": 104660,
   "cupons_desconto": 85133,
   "MerOliveira": 80099,
-  "_atualizado": "2026-12-08T00:10:26+00:00",
-  "terabyteshopoficial": 130821,
+  "_atualizado": "2026-12-08T00:11:23+00:00",
+  "terabyteshopoficial": 130822,
   "OQMDVPROMO": 50263,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108343,
   "PROMOSGERAISTJ": 39266,
   "kleitechpromos": 137542,
-  "bizoi_ofertas": 378722,
+  "bizoi_ofertas": 378723,
   "gtOFERTAS": 196470,
   "pcdofafapromo": 74669,
   "promotop": 263638,
@@ -1015,6 +1015,28 @@
         "ref",
         "tag",
         "tah2300bk",
+        "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 649.99,
+      "t": 1796688671.057016,
+      "w": [
+        "am5",
+        "amd",
+        "asrock",
+        "b650",
+        "b650m",
+        "chipset",
+        "ddr5",
+        "hm2",
+        "https",
+        "mae",
+        "matx",
+        "placa",
+        "produto",
+        "terabyteshop",
         "www"
       ]
     }
