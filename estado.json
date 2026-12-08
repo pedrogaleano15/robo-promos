@@ -1,16 +1,16 @@
 {
   "pichauofertas": 55942,
   "ofertaskabum": 9288,
-  "pelandobr": 104660,
+  "pelandobr": 104661,
   "cupons_desconto": 85133,
   "MerOliveira": 80099,
-  "_atualizado": "2026-12-08T00:12:25+00:00",
+  "_atualizado": "2026-12-08T00:13:25+00:00",
   "terabyteshopoficial": 130822,
   "OQMDVPROMO": 50263,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108343,
   "PROMOSGERAISTJ": 39267,
-  "kleitechpromos": 137542,
+  "kleitechpromos": 137543,
   "bizoi_ofertas": 378723,
   "gtOFERTAS": 196470,
   "pcdofafapromo": 74670,
@@ -1038,6 +1038,33 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 878.0,
+      "t": 1796688798.433518,
+      "w": [
+        "2lat8b1pyp",
+        "8krghceqof",
+        "am5",
+        "amd",
+        "asrock",
+        "b650",
+        "b650m",
+        "chipset",
+        "cupons",
+        "ddr5",
+        "desta",
+        "https",
+        "lightning",
+        "mae",
+        "matx",
+        "pagina",
+        "placa",
+        "resgate",
+        "shopee",
+        "todos"
       ]
     }
   ]
