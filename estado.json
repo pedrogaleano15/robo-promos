@@ -1,18 +1,18 @@
 {
   "pichauofertas": 55962,
-  "ofertaskabum": 9299,
+  "ofertaskabum": 9300,
   "pelandobr": 104756,
   "cupons_desconto": 85152,
   "MerOliveira": 80271,
-  "_atualizado": "2026-12-08T19:26:29+00:00",
+  "_atualizado": "2026-12-08T19:27:31+00:00",
   "terabyteshopoficial": 130991,
   "OQMDVPROMO": 50344,
   "OQMDVCADEIRAS": 894,
   "TJGOFERTASs": 108464,
   "PROMOSGERAISTJ": 39371,
-  "kleitechpromos": 137770,
+  "kleitechpromos": 137771,
   "bizoi_ofertas": 379103,
-  "gtOFERTAS": 196672,
+  "gtOFERTAS": 196673,
   "pcdofafapromo": 74730,
   "promotop": 263686,
   "betechofertas": 61338,
@@ -1022,6 +1022,50 @@
         "terminator",
         "wifi",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 206.1,
+      "t": 1796758034.245933,
+      "w": [
+        "100m2",
+        "fone",
+        "headset",
+        "jbl",
+        "ouvido",
+        "preto",
+        "quantum"
+      ]
+    },
+    {
+      "p": "Ryzen 7 7700 / 7700X / 9700X",
+      "v": 1343.0,
+      "t": 1796758043.399246,
+      "w": [
+        "5700x",
+        "9700x",
+        "97xlibretx",
+        "aliexpress",
+        "am4",
+        "am5",
+        "app",
+        "brasil",
+        "c3hzflqv",
+        "c3iwl3bp",
+        "click",
+        "cpu",
+        "estoque",
+        "https",
+        "jogos",
+        "libretx97x",
+        "moedas",
+        "processador",
+        "resgate",
+        "ryzen",
+        "site",
+        "soquete",
+        "tdp6"
       ]
     }
   ]
