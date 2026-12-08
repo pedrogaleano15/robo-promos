@@ -4,9 +4,9 @@
   "pelandobr": 104668,
   "cupons_desconto": 85136,
   "MerOliveira": 80125,
-  "_atualizado": "2026-12-08T06:43:19+00:00",
+  "_atualizado": "2026-12-08T06:44:24+00:00",
   "terabyteshopoficial": 130825,
-  "OQMDVPROMO": 50277,
+  "OQMDVPROMO": 50278,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108390,
   "PROMOSGERAISTJ": 39276,
@@ -20,47 +20,6 @@
   "marcustechofertas": 1108,
   "ofertasbenevides": 108342,
   "_enviados": [
-    {
-      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
-      "v": 899.99,
-      "t": 1796667739.78031,
-      "w": [
-        "a0uayz",
-        "am5",
-        "amd",
-        "anos",
-        "asrock",
-        "atx",
-        "b650",
-        "b650m",
-        "base",
-        "certa",
-        "chipset",
-        "comeca",
-        "cpu",
-        "ddr5",
-        "grande",
-        "hdv",
-        "hdvm2",
-        "https",
-        "mae",
-        "mxbla0",
-        "pela",
-        "placa",
-        "pra",
-        "produto",
-        "pronta",
-        "pros",
-        "proxima",
-        "proximos",
-        "setup",
-        "sua",
-        "terabyteshop",
-        "todo",
-        "upgrades",
-        "www"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 202.98,
@@ -767,6 +726,28 @@
         "vitrox01",
         "www",
         "xmp"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 587.0,
+      "t": 1796712256.422117,
+      "w": [
+        "1tb",
+        "amazon",
+        "anuncio",
+        "b07zgjvtzk",
+        "bless0ba",
+        "gen3x4",
+        "https",
+        "nvme",
+        "pcie",
+        "power",
+        "silicon",
+        "sp001tbp34a60m28",
+        "ssd",
+        "tag",
+        "www"
       ]
     }
   ]
