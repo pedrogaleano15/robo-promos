@@ -4,15 +4,15 @@
   "pelandobr": 104707,
   "cupons_desconto": 85141,
   "MerOliveira": 80185,
-  "_atualizado": "2026-12-08T14:05:22+00:00",
+  "_atualizado": "2026-12-08T14:06:23+00:00",
   "terabyteshopoficial": 130844,
   "OQMDVPROMO": 50313,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108432,
-  "PROMOSGERAISTJ": 39327,
+  "PROMOSGERAISTJ": 39328,
   "kleitechpromos": 137667,
   "bizoi_ofertas": 378928,
-  "gtOFERTAS": 196567,
+  "gtOFERTAS": 196568,
   "pcdofafapromo": 74714,
   "promotop": 263659,
   "betechofertas": 61322,
@@ -555,6 +555,28 @@
         "v20i",
         "www",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 149.0,
+      "t": 1796738779.685685,
+      "w": [
+        "4l5wgbl",
+        "active",
+        "amzn",
+        "anuncio",
+        "bluetooth",
+        "buds",
+        "estoque",
+        "fio",
+        "fone",
+        "https",
+        "preto",
+        "redmi",
+        "tws",
+        "variam",
+        "xiaomi"
       ]
     }
   ]
