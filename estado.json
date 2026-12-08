@@ -1,10 +1,10 @@
 {
   "pichauofertas": 55963,
   "ofertaskabum": 9300,
-  "pelandobr": 104757,
+  "pelandobr": 104758,
   "cupons_desconto": 85152,
   "MerOliveira": 80276,
-  "_atualizado": "2026-12-08T19:42:26+00:00",
+  "_atualizado": "2026-12-08T19:43:22+00:00",
   "terabyteshopoficial": 131008,
   "OQMDVPROMO": 50345,
   "OQMDVCADEIRAS": 894,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 39371,
   "kleitechpromos": 137780,
   "bizoi_ofertas": 379108,
-  "gtOFERTAS": 196678,
+  "gtOFERTAS": 196679,
   "pcdofafapromo": 74730,
   "promotop": 263686,
   "betechofertas": 61338,
@@ -1119,6 +1119,27 @@
         "system",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 612.0,
+      "t": 1796758991.276786,
+      "w": [
+        "1tb",
+        "acabar",
+        "amazon",
+        "essa",
+        "gen3x4",
+        "https",
+        "momento",
+        "nvme",
+        "oxiz2",
+        "pcie",
+        "pelando",
+        "pode",
+        "qualquer",
+        "ssd"
       ]
     }
   ]
