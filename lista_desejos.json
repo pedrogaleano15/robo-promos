@@ -347,6 +347,24 @@
       ]
     },
     {
+      "nome": "Kit Ryzen 5 9600X + placa B650M/B850M",
+      "ativo": true,
+      "preco_maximo": 1800,
+      "preco_minimo": 700,
+      "termos": [
+        "kit|combo",
+        "9600x|9600 x",
+        "b650|b850"
+      ],
+      "excluir": [
+        "a620",
+        "b840",
+        "computador",
+        "pc gamer",
+        "notebook"
+      ]
+    },
+    {
       "nome": "Ryzen 5 8400F (opção barata)",
       "ativo": true,
       "preco_maximo": 650,
