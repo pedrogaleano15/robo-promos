@@ -1,11 +1,11 @@
 {
   "pichauofertas": 55951,
   "ofertaskabum": 9292,
-  "pelandobr": 104696,
+  "pelandobr": 104697,
   "cupons_desconto": 85140,
-  "MerOliveira": 80166,
-  "_atualizado": "2026-12-08T13:00:39+00:00",
-  "terabyteshopoficial": 130837,
+  "MerOliveira": 80167,
+  "_atualizado": "2026-12-08T13:01:28+00:00",
+  "terabyteshopoficial": 130838,
   "OQMDVPROMO": 50303,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108420,
@@ -18,7 +18,7 @@
   "betechofertas": 61318,
   "marcustech": 30039,
   "marcustechofertas": 1108,
-  "ofertasbenevides": 108372,
+  "ofertasbenevides": 108374,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -450,6 +450,40 @@
         "tjgofertass",
         "tune",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 109.99,
+      "t": 1796734873.810429,
+      "w": [
+        "120mm",
+        "90da0090",
+        "ano",
+        "aplica",
+        "argb",
+        "asus",
+        "b00000",
+        "basica",
+        "cooler",
+        "desempenho",
+        "estavel",
+        "fisica",
+        "gabinete",
+        "gaming",
+        "https",
+        "inteiro",
+        "lento",
+        "preto",
+        "produto",
+        "pwm",
+        "quente",
+        "simples",
+        "solucao",
+        "terabyteshop",
+        "tr120",
+        "tuf",
+        "www"
       ]
     }
   ]
