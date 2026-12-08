@@ -3,14 +3,14 @@
   "ofertaskabum": 9292,
   "pelandobr": 104697,
   "cupons_desconto": 85140,
-  "MerOliveira": 80167,
-  "_atualizado": "2026-12-08T13:01:28+00:00",
-  "terabyteshopoficial": 130838,
+  "MerOliveira": 80168,
+  "_atualizado": "2026-12-08T13:02:33+00:00",
+  "terabyteshopoficial": 130839,
   "OQMDVPROMO": 50303,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108420,
-  "PROMOSGERAISTJ": 39310,
-  "kleitechpromos": 137642,
+  "PROMOSGERAISTJ": 39311,
+  "kleitechpromos": 137644,
   "bizoi_ofertas": 378889,
   "gtOFERTAS": 196536,
   "pcdofafapromo": 74710,
@@ -18,7 +18,7 @@
   "betechofertas": 61318,
   "marcustech": 30039,
   "marcustechofertas": 1108,
-  "ofertasbenevides": 108374,
+  "ofertasbenevides": 108375,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -484,6 +484,33 @@
         "tr120",
         "tuf",
         "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 335.0,
+      "t": 1796734953.398931,
+      "w": [
+        "2q4hpqg",
+        "750w",
+        "aliexpress",
+        "alimentacao",
+        "benevidespromobot",
+        "bot",
+        "cabo",
+        "descontos",
+        "fonte",
+        "gold",
+        "https",
+        "kyber",
+        "meli",
+        "ofertas",
+        "ofertasbenevides",
+        "offpratechcasa",
+        "plus",
+        "preto",
+        "telegram",
+        "xpg"
       ]
     }
   ]
