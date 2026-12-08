@@ -4,15 +4,15 @@
   "pelandobr": 104685,
   "cupons_desconto": 85137,
   "MerOliveira": 80125,
-  "_atualizado": "2026-12-08T11:52:21+00:00",
+  "_atualizado": "2026-12-08T11:53:29+00:00",
   "terabyteshopoficial": 130832,
   "OQMDVPROMO": 50280,
   "OQMDVCADEIRAS": 892,
   "TJGOFERTASs": 108391,
   "PROMOSGERAISTJ": 39294,
-  "kleitechpromos": 137613,
+  "kleitechpromos": 137614,
   "bizoi_ofertas": 378828,
-  "gtOFERTAS": 196494,
+  "gtOFERTAS": 196495,
   "pcdofafapromo": 74693,
   "promotop": 263643,
   "betechofertas": 61315,
@@ -20,30 +20,6 @@
   "marcustechofertas": 1108,
   "ofertasbenevides": 108346,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 109.0,
-      "t": 1796687539.93841,
-      "w": [
-        "amazon",
-        "aslisstl",
-        "b0fjmhmcbz",
-        "bluetooth",
-        "headphone",
-        "https",
-        "kleitostech",
-        "language",
-        "linkcode",
-        "ll1",
-        "philips",
-        "produto",
-        "ptbr",
-        "ref",
-        "tag",
-        "tah2300bk",
-        "www"
-      ]
-    },
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
       "v": 649.99,
@@ -400,6 +376,26 @@
         "tws",
         "variam",
         "via"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 130.47,
+      "t": 1796730803.467415,
+      "w": [
+        "4ynyip0",
+        "amzn",
+        "anuncio",
+        "estoque",
+        "gamer",
+        "h510",
+        "headset",
+        "https",
+        "lite",
+        "preto",
+        "redragon",
+        "variam",
+        "zeus"
       ]
     }
   ]
