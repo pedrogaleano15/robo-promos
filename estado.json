@@ -1,10 +1,10 @@
 {
   "pichauofertas": 55946,
   "ofertaskabum": 9290,
-  "pelandobr": 104681,
+  "pelandobr": 104682,
   "cupons_desconto": 85136,
   "MerOliveira": 80125,
-  "_atualizado": "2026-12-08T11:30:27+00:00",
+  "_atualizado": "2026-12-08T11:31:24+00:00",
   "terabyteshopoficial": 130830,
   "OQMDVPROMO": 50280,
   "OQMDVCADEIRAS": 892,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 39293,
   "kleitechpromos": 137608,
   "bizoi_ofertas": 378824,
-  "gtOFERTAS": 196483,
+  "gtOFERTAS": 196484,
   "pcdofafapromo": 74693,
   "promotop": 263643,
   "betechofertas": 61315,
@@ -338,6 +338,31 @@
         "pure",
         "rapida",
         "tune",
+        "variam"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 109.0,
+      "t": 1796729480.072593,
+      "w": [
+        "4xfaohn",
+        "amzn",
+        "anuncio",
+        "bateria",
+        "bluetooth",
+        "design",
+        "dobravel",
+        "ear",
+        "estoque",
+        "headphone",
+        "horas",
+        "https",
+        "microfone",
+        "over",
+        "philips",
+        "preto",
+        "tah2300bk",
         "variam"
       ]
     }
