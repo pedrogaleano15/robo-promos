@@ -4,11 +4,11 @@
   "pelandobr": 104668,
   "cupons_desconto": 85136,
   "MerOliveira": 80104,
-  "_atualizado": "2026-12-08T02:07:20+00:00",
+  "_atualizado": "2026-12-08T02:08:19+00:00",
   "terabyteshopoficial": 130825,
   "OQMDVPROMO": 50265,
   "OQMDVCADEIRAS": 892,
-  "TJGOFERTASs": 108367,
+  "TJGOFERTASs": 108368,
   "PROMOSGERAISTJ": 39274,
   "kleitechpromos": 137574,
   "bizoi_ofertas": 378815,
@@ -976,6 +976,34 @@
         "tag",
         "valor",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 112.1,
+      "t": 1796695694.100347,
+      "w": [
+        "3wg6kqt",
+        "4kt1vnz",
+        "50mm",
+        "5mm",
+        "amzn",
+        "anuncio",
+        "bit",
+        "canal",
+        "drivers",
+        "fuxi",
+        "gerais",
+        "grupo",
+        "h5d",
+        "havit",
+        "headset",
+        "https",
+        "informatica",
+        "ofertas",
+        "promosgeraistj",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
