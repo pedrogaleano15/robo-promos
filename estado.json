@@ -4,7 +4,7 @@
   "pelandobr": 104863,
   "cupons_desconto": 85171,
   "MerOliveira": 80445,
-  "_atualizado": "2026-12-09T15:36:23+00:00",
+  "_atualizado": "2026-12-09T15:37:21+00:00",
   "terabyteshopoficial": 131081,
   "OQMDVPROMO": 50414,
   "OQMDVCADEIRAS": 897,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 39455,
   "kleitechpromos": 138058,
   "bizoi_ofertas": 379454,
-  "gtOFERTAS": 196822,
+  "gtOFERTAS": 196823,
   "pcdofafapromo": 74802,
   "promotop": 263717,
   "betechofertas": 61363,
@@ -644,6 +644,38 @@
         "res",
         "ultra",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.0,
+      "t": 1796830638.177495,
+      "w": [
+        "40h",
+        "4ieifre",
+        "adaptativo",
+        "amzn",
+        "anc",
+        "anuncio",
+        "app",
+        "auricular",
+        "bass",
+        "bateria",
+        "bluetooth",
+        "branco",
+        "buds",
+        "estoque",
+        "fio",
+        "fone",
+        "headphones",
+        "https",
+        "intra",
+        "jbl",
+        "microfones",
+        "ouvido",
+        "pure",
+        "variam",
+        "wave"
       ]
     }
   ]
