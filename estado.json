@@ -4,11 +4,11 @@
   "pelandobr": 104872,
   "cupons_desconto": 85171,
   "MerOliveira": 80456,
-  "_atualizado": "2026-12-09T16:31:21+00:00",
+  "_atualizado": "2026-12-09T16:32:30+00:00",
   "terabyteshopoficial": 131086,
   "OQMDVPROMO": 50415,
   "OQMDVCADEIRAS": 897,
-  "TJGOFERTASs": 108608,
+  "TJGOFERTASs": 108609,
   "PROMOSGERAISTJ": 39459,
   "kleitechpromos": 138081,
   "bizoi_ofertas": 379466,
@@ -849,6 +849,36 @@
         "tag",
         "telas",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 89.0,
+      "t": 1796833941.090617,
+      "w": [
+        "10kg",
+        "3xugyed",
+        "4kt1vnz",
+        "adequado",
+        "amzn",
+        "anuncio",
+        "articulado",
+        "bit",
+        "canal",
+        "gerais",
+        "grupo",
+        "https",
+        "informatica",
+        "mesa",
+        "monitor",
+        "ofertas",
+        "polegadas",
+        "promosgeraistj",
+        "suportar",
+        "suporte",
+        "telas",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
