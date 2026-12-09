@@ -4,9 +4,9 @@
   "pelandobr": 104807,
   "cupons_desconto": 85162,
   "MerOliveira": 80324,
-  "_atualizado": "2026-12-09T01:06:21+00:00",
+  "_atualizado": "2026-12-09T01:07:21+00:00",
   "terabyteshopoficial": 131045,
-  "OQMDVPROMO": 50361,
+  "OQMDVPROMO": 50362,
   "OQMDVCADEIRAS": 894,
   "TJGOFERTASs": 108506,
   "PROMOSGERAISTJ": 39388,
@@ -20,33 +20,6 @@
   "marcustechofertas": 1115,
   "ofertasbenevides": 108478,
   "_enviados": [
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 335.0,
-      "t": 1796734953.398931,
-      "w": [
-        "2q4hpqg",
-        "750w",
-        "aliexpress",
-        "alimentacao",
-        "benevidespromobot",
-        "bot",
-        "cabo",
-        "descontos",
-        "fonte",
-        "gold",
-        "https",
-        "kyber",
-        "meli",
-        "ofertas",
-        "ofertasbenevides",
-        "offpratechcasa",
-        "plus",
-        "preto",
-        "telegram",
-        "xpg"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 179.55,
@@ -1283,6 +1256,29 @@
         "tws",
         "via",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 96.0,
+      "t": 1796778434.134394,
+      "w": [
+        "amazon",
+        "anker",
+        "anuncio",
+        "b0btycjxbk",
+        "bless0ba",
+        "fone",
+        "https",
+        "ouvido",
+        "p20i",
+        "pag",
+        "pagamento",
+        "resgate",
+        "selecione",
+        "soundcore",
+        "tag",
+        "www"
       ]
     }
   ]
