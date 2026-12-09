@@ -1,10 +1,10 @@
 {
   "pichauofertas": 55998,
   "ofertaskabum": 9313,
-  "pelandobr": 104932,
+  "pelandobr": 104933,
   "cupons_desconto": 85185,
   "MerOliveira": 80504,
-  "_atualizado": "2026-12-09T22:54:24+00:00",
+  "_atualizado": "2026-12-09T22:55:38+00:00",
   "terabyteshopoficial": 131120,
   "OQMDVPROMO": 50436,
   "OQMDVCADEIRAS": 897,
@@ -12,11 +12,11 @@
   "PROMOSGERAISTJ": 39504,
   "kleitechpromos": 138178,
   "bizoi_ofertas": 379638,
-  "gtOFERTAS": 196904,
+  "gtOFERTAS": 196905,
   "pcdofafapromo": 74819,
   "promotop": 263741,
   "betechofertas": 61385,
-  "marcustech": 30081,
+  "marcustech": 30082,
   "marcustechofertas": 1142,
   "ofertasbenevides": 108594,
   "_enviados": [
@@ -1132,6 +1132,35 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 170.05,
+      "t": 1796856936.298504,
+      "w": [
+        "4p7vier",
+        "alteracao",
+        "amzn",
+        "anker",
+        "anuncio",
+        "apenas",
+        "aviso",
+        "branca",
+        "canal",
+        "cor",
+        "fone",
+        "https",
+        "marcus",
+        "nacionais",
+        "necessidade",
+        "ofertas",
+        "precos",
+        "previo",
+        "q11i",
+        "soundcore",
+        "sujeitos",
+        "tech"
       ]
     }
   ]
