@@ -1,19 +1,19 @@
 {
-  "pichauofertas": 55976,
+  "pichauofertas": 55977,
   "ofertaskabum": 9302,
   "pelandobr": 104832,
   "cupons_desconto": 85162,
-  "MerOliveira": 80371,
-  "_atualizado": "2026-12-09T12:29:24+00:00",
+  "MerOliveira": 80372,
+  "_atualizado": "2026-12-09T12:30:36+00:00",
   "terabyteshopoficial": 131056,
-  "OQMDVPROMO": 50391,
+  "OQMDVPROMO": 50393,
   "OQMDVCADEIRAS": 897,
   "TJGOFERTASs": 108569,
   "PROMOSGERAISTJ": 39430,
-  "kleitechpromos": 137971,
+  "kleitechpromos": 137973,
   "bizoi_ofertas": 379356,
   "gtOFERTAS": 196772,
-  "pcdofafapromo": 74774,
+  "pcdofafapromo": 74775,
   "promotop": 263704,
   "betechofertas": 61354,
   "marcustech": 30058,
@@ -600,6 +600,23 @@
         "preto",
         "telegram",
         "vulcan"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 149.99,
+      "t": 1796819426.566265,
+      "w": [
+        "a305",
+        "aigo",
+        "darkflash",
+        "gabinete",
+        "gamer",
+        "lateral",
+        "mid",
+        "preto",
+        "tower",
+        "vidro"
       ]
     }
   ]
