@@ -4,15 +4,15 @@
   "pelandobr": 105060,
   "cupons_desconto": 85208,
   "MerOliveira": 80677,
-  "_atualizado": "2026-12-10T21:15:28+00:00",
+  "_atualizado": "2026-12-10T21:16:23+00:00",
   "terabyteshopoficial": 131260,
   "OQMDVPROMO": 50508,
   "OQMDVCADEIRAS": 899,
   "TJGOFERTASs": 108791,
   "PROMOSGERAISTJ": 39589,
-  "kleitechpromos": 138501,
-  "bizoi_ofertas": 380194,
-  "gtOFERTAS": 197106,
+  "kleitechpromos": 138502,
+  "bizoi_ofertas": 380195,
+  "gtOFERTAS": 197107,
   "pcdofafapromo": 74875,
   "promotop": 263792,
   "betechofertas": 61416,
@@ -1119,6 +1119,32 @@
         "ruido",
         "site",
         "tdp1"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 185.0,
+      "t": 1796937378.840662,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0fp8t2rdc",
+        "buds",
+        "core",
+        "fone",
+        "galaxy",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "ouvido",
+        "produto",
+        "ptbr",
+        "ref",
+        "samsung",
+        "tag",
+        "www"
       ]
     }
   ]
