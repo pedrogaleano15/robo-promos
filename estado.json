@@ -4,13 +4,13 @@
   "pelandobr": 104952,
   "cupons_desconto": 85188,
   "MerOliveira": 80523,
-  "_atualizado": "2026-12-10T01:44:28+00:00",
+  "_atualizado": "2026-12-10T01:45:32+00:00",
   "terabyteshopoficial": 131127,
   "OQMDVPROMO": 50439,
   "OQMDVCADEIRAS": 897,
   "TJGOFERTASs": 108667,
   "PROMOSGERAISTJ": 39511,
-  "kleitechpromos": 138230,
+  "kleitechpromos": 138232,
   "bizoi_ofertas": 379734,
   "gtOFERTAS": 196913,
   "pcdofafapromo": 74820,
@@ -816,6 +816,33 @@
         "tjgofertass",
         "tw982",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Ryzen 7 7700 / 7700X / 9700X",
+      "v": 1347.0,
+      "t": 1796867127.841604,
+      "w": [
+        "5700x",
+        "9700x",
+        "aliexpress",
+        "am4",
+        "am5",
+        "app",
+        "brasil",
+        "c42ykpy5",
+        "c45vmkvb",
+        "click",
+        "cpu",
+        "estoque",
+        "https",
+        "jogos",
+        "libretx97x",
+        "processador",
+        "ryzen",
+        "site",
+        "soquete",
+        "tdp6"
       ]
     }
   ]
