@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56018,
   "ofertaskabum": 9321,
-  "pelandobr": 105022,
+  "pelandobr": 105023,
   "cupons_desconto": 85200,
-  "MerOliveira": 80649,
-  "_atualizado": "2026-12-10T17:06:25+00:00",
+  "MerOliveira": 80651,
+  "_atualizado": "2026-12-10T17:07:20+00:00",
   "terabyteshopoficial": 131159,
   "OQMDVPROMO": 50499,
   "OQMDVCADEIRAS": 898,
@@ -629,6 +629,28 @@
         "ssd",
         "telegram",
         "tipo"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 665.0,
+      "t": 1796922431.976321,
+      "w": [
+        "1tb",
+        "acabar",
+        "amazon",
+        "essa",
+        "https",
+        "l2wol",
+        "lexar",
+        "momento",
+        "nm610",
+        "pcie",
+        "pelando",
+        "pode",
+        "pro",
+        "qualquer",
+        "ssd"
       ]
     }
   ]
