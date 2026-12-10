@@ -4,13 +4,13 @@
   "pelandobr": 104952,
   "cupons_desconto": 85188,
   "MerOliveira": 80508,
-  "_atualizado": "2026-12-10T00:56:20+00:00",
+  "_atualizado": "2026-12-10T00:57:22+00:00",
   "terabyteshopoficial": 131127,
   "OQMDVPROMO": 50438,
   "OQMDVCADEIRAS": 897,
   "TJGOFERTASs": 108659,
   "PROMOSGERAISTJ": 39511,
-  "kleitechpromos": 138208,
+  "kleitechpromos": 138210,
   "bizoi_ofertas": 379723,
   "gtOFERTAS": 196913,
   "pcdofafapromo": 74820,
@@ -20,34 +20,6 @@
   "marcustechofertas": 1143,
   "ofertasbenevides": 108595,
   "_enviados": [
-    {
-      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
-      "v": 429.3,
-      "t": 1796820923.905848,
-      "w": [
-        "2k8gn7d",
-        "adm",
-        "alerta",
-        "am5",
-        "aquitempromo",
-        "b840m",
-        "bot",
-        "conferiu",
-        "criar",
-        "descontos",
-        "fafapromobot",
-        "geovani",
-        "https",
-        "mae",
-        "manualmente",
-        "meli",
-        "msi",
-        "nosso",
-        "placa",
-        "pro",
-        "valor"
-      ]
-    },
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
       "v": 553.0,
@@ -814,6 +786,28 @@
         "vidro",
         "vin",
         "white"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 878.0,
+      "t": 1796864236.779163,
+      "w": [
+        "8krghceqof",
+        "am5",
+        "amd",
+        "asrock",
+        "b650",
+        "b650m",
+        "chipset",
+        "ddr5",
+        "https",
+        "lightning",
+        "mae",
+        "matx",
+        "placa",
+        "produto",
+        "shopee"
       ]
     }
   ]
