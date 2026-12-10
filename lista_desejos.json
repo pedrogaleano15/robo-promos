@@ -534,6 +534,30 @@
       ]
     },
     {
+      "nome": "Intercomunicador Bluetooth de capacete (tipo V6 Plus)",
+      "ativo": true,
+      "preco_maximo": 95,
+      "preco_minimo": 50,
+      "termos": [
+        "intercomunicador|intercom|comunicador|interfone",
+        "moto|capacete|motociclista|motocicleta|v6|v4|ejeas|vimoto|freedconn|lexin|cardo"
+      ],
+      "excluir": [
+        "somente acessorios",
+        "so acessorios",
+        "apenas acessorios",
+        "acessorio",
+        "kit de reposicao",
+        "suporte para",
+        "espuma",
+        "porteiro",
+        "residencial",
+        "baba eletronica",
+        "radio ht",
+        "walkie"
+      ]
+    },
+    {
       "nome": "Suporte TV/monitor (parede ou preso na mesa)",
       "ativo": true,
       "preco_maximo": 100,
