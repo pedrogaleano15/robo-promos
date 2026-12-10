@@ -4,21 +4,21 @@
   "pelandobr": 105020,
   "cupons_desconto": 85200,
   "MerOliveira": 80646,
-  "_atualizado": "2026-12-10T16:52:26+00:00",
+  "_atualizado": "2026-12-10T16:53:36+00:00",
   "terabyteshopoficial": 131158,
   "OQMDVPROMO": 50499,
   "OQMDVCADEIRAS": 898,
   "TJGOFERTASs": 108773,
-  "PROMOSGERAISTJ": 39570,
+  "PROMOSGERAISTJ": 39571,
   "kleitechpromos": 138423,
   "bizoi_ofertas": 379978,
   "gtOFERTAS": 197041,
   "pcdofafapromo": 74859,
-  "promotop": 263779,
+  "promotop": 263780,
   "betechofertas": 61403,
   "marcustech": 30099,
   "marcustechofertas": 1144,
-  "ofertasbenevides": 108673,
+  "ofertasbenevides": 108674,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -599,6 +599,36 @@
         "roxo",
         "usb",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 665.0,
+      "t": 1796921616.101234,
+      "w": [
+        "1tb",
+        "2600mb",
+        "3300mb",
+        "4ftmhjc",
+        "aliexpress",
+        "amzn",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "disco",
+        "escrita",
+        "https",
+        "leitura",
+        "lexar",
+        "nm610",
+        "nvme",
+        "ofertas",
+        "ofertasbenevides",
+        "pcie",
+        "pro",
+        "ssd",
+        "telegram",
+        "tipo"
       ]
     }
   ]
