@@ -4,7 +4,7 @@
   "pelandobr": 105207,
   "cupons_desconto": 85238,
   "MerOliveira": 80945,
-  "_atualizado": "2026-12-11T21:45:26+00:00",
+  "_atualizado": "2026-12-11T21:46:23+00:00",
   "terabyteshopoficial": 131526,
   "OQMDVPROMO": 50652,
   "OQMDVCADEIRAS": 902,
@@ -15,7 +15,7 @@
   "gtOFERTAS": 197322,
   "pcdofafapromo": 74955,
   "promotop": 263852,
-  "betechofertas": 61454,
+  "betechofertas": 61455,
   "marcustech": 30135,
   "marcustechofertas": 1195,
   "ofertasbenevides": 108746,
@@ -1016,6 +1016,30 @@
         "zinnia",
         "znnbo210",
         "zno"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 243.0,
+      "t": 1797025581.758463,
+      "w": [
+        "730bt",
+        "amzlink",
+        "az0hz45ipjxwy",
+        "azul",
+        "bateria",
+        "bluetooth",
+        "ear",
+        "fio",
+        "fone",
+        "horas",
+        "https",
+        "jbl",
+        "limitadas",
+        "ofertas",
+        "ouvido",
+        "over",
+        "tune"
       ]
     }
   ]
