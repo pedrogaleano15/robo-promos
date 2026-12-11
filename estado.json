@@ -1,20 +1,20 @@
 {
-  "pichauofertas": 56056,
+  "pichauofertas": 56057,
   "ofertaskabum": 9347,
   "pelandobr": 105219,
   "cupons_desconto": 85242,
   "MerOliveira": 80958,
-  "_atualizado": "2026-12-11T23:03:21+00:00",
+  "_atualizado": "2026-12-11T23:04:24+00:00",
   "terabyteshopoficial": 131530,
-  "OQMDVPROMO": 50655,
+  "OQMDVPROMO": 50656,
   "OQMDVCADEIRAS": 902,
-  "TJGOFERTASs": 109003,
+  "TJGOFERTASs": 109004,
   "PROMOSGERAISTJ": 39692,
   "kleitechpromos": 139044,
   "bizoi_ofertas": 380621,
   "gtOFERTAS": 197340,
   "pcdofafapromo": 74960,
-  "promotop": 263858,
+  "promotop": 263859,
   "betechofertas": 61458,
   "marcustech": 30139,
   "marcustechofertas": 1197,
@@ -1126,6 +1126,22 @@
         "steady",
         "tjgofertass",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 89.99,
+      "t": 1797030252.916749,
+      "w": [
+        "articulado",
+        "branco",
+        "gas",
+        "monitor",
+        "nimbo",
+        "pistao",
+        "pol",
+        "suporte",
+        "zinnia"
       ]
     }
   ]
