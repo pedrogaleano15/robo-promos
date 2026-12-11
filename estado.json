@@ -4,18 +4,18 @@
   "pelandobr": 105187,
   "cupons_desconto": 85235,
   "MerOliveira": 80870,
-  "_atualizado": "2026-12-11T19:24:21+00:00",
+  "_atualizado": "2026-12-11T19:25:25+00:00",
   "terabyteshopoficial": 131462,
   "OQMDVPROMO": 50628,
   "OQMDVCADEIRAS": 902,
   "TJGOFERTASs": 108978,
   "PROMOSGERAISTJ": 39679,
-  "kleitechpromos": 138962,
+  "kleitechpromos": 138965,
   "bizoi_ofertas": 380543,
   "gtOFERTAS": 197298,
   "pcdofafapromo": 74946,
   "promotop": 263845,
-  "betechofertas": 61447,
+  "betechofertas": 61448,
   "marcustech": 30135,
   "marcustechofertas": 1187,
   "ofertasbenevides": 108745,
@@ -743,6 +743,26 @@
         "pode",
         "qualquer",
         "tws"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 215.0,
+      "t": 1797017120.112994,
+      "w": [
+        "2dzecjd",
+        "750steady",
+        "750w",
+        "ativo",
+        "bronze",
+        "fonte",
+        "fxmelimais",
+        "https",
+        "mach1",
+        "meli",
+        "pfc",
+        "plus",
+        "steady"
       ]
     }
   ]
