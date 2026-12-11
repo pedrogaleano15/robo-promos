@@ -1,19 +1,19 @@
 {
   "pichauofertas": 56052,
   "ofertaskabum": 9343,
-  "pelandobr": 105187,
+  "pelandobr": 105188,
   "cupons_desconto": 85235,
-  "MerOliveira": 80880,
-  "_atualizado": "2026-12-11T19:36:21+00:00",
-  "terabyteshopoficial": 131471,
+  "MerOliveira": 80882,
+  "_atualizado": "2026-12-11T19:37:26+00:00",
+  "terabyteshopoficial": 131474,
   "OQMDVPROMO": 50632,
   "OQMDVCADEIRAS": 902,
   "TJGOFERTASs": 108981,
   "PROMOSGERAISTJ": 39680,
-  "kleitechpromos": 138974,
-  "bizoi_ofertas": 380546,
+  "kleitechpromos": 138975,
+  "bizoi_ofertas": 380547,
   "gtOFERTAS": 197300,
-  "pcdofafapromo": 74947,
+  "pcdofafapromo": 74948,
   "promotop": 263846,
   "betechofertas": 61448,
   "marcustech": 30135,
@@ -789,6 +789,24 @@
         "vesa",
         "vga",
         "www"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 239.0,
+      "t": 1797017839.462422,
+      "w": [
+        "24czk3j",
+        "6pol",
+        "fxmelimais",
+        "https",
+        "ioway",
+        "ips",
+        "jsc",
+        "meli",
+        "monitor",
+        "portatil",
+        "produto"
       ]
     }
   ]
