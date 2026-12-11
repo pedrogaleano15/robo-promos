@@ -3,8 +3,8 @@
   "ofertaskabum": 9347,
   "pelandobr": 105202,
   "cupons_desconto": 85238,
-  "MerOliveira": 80926,
-  "_atualizado": "2026-12-11T21:09:25+00:00",
+  "MerOliveira": 80928,
+  "_atualizado": "2026-12-11T21:10:26+00:00",
   "terabyteshopoficial": 131524,
   "OQMDVPROMO": 50643,
   "OQMDVCADEIRAS": 902,
@@ -973,6 +973,25 @@
         "rtx",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 48.0,
+      "t": 1797023417.760004,
+      "w": [
+        "1cvkh7w",
+        "aco",
+        "ajuste",
+        "anuncio",
+        "articulad",
+        "https",
+        "meli",
+        "mesa",
+        "monitor",
+        "precao",
+        "suporte",
+        "vesa"
       ]
     }
   ]
