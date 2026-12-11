@@ -3,14 +3,14 @@
   "ofertaskabum": 9341,
   "pelandobr": 105175,
   "cupons_desconto": 85231,
-  "MerOliveira": 80844,
-  "_atualizado": "2026-12-11T18:13:28+00:00",
+  "MerOliveira": 80845,
+  "_atualizado": "2026-12-11T18:14:23+00:00",
   "terabyteshopoficial": 131376,
   "OQMDVPROMO": 50612,
   "OQMDVCADEIRAS": 902,
-  "TJGOFERTASs": 108943,
+  "TJGOFERTASs": 108946,
   "PROMOSGERAISTJ": 39668,
-  "kleitechpromos": 138909,
+  "kleitechpromos": 138910,
   "bizoi_ofertas": 380520,
   "gtOFERTAS": 197283,
   "pcdofafapromo": 74935,
@@ -469,6 +469,29 @@
         "vidro",
         "www",
         "xtreme"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 69.0,
+      "t": 1797012855.050583,
+      "w": [
+        "4fxpv3h",
+        "ajustes",
+        "anuncio",
+        "articulado",
+        "branco",
+        "f5w",
+        "flexispot",
+        "gas",
+        "https",
+        "mesa",
+        "monitor",
+        "pistao",
+        "suporte",
+        "temqueter",
+        "tidd",
+        "vesa"
       ]
     }
   ]
