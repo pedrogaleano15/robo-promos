@@ -4,13 +4,13 @@
   "pelandobr": 105092,
   "cupons_desconto": 85212,
   "MerOliveira": 80705,
-  "_atualizado": "2026-12-11T00:34:29+00:00",
+  "_atualizado": "2026-12-11T00:35:30+00:00",
   "terabyteshopoficial": 131270,
   "OQMDVPROMO": 50518,
   "OQMDVCADEIRAS": 899,
   "TJGOFERTASs": 108815,
   "PROMOSGERAISTJ": 39603,
-  "kleitechpromos": 138586,
+  "kleitechpromos": 138587,
   "bizoi_ofertas": 380298,
   "gtOFERTAS": 197159,
   "pcdofafapromo": 74892,
@@ -20,26 +20,6 @@
   "marcustechofertas": 1171,
   "ofertasbenevides": 108699,
   "_enviados": [
-    {
-      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
-      "v": 416.0,
-      "t": 1796904799.876969,
-      "w": [
-        "2huq8ay",
-        "am5",
-        "b840m",
-        "cupons",
-        "https",
-        "mae",
-        "meli",
-        "msi",
-        "offhoje",
-        "placa",
-        "pro",
-        "resgate",
-        "siga"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 96.0,
@@ -1294,6 +1274,34 @@
         "ref",
         "tag",
         "usb",
+        "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.0,
+      "t": 1796949323.714675,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0bcfkg49m",
+        "cloud",
+        "core",
+        "gamer",
+        "headset",
+        "https",
+        "hyperx",
+        "juros",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "parceladoo",
+        "preto",
+        "ptbr",
+        "ref",
+        "stinger",
+        "tag",
         "www"
       ]
     }
