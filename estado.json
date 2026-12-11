@@ -1,45 +1,25 @@
 {
   "pichauofertas": 56041,
   "ofertaskabum": 9332,
-  "pelandobr": 105133,
+  "pelandobr": 105134,
   "cupons_desconto": 85222,
   "MerOliveira": 80772,
-  "_atualizado": "2026-12-11T13:48:22+00:00",
+  "_atualizado": "2026-12-11T13:49:20+00:00",
   "terabyteshopoficial": 131288,
   "OQMDVPROMO": 50565,
   "OQMDVCADEIRAS": 900,
   "TJGOFERTASs": 108884,
   "PROMOSGERAISTJ": 39647,
-  "kleitechpromos": 138794,
+  "kleitechpromos": 138796,
   "bizoi_ofertas": 380405,
-  "gtOFERTAS": 197216,
+  "gtOFERTAS": 197217,
   "pcdofafapromo": 74905,
   "promotop": 263817,
   "betechofertas": 61431,
-  "marcustech": 30118,
+  "marcustech": 30119,
   "marcustechofertas": 1172,
   "ofertasbenevides": 108735,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 129.0,
-      "t": 1796952739.095244,
-      "w": [
-        "53mm",
-        "5mm",
-        "9b33c0",
-        "branco",
-        "drivers",
-        "eioferta",
-        "gamer",
-        "h2015se",
-        "havit",
-        "headset",
-        "https",
-        "terabyte",
-        "vin"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 158.0,
@@ -350,6 +330,31 @@
         "produto",
         "raider",
         "techmelihj"
+      ]
+    },
+    {
+      "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
+      "v": 1553.0,
+      "t": 1796996955.319911,
+      "w": [
+        "100001721wof",
+        "1ghz",
+        "7600x3d",
+        "7ghz",
+        "96mb",
+        "9v3h4atcxg",
+        "am5",
+        "amd",
+        "cache",
+        "https",
+        "max",
+        "nucleos",
+        "processador",
+        "produto",
+        "ryzen",
+        "shopee",
+        "threads",
+        "turbo"
       ]
     }
   ]
