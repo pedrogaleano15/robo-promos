@@ -1,20 +1,20 @@
 {
-  "pichauofertas": 56036,
+  "pichauofertas": 56037,
   "ofertaskabum": 9332,
-  "pelandobr": 105121,
+  "pelandobr": 105122,
   "cupons_desconto": 85216,
   "MerOliveira": 80747,
-  "_atualizado": "2026-12-11T12:30:33+00:00",
+  "_atualizado": "2026-12-11T12:31:30+00:00",
   "terabyteshopoficial": 131281,
   "OQMDVPROMO": 50555,
   "OQMDVCADEIRAS": 899,
-  "TJGOFERTASs": 108878,
+  "TJGOFERTASs": 108880,
   "PROMOSGERAISTJ": 39631,
   "kleitechpromos": 138747,
   "bizoi_ofertas": 380352,
-  "gtOFERTAS": 197190,
+  "gtOFERTAS": 197191,
   "pcdofafapromo": 74900,
-  "promotop": 263809,
+  "promotop": 263810,
   "betechofertas": 61427,
   "marcustech": 30117,
   "marcustechofertas": 1171,
@@ -259,6 +259,23 @@
         "tudo",
         "upgrade",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 208.0,
+      "t": 1796992285.636982,
+      "w": [
+        "53mm",
+        "cor",
+        "drivers",
+        "gamer",
+        "h2002c",
+        "havit",
+        "headset",
+        "preto",
+        "roxo",
+        "usb"
       ]
     }
   ]
