@@ -1,19 +1,19 @@
 {
   "pichauofertas": 56073,
   "ofertaskabum": 9348,
-  "pelandobr": 105294,
+  "pelandobr": 105295,
   "cupons_desconto": 85253,
   "MerOliveira": 81336,
-  "_atualizado": "2026-12-12T16:30:29+00:00",
+  "_atualizado": "2026-12-12T16:31:19+00:00",
   "terabyteshopoficial": 131584,
   "OQMDVPROMO": 50851,
   "OQMDVCADEIRAS": 918,
   "TJGOFERTASs": 109299,
   "PROMOSGERAISTJ": 39859,
-  "kleitechpromos": 139658,
+  "kleitechpromos": 139661,
   "bizoi_ofertas": 381143,
-  "gtOFERTAS": 197739,
-  "pcdofafapromo": 75117,
+  "gtOFERTAS": 197740,
+  "pcdofafapromo": 75119,
   "promotop": 263936,
   "betechofertas": 61476,
   "marcustech": 30215,
@@ -1469,6 +1469,29 @@
         "soundcore",
         "sujeitos",
         "tech"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 607.0,
+      "t": 1797093074.55473,
+      "w": [
+        "9aqusm1qwk",
+        "am5",
+        "amd",
+        "b850",
+        "b850m",
+        "boracompr4raf",
+        "challenger",
+        "chipset",
+        "ddr5",
+        "https",
+        "mae",
+        "matx",
+        "maxsun",
+        "placa",
+        "produto",
+        "shopee"
       ]
     }
   ]
