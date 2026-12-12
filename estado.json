@@ -3,14 +3,14 @@
   "ofertaskabum": 9348,
   "pelandobr": 105321,
   "cupons_desconto": 85263,
-  "MerOliveira": 81435,
-  "_atualizado": "2026-12-12T19:40:28+00:00",
-  "terabyteshopoficial": 131618,
+  "MerOliveira": 81437,
+  "_atualizado": "2026-12-12T19:41:36+00:00",
+  "terabyteshopoficial": 131619,
   "OQMDVPROMO": 50876,
   "OQMDVCADEIRAS": 919,
   "TJGOFERTASs": 109330,
   "PROMOSGERAISTJ": 39886,
-  "kleitechpromos": 139815,
+  "kleitechpromos": 139816,
   "bizoi_ofertas": 381300,
   "gtOFERTAS": 197831,
   "pcdofafapromo": 75163,
@@ -18,7 +18,7 @@
   "betechofertas": 61486,
   "marcustech": 30235,
   "marcustechofertas": 1266,
-  "ofertasbenevides": 109191,
+  "ofertasbenevides": 109194,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -2022,6 +2022,40 @@
         "rosa",
         "terabyte",
         "vin"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 217.0,
+      "t": 1797104496.235259,
+      "w": [
+        "4fy468wzhs",
+        "650w",
+        "akcuchtosb",
+        "aliexpress",
+        "ativo",
+        "benevidespromobot",
+        "bivolt",
+        "bot",
+        "bronze",
+        "cupons",
+        "cybenetics",
+        "descontos",
+        "desta",
+        "fonte",
+        "hfn650pt",
+        "https",
+        "husky",
+        "ofertas",
+        "ofertasbenevides",
+        "pagina",
+        "pfc",
+        "plus",
+        "resgate",
+        "shopee",
+        "sledger",
+        "telegram",
+        "todos"
       ]
     }
   ]
