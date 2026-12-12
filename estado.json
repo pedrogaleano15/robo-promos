@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 56059,
+  "pichauofertas": 56060,
   "ofertaskabum": 9347,
   "pelandobr": 105237,
   "cupons_desconto": 85246,
   "MerOliveira": 80968,
-  "_atualizado": "2026-12-12T01:33:25+00:00",
+  "_atualizado": "2026-12-12T01:34:25+00:00",
   "terabyteshopoficial": 131535,
   "OQMDVPROMO": 50661,
   "OQMDVCADEIRAS": 902,
@@ -20,27 +20,6 @@
   "marcustechofertas": 1198,
   "ofertasbenevides": 108756,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 179.0,
-      "t": 1796994920.720505,
-      "w": [
-        "1k2gz1t",
-        "atx",
-        "fans",
-        "gabinete",
-        "gamer",
-        "gstorm",
-        "https",
-        "itx",
-        "meli",
-        "micro",
-        "preto",
-        "produto",
-        "raider",
-        "techmelihj"
-      ]
-    },
     {
       "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
       "v": 1553.0,
@@ -1068,6 +1047,22 @@
         "www",
         "zinnia",
         "zno"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 133.99,
+      "t": 1797039251.567718,
+      "w": [
+        "articulado",
+        "dois",
+        "monitores",
+        "notebook",
+        "pol",
+        "preto",
+        "snt20",
+        "suporte",
+        "zinnia"
       ]
     }
   ]
