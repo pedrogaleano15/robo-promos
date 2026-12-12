@@ -4,13 +4,13 @@
   "pelandobr": 105275,
   "cupons_desconto": 85250,
   "MerOliveira": 81217,
-  "_atualizado": "2026-12-12T13:56:37+00:00",
+  "_atualizado": "2026-12-12T13:57:28+00:00",
   "terabyteshopoficial": 131556,
   "OQMDVPROMO": 50798,
   "OQMDVCADEIRAS": 911,
   "TJGOFERTASs": 109222,
   "PROMOSGERAISTJ": 39811,
-  "kleitechpromos": 139504,
+  "kleitechpromos": 139505,
   "bizoi_ofertas": 380952,
   "gtOFERTAS": 197614,
   "pcdofafapromo": 75071,
@@ -18,7 +18,7 @@
   "betechofertas": 61465,
   "marcustech": 30194,
   "marcustechofertas": 1228,
-  "ofertasbenevides": 109012,
+  "ofertasbenevides": 109013,
   "_enviados": [
     {
       "p": "SSD NVMe 1TB",
@@ -1129,6 +1129,31 @@
         "terabyteshop",
         "white",
         "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 263.0,
+      "t": 1797083840.844229,
+      "w": [
+        "12do12",
+        "650w",
+        "840dfc",
+        "ativo",
+        "bn65a",
+        "bronze",
+        "cabo",
+        "eioferta",
+        "fonte",
+        "https",
+        "kabum",
+        "mag",
+        "msi",
+        "pfc",
+        "plus",
+        "preto",
+        "produto",
+        "vin"
       ]
     }
   ]
