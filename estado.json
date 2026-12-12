@@ -3,22 +3,22 @@
   "ofertaskabum": 9348,
   "pelandobr": 105304,
   "cupons_desconto": 85256,
-  "MerOliveira": 81369,
-  "_atualizado": "2026-12-12T17:33:27+00:00",
+  "MerOliveira": 81370,
+  "_atualizado": "2026-12-12T17:34:29+00:00",
   "terabyteshopoficial": 131597,
   "OQMDVPROMO": 50859,
   "OQMDVCADEIRAS": 918,
   "TJGOFERTASs": 109308,
   "PROMOSGERAISTJ": 39865,
-  "kleitechpromos": 139697,
+  "kleitechpromos": 139699,
   "bizoi_ofertas": 381223,
   "gtOFERTAS": 197775,
-  "pcdofafapromo": 75127,
+  "pcdofafapromo": 75128,
   "promotop": 263943,
   "betechofertas": 61479,
   "marcustech": 30227,
-  "marcustechofertas": 1255,
-  "ofertasbenevides": 109136,
+  "marcustechofertas": 1256,
+  "ofertasbenevides": 109137,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -1548,6 +1548,30 @@
         "pode",
         "qualquer",
         "tws"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 96.0,
+      "t": 1797096861.627413,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0dvmzvmyq",
+        "fio",
+        "fone",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "ouvido",
+        "philips",
+        "ptbr",
+        "ref",
+        "tag",
+        "tws",
+        "www"
       ]
     }
   ]
