@@ -3,16 +3,16 @@
   "ofertaskabum": 9347,
   "pelandobr": 105264,
   "cupons_desconto": 85247,
-  "MerOliveira": 81142,
-  "_atualizado": "2026-12-12T12:26:28+00:00",
+  "MerOliveira": 81145,
+  "_atualizado": "2026-12-12T12:27:26+00:00",
   "terabyteshopoficial": 131543,
   "OQMDVPROMO": 50768,
   "OQMDVCADEIRAS": 911,
-  "TJGOFERTASs": 109165,
-  "PROMOSGERAISTJ": 39773,
-  "kleitechpromos": 139406,
+  "TJGOFERTASs": 109167,
+  "PROMOSGERAISTJ": 39774,
+  "kleitechpromos": 139409,
   "bizoi_ofertas": 380849,
-  "gtOFERTAS": 197519,
+  "gtOFERTAS": 197521,
   "pcdofafapromo": 75044,
   "promotop": 263894,
   "betechofertas": 61463,
@@ -637,6 +637,49 @@
         "tjgofertass",
         "todos",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 77.0,
+      "t": 1797078438.75658,
+      "w": [
+        "ajustavel",
+        "articulado",
+        "gas",
+        "monitor",
+        "nimbo",
+        "pistao",
+        "preto",
+        "suporte",
+        "zinnia"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 579.0,
+      "t": 1797078441.883164,
+      "w": [
+        "9aqusm1qwk",
+        "a001sj38sf",
+        "am5",
+        "amd",
+        "b850",
+        "b850m",
+        "challenger",
+        "chipset",
+        "cupons",
+        "ddr5",
+        "desta",
+        "https",
+        "mae",
+        "matx",
+        "maxsun",
+        "pagina",
+        "placa",
+        "resgate",
+        "shopee",
+        "todos"
       ]
     }
   ]
