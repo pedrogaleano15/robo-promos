@@ -4,13 +4,13 @@
   "pelandobr": 105321,
   "cupons_desconto": 85263,
   "MerOliveira": 81437,
-  "_atualizado": "2026-12-12T19:41:36+00:00",
-  "terabyteshopoficial": 131619,
+  "_atualizado": "2026-12-12T19:42:37+00:00",
+  "terabyteshopoficial": 131620,
   "OQMDVPROMO": 50876,
   "OQMDVCADEIRAS": 919,
   "TJGOFERTASs": 109330,
   "PROMOSGERAISTJ": 39886,
-  "kleitechpromos": 139816,
+  "kleitechpromos": 139818,
   "bizoi_ofertas": 381300,
   "gtOFERTAS": 197831,
   "pcdofafapromo": 75163,
@@ -18,7 +18,7 @@
   "betechofertas": 61486,
   "marcustech": 30235,
   "marcustechofertas": 1266,
-  "ofertasbenevides": 109194,
+  "ofertasbenevides": 109195,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -2056,6 +2056,61 @@
         "sledger",
         "telegram",
         "todos"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 169.99,
+      "t": 1797104541.635435,
+      "w": [
+        "adquira",
+        "agora",
+        "atx",
+        "branco",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "joturn",
+        "kalkan",
+        "klk00078",
+        "mid",
+        "partir",
+        "pro",
+        "produto",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 143.0,
+      "t": 1797104550.055743,
+      "w": [
+        "40ionau9na",
+        "7vigxbgl3b",
+        "aquario",
+        "atom",
+        "cupons",
+        "desta",
+        "fan",
+        "gabinete",
+        "gamer",
+        "https",
+        "lateral",
+        "mini",
+        "pagina",
+        "pichau",
+        "preto",
+        "resgate",
+        "shopee",
+        "todos",
+        "tower",
+        "vidro"
       ]
     }
   ]
