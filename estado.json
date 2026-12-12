@@ -4,13 +4,13 @@
   "pelandobr": 105237,
   "cupons_desconto": 85247,
   "MerOliveira": 80971,
-  "_atualizado": "2026-12-12T02:20:31+00:00",
+  "_atualizado": "2026-12-12T02:21:33+00:00",
   "terabyteshopoficial": 131535,
   "OQMDVPROMO": 50662,
   "OQMDVCADEIRAS": 902,
   "TJGOFERTASs": 109037,
   "PROMOSGERAISTJ": 39694,
-  "kleitechpromos": 139123,
+  "kleitechpromos": 139124,
   "bizoi_ofertas": 380698,
   "gtOFERTAS": 197347,
   "pcdofafapromo": 74978,
@@ -20,31 +20,6 @@
   "marcustechofertas": 1199,
   "ofertasbenevides": 108756,
   "_enviados": [
-    {
-      "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
-      "v": 1553.0,
-      "t": 1796996955.319911,
-      "w": [
-        "100001721wof",
-        "1ghz",
-        "7600x3d",
-        "7ghz",
-        "96mb",
-        "9v3h4atcxg",
-        "am5",
-        "amd",
-        "cache",
-        "https",
-        "max",
-        "nucleos",
-        "processador",
-        "produto",
-        "ryzen",
-        "shopee",
-        "threads",
-        "turbo"
-      ]
-    },
     {
       "p": "🔴 Live da Pichau começando",
       "v": 0.0,
@@ -1063,6 +1038,39 @@
         "snt20",
         "suporte",
         "zinnia"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 234.0,
+      "t": 1797042086.192925,
+      "w": [
+        "1tb",
+        "250gb",
+        "2tb",
+        "500gb",
+        "aliexpress",
+        "app",
+        "c3c4qrvr",
+        "c3o7ecil",
+        "click",
+        "desktop",
+        "disco",
+        "estado",
+        "https",
+        "ifpwyxqr",
+        "internas",
+        "laptop",
+        "moedas",
+        "netac",
+        "nv3000",
+        "nvme",
+        "pcie3",
+        "site",
+        "solido",
+        "ssd",
+        "tdp2",
+        "unidades"
       ]
     }
   ]
