@@ -4,21 +4,21 @@
   "pelandobr": 105307,
   "cupons_desconto": 85258,
   "MerOliveira": 81372,
-  "_atualizado": "2026-12-12T17:58:22+00:00",
+  "_atualizado": "2026-12-12T17:59:25+00:00",
   "terabyteshopoficial": 131600,
   "OQMDVPROMO": 50859,
   "OQMDVCADEIRAS": 918,
   "TJGOFERTASs": 109311,
-  "PROMOSGERAISTJ": 39871,
-  "kleitechpromos": 139714,
+  "PROMOSGERAISTJ": 39872,
+  "kleitechpromos": 139715,
   "bizoi_ofertas": 381238,
-  "gtOFERTAS": 197787,
-  "pcdofafapromo": 75129,
+  "gtOFERTAS": 197788,
+  "pcdofafapromo": 75130,
   "promotop": 263944,
   "betechofertas": 61480,
   "marcustech": 30227,
   "marcustechofertas": 1262,
-  "ofertasbenevides": 109138,
+  "ofertasbenevides": 109139,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -1597,6 +1597,25 @@
         "ref",
         "tag",
         "www",
+        "xbox"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 94.0,
+      "t": 1797098358.617066,
+      "w": [
+        "1aez8ix",
+        "destacavel",
+        "gamer",
+        "h2230d",
+        "havit",
+        "headset",
+        "https",
+        "meli",
+        "microfone",
+        "playstation",
+        "produto",
         "xbox"
       ]
     }
