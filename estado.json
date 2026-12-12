@@ -4,15 +4,15 @@
   "pelandobr": 105314,
   "cupons_desconto": 85259,
   "MerOliveira": 81393,
-  "_atualizado": "2026-12-12T18:37:27+00:00",
+  "_atualizado": "2026-12-12T18:38:23+00:00",
   "terabyteshopoficial": 131609,
   "OQMDVPROMO": 50863,
   "OQMDVCADEIRAS": 919,
   "TJGOFERTASs": 109319,
-  "PROMOSGERAISTJ": 39880,
-  "kleitechpromos": 139749,
+  "PROMOSGERAISTJ": 39881,
+  "kleitechpromos": 139751,
   "bizoi_ofertas": 381266,
-  "gtOFERTAS": 197800,
+  "gtOFERTAS": 197801,
   "pcdofafapromo": 75141,
   "promotop": 263946,
   "betechofertas": 61483,
@@ -1671,6 +1671,53 @@
         "rgb",
         "shopee",
         "vermelho"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 142.0,
+      "t": 1797100697.239089,
+      "w": [
+        "3c0n0m1z4r20",
+        "6anjihmzcz",
+        "akyra",
+        "atx",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "mid",
+        "ninja",
+        "preto",
+        "produto",
+        "shopee",
+        "temperado",
+        "tower",
+        "vidro"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 190.0,
+      "t": 1797100697.695668,
+      "w": [
+        "1gkshpfrai",
+        "31aa065001p01",
+        "650w",
+        "ativo",
+        "atlas",
+        "atx",
+        "boracompr4raf",
+        "bronze",
+        "cougar",
+        "fonte",
+        "https",
+        "pfc",
+        "plus",
+        "preto",
+        "produto",
+        "shopee"
       ]
     }
   ]
