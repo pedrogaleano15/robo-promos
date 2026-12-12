@@ -3,22 +3,22 @@
   "ofertaskabum": 9348,
   "pelandobr": 105315,
   "cupons_desconto": 85262,
-  "MerOliveira": 81397,
-  "_atualizado": "2026-12-12T18:47:35+00:00",
+  "MerOliveira": 81398,
+  "_atualizado": "2026-12-12T18:48:37+00:00",
   "terabyteshopoficial": 131611,
   "OQMDVPROMO": 50865,
   "OQMDVCADEIRAS": 919,
-  "TJGOFERTASs": 109319,
+  "TJGOFERTASs": 109320,
   "PROMOSGERAISTJ": 39881,
-  "kleitechpromos": 139756,
+  "kleitechpromos": 139759,
   "bizoi_ofertas": 381266,
-  "gtOFERTAS": 197805,
+  "gtOFERTAS": 197806,
   "pcdofafapromo": 75142,
   "promotop": 263946,
   "betechofertas": 61484,
   "marcustech": 30231,
   "marcustechofertas": 1262,
-  "ofertasbenevides": 109151,
+  "ofertasbenevides": 109152,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -1718,6 +1718,33 @@
         "preto",
         "produto",
         "shopee"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 136.0,
+      "t": 1797101317.730528,
+      "w": [
+        "1lzbgnr",
+        "53mm",
+        "aliexpress",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "drivers",
+        "gamer",
+        "headset",
+        "https",
+        "lite",
+        "meli",
+        "microfone",
+        "ofertas",
+        "ofertasbenevides",
+        "preto",
+        "redragon",
+        "removivel",
+        "telegram",
+        "zeus"
       ]
     }
   ]
