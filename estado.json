@@ -1,16 +1,16 @@
 {
   "pichauofertas": 56077,
-  "ofertaskabum": 9348,
+  "ofertaskabum": 9349,
   "pelandobr": 105324,
   "cupons_desconto": 85263,
-  "MerOliveira": 81453,
-  "_atualizado": "2026-12-12T20:05:26+00:00",
+  "MerOliveira": 81455,
+  "_atualizado": "2026-12-12T20:06:26+00:00",
   "terabyteshopoficial": 131623,
   "OQMDVPROMO": 50887,
   "OQMDVCADEIRAS": 919,
-  "TJGOFERTASs": 109332,
+  "TJGOFERTASs": 109333,
   "PROMOSGERAISTJ": 39888,
-  "kleitechpromos": 139838,
+  "kleitechpromos": 139840,
   "bizoi_ofertas": 381330,
   "gtOFERTAS": 197845,
   "pcdofafapromo": 75168,
@@ -18,7 +18,7 @@
   "betechofertas": 61488,
   "marcustech": 30236,
   "marcustechofertas": 1271,
-  "ofertasbenevides": 109210,
+  "ofertasbenevides": 109212,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -2111,6 +2111,40 @@
         "todos",
         "tower",
         "vidro"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 134.0,
+      "t": 1797105986.435099,
+      "w": [
+        "4fy468wzhs",
+        "4vep9n7qek",
+        "ajuste",
+        "aliexpress",
+        "articulado",
+        "benevidespromobot",
+        "bot",
+        "c024",
+        "cupons",
+        "descontos",
+        "desta",
+        "ergofirst",
+        "g16",
+        "gas",
+        "https",
+        "mesa",
+        "monitores",
+        "ofertas",
+        "ofertasbenevides",
+        "pagina",
+        "pistao",
+        "preto",
+        "resgate",
+        "shopee",
+        "suporte",
+        "telegram",
+        "todos"
       ]
     }
   ]
