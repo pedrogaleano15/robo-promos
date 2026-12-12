@@ -3,8 +3,8 @@
   "ofertaskabum": 9347,
   "pelandobr": 105280,
   "cupons_desconto": 85250,
-  "MerOliveira": 81233,
-  "_atualizado": "2026-12-12T14:32:23+00:00",
+  "MerOliveira": 81234,
+  "_atualizado": "2026-12-12T14:33:22+00:00",
   "terabyteshopoficial": 131562,
   "OQMDVPROMO": 50801,
   "OQMDVCADEIRAS": 911,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 39819,
   "kleitechpromos": 139527,
   "bizoi_ofertas": 380980,
-  "gtOFERTAS": 197635,
+  "gtOFERTAS": 197636,
   "pcdofafapromo": 75074,
   "promotop": 263920,
   "betechofertas": 61467,
@@ -1121,6 +1121,31 @@
         "valor",
         "vendedor",
         "youtu"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 96.0,
+      "t": 1797085993.225964,
+      "w": [
+        "amazon",
+        "anker",
+        "anuncio",
+        "azul",
+        "b0btycjxbk",
+        "b0btycrjss",
+        "b0btydltm3",
+        "branco",
+        "fone",
+        "gerais07",
+        "https",
+        "ouvido",
+        "p20i",
+        "preto",
+        "resgate",
+        "soundcore",
+        "tag",
+        "www"
       ]
     }
   ]
