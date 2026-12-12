@@ -4,15 +4,15 @@
   "pelandobr": 105348,
   "cupons_desconto": 85269,
   "MerOliveira": 81499,
-  "_atualizado": "2026-12-12T22:44:37+00:00",
+  "_atualizado": "2026-12-12T22:45:31+00:00",
   "terabyteshopoficial": 131647,
   "OQMDVPROMO": 50908,
   "OQMDVCADEIRAS": 921,
   "TJGOFERTASs": 109356,
   "PROMOSGERAISTJ": 39903,
-  "kleitechpromos": 139914,
+  "kleitechpromos": 139915,
   "bizoi_ofertas": 381403,
-  "gtOFERTAS": 197915,
+  "gtOFERTAS": 197916,
   "pcdofafapromo": 75183,
   "promotop": 263959,
   "betechofertas": 61490,
@@ -2304,6 +2304,26 @@
         "site",
         "somados",
         "tdp5"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 139.0,
+      "t": 1797115524.621889,
+      "w": [
+        "akyra",
+        "atx",
+        "c5a34a",
+        "eioferta",
+        "gabinete",
+        "gamer",
+        "https",
+        "mid",
+        "ninja",
+        "terabyte",
+        "tower",
+        "vin",
+        "white"
       ]
     }
   ]
