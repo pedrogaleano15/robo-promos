@@ -1,16 +1,16 @@
 {
   "pichauofertas": 56057,
   "ofertaskabum": 9347,
-  "pelandobr": 105227,
+  "pelandobr": 105228,
   "cupons_desconto": 85242,
   "MerOliveira": 80962,
-  "_atualizado": "2026-12-11T23:59:26+00:00",
-  "terabyteshopoficial": 131532,
+  "_atualizado": "2026-12-12T00:00:31+00:00",
+  "terabyteshopoficial": 131533,
   "OQMDVPROMO": 50658,
   "OQMDVCADEIRAS": 902,
-  "TJGOFERTASs": 109012,
+  "TJGOFERTASs": 109013,
   "PROMOSGERAISTJ": 39694,
-  "kleitechpromos": 139060,
+  "kleitechpromos": 139062,
   "bizoi_ofertas": 380641,
   "gtOFERTAS": 197344,
   "pcdofafapromo": 74963,
@@ -1202,6 +1202,28 @@
         "preto",
         "produto",
         "shopee"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 69.0,
+      "t": 1797033625.534898,
+      "w": [
+        "anuncio",
+        "articulado",
+        "bl01",
+        "https",
+        "monitor",
+        "pichau",
+        "pol",
+        "preto",
+        "reais",
+        "rust",
+        "rust100",
+        "suporte",
+        "www",
+        "zinnia",
+        "zno"
       ]
     }
   ]
