@@ -3,14 +3,14 @@
   "ofertaskabum": 9348,
   "pelandobr": 105311,
   "cupons_desconto": 85259,
-  "MerOliveira": 81384,
-  "_atualizado": "2026-12-12T18:18:31+00:00",
+  "MerOliveira": 81386,
+  "_atualizado": "2026-12-12T18:19:22+00:00",
   "terabyteshopoficial": 131604,
   "OQMDVPROMO": 50862,
   "OQMDVCADEIRAS": 918,
   "TJGOFERTASs": 109315,
   "PROMOSGERAISTJ": 39876,
-  "kleitechpromos": 139729,
+  "kleitechpromos": 139731,
   "bizoi_ofertas": 381255,
   "gtOFERTAS": 197794,
   "pcdofafapromo": 75136,
@@ -18,7 +18,7 @@
   "betechofertas": 61482,
   "marcustech": 30229,
   "marcustechofertas": 1262,
-  "ofertasbenevides": 109145,
+  "ofertasbenevides": 109146,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -1617,6 +1617,34 @@
         "playstation",
         "produto",
         "xbox"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 119.0,
+      "t": 1797099556.922731,
+      "w": [
+        "1w1tip71ac",
+        "3c0n0m1z4r20",
+        "anc",
+        "armazenamento",
+        "bluetooth",
+        "bolsa",
+        "brinde",
+        "continua",
+        "fio",
+        "flowbuds",
+        "fones",
+        "haylou",
+        "https",
+        "modo",
+        "n55",
+        "ouvido",
+        "produto",
+        "reproducao",
+        "shopee",
+        "transparencia",
+        "vem"
       ]
     }
   ]
