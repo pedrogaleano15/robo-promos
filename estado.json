@@ -4,14 +4,14 @@
   "pelandobr": 105252,
   "cupons_desconto": 85247,
   "MerOliveira": 81103,
-  "_atualizado": "2026-12-12T11:08:23+00:00",
+  "_atualizado": "2026-12-12T11:09:27+00:00",
   "terabyteshopoficial": 131539,
   "OQMDVPROMO": 50734,
   "OQMDVCADEIRAS": 904,
-  "TJGOFERTASs": 109111,
+  "TJGOFERTASs": 109112,
   "PROMOSGERAISTJ": 39736,
-  "kleitechpromos": 139327,
-  "bizoi_ofertas": 380764,
+  "kleitechpromos": 139328,
+  "bizoi_ofertas": 380767,
   "gtOFERTAS": 197450,
   "pcdofafapromo": 75029,
   "promotop": 263883,
@@ -20,57 +20,6 @@
   "marcustechofertas": 1202,
   "ofertasbenevides": 108934,
   "_enviados": [
-    {
-      "p": "Suporte TV/monitor (parede ou preso na mesa)",
-      "v": 89.99,
-      "t": 1797030252.916749,
-      "w": [
-        "articulado",
-        "branco",
-        "gas",
-        "monitor",
-        "nimbo",
-        "pistao",
-        "pol",
-        "suporte",
-        "zinnia"
-      ]
-    },
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 369.46,
-      "t": 1797030499.157376,
-      "w": [
-        "4kt1vnz",
-        "5aukovsbpz",
-        "750w",
-        "anuncio",
-        "ativo",
-        "bit",
-        "bkcbr",
-        "cabo",
-        "canal",
-        "fixo",
-        "fonte",
-        "gerais",
-        "gold",
-        "grupo",
-        "https",
-        "informatica",
-        "kyber",
-        "kyber750g",
-        "ofertas",
-        "pfc",
-        "plus",
-        "preta",
-        "produto",
-        "promosgeraistj",
-        "shopee",
-        "tjgofertass",
-        "whatsapp",
-        "xpg"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 151.2,
@@ -446,6 +395,28 @@
         "todo",
         "upgrades",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 177.0,
+      "t": 1797073760.112786,
+      "w": [
+        "1cjeccq",
+        "53mm",
+        "cor",
+        "drivers",
+        "gamer",
+        "h2002c",
+        "havit",
+        "headset",
+        "https",
+        "meli",
+        "preto",
+        "produto",
+        "roxo",
+        "sempreoff",
+        "usb"
       ]
     }
   ]
