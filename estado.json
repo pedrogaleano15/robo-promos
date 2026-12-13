@@ -4,13 +4,13 @@
   "pelandobr": 105422,
   "cupons_desconto": 85279,
   "MerOliveira": 81605,
-  "_atualizado": "2026-12-13T16:22:26+00:00",
+  "_atualizado": "2026-12-13T16:23:29+00:00",
   "terabyteshopoficial": 131690,
   "OQMDVPROMO": 50940,
   "OQMDVCADEIRAS": 924,
   "TJGOFERTASs": 109422,
   "PROMOSGERAISTJ": 39934,
-  "kleitechpromos": 140203,
+  "kleitechpromos": 140204,
   "bizoi_ofertas": 381613,
   "gtOFERTAS": 197958,
   "pcdofafapromo": 75241,
@@ -310,6 +310,28 @@
         "shopee",
         "valor",
         "xpg"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 527.46,
+      "t": 1797179000.285427,
+      "w": [
+        "3lt7jlhfly",
+        "70offn01212",
+        "a620am",
+        "am5",
+        "amd",
+        "asus",
+        "atx",
+        "ddr5",
+        "gaming",
+        "https",
+        "mae",
+        "placa",
+        "plus",
+        "shopee",
+        "tuf"
       ]
     }
   ]
