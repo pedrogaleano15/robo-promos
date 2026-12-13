@@ -4,13 +4,13 @@
   "pelandobr": 105476,
   "cupons_desconto": 85288,
   "MerOliveira": 81631,
-  "_atualizado": "2026-12-13T22:34:25+00:00",
+  "_atualizado": "2026-12-13T22:35:25+00:00",
   "terabyteshopoficial": 131717,
   "OQMDVPROMO": 50947,
   "OQMDVCADEIRAS": 925,
   "TJGOFERTASs": 109448,
   "PROMOSGERAISTJ": 39950,
-  "kleitechpromos": 140259,
+  "kleitechpromos": 140260,
   "bizoi_ofertas": 381675,
   "gtOFERTAS": 197964,
   "pcdofafapromo": 75251,
@@ -20,62 +20,6 @@
   "marcustechofertas": 1296,
   "ofertasbenevides": 109310,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 94.99,
-      "t": 1797156074.006106,
-      "w": [
-        "120mm",
-        "90da0090",
-        "ano",
-        "aplica",
-        "argb",
-        "asus",
-        "b00000",
-        "basica",
-        "cooler",
-        "desempenho",
-        "estavel",
-        "fisica",
-        "gabinete",
-        "gaming",
-        "https",
-        "inteiro",
-        "lento",
-        "preto",
-        "produto",
-        "pwm",
-        "quente",
-        "simples",
-        "solucao",
-        "terabyteshop",
-        "tr120",
-        "tuf",
-        "www"
-      ]
-    },
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 173.0,
-      "t": 1797156434.529628,
-      "w": [
-        "acabar",
-        "amazon",
-        "buds",
-        "core",
-        "essa",
-        "fio",
-        "fone",
-        "galaxy",
-        "https",
-        "mbv4v",
-        "momento",
-        "pelando",
-        "pode",
-        "qualquer",
-        "samsung"
-      ]
-    },
     {
       "p": "Fonte 650W+ 80 Plus",
       "v": 274.0,
@@ -529,6 +473,27 @@
         "tag",
         "www",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 363.0,
+      "t": 1797201319.807286,
+      "w": [
+        "28ifp32",
+        "a620m",
+        "am5",
+        "amd",
+        "ddr5",
+        "evo",
+        "https",
+        "mae",
+        "matx",
+        "meli",
+        "msi",
+        "placa",
+        "pro",
+        "rnmeli"
       ]
     }
   ]
