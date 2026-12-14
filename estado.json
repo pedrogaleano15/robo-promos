@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56116,
-  "ofertaskabum": 9354,
+  "ofertaskabum": 9355,
   "pelandobr": 105570,
   "cupons_desconto": 85313,
   "MerOliveira": 81709,
-  "_atualizado": "2026-12-14T18:05:46+00:00",
+  "_atualizado": "2026-12-14T18:06:25+00:00",
   "terabyteshopoficial": 131762,
   "OQMDVPROMO": 50970,
   "OQMDVCADEIRAS": 925,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 40015,
   "kleitechpromos": 140444,
   "bizoi_ofertas": 382009,
-  "gtOFERTAS": 198059,
+  "gtOFERTAS": 198060,
   "pcdofafapromo": 75282,
   "promotop": 264009,
   "betechofertas": 61529,
@@ -542,6 +542,31 @@
         "samsung",
         "tjgofertass",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 99.39,
+      "t": 1797271581.64031,
+      "w": [
+        "4kcvhld",
+        "amzn",
+        "anuncio",
+        "bateria",
+        "bluetooth",
+        "branco",
+        "cartao",
+        "estoque",
+        "fio",
+        "fone",
+        "horas",
+        "https",
+        "microfone",
+        "ouvido",
+        "philips",
+        "tat1109wt",
+        "tws",
+        "variam"
       ]
     }
   ]
