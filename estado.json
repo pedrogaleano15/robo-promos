@@ -4,14 +4,14 @@
   "pelandobr": 105576,
   "cupons_desconto": 85316,
   "MerOliveira": 81715,
-  "_atualizado": "2026-12-14T18:47:34+00:00",
+  "_atualizado": "2026-12-14T18:48:27+00:00",
   "terabyteshopoficial": 131766,
   "OQMDVPROMO": 50973,
   "OQMDVCADEIRAS": 925,
   "TJGOFERTASs": 109495,
   "PROMOSGERAISTJ": 40019,
   "kleitechpromos": 140458,
-  "bizoi_ofertas": 382029,
+  "bizoi_ofertas": 382032,
   "gtOFERTAS": 198067,
   "pcdofafapromo": 75284,
   "promotop": 264013,
@@ -697,6 +697,28 @@
         "samsung",
         "tag",
         "www",
+        "zedesconto"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 193.0,
+      "t": 1797274102.596605,
+      "w": [
+        "1kasztq",
+        "cor",
+        "cupons",
+        "duplo",
+        "gas",
+        "https",
+        "mais",
+        "meli",
+        "mesa",
+        "ofertas",
+        "pistao",
+        "preto",
+        "sim",
+        "suporte",
         "zedesconto"
       ]
     }
