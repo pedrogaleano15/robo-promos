@@ -3,12 +3,12 @@
   "ofertaskabum": 9361,
   "pelandobr": 105621,
   "cupons_desconto": 85322,
-  "MerOliveira": 81745,
-  "_atualizado": "2026-12-14T23:22:21+00:00",
+  "MerOliveira": 81749,
+  "_atualizado": "2026-12-14T23:23:25+00:00",
   "terabyteshopoficial": 131792,
   "OQMDVPROMO": 50980,
   "OQMDVCADEIRAS": 925,
-  "TJGOFERTASs": 109514,
+  "TJGOFERTASs": 109515,
   "PROMOSGERAISTJ": 40046,
   "kleitechpromos": 140565,
   "bizoi_ofertas": 382197,
@@ -17,7 +17,7 @@
   "promotop": 264024,
   "betechofertas": 61544,
   "marcustech": 30260,
-  "marcustechofertas": 1305,
+  "marcustechofertas": 1306,
   "ofertasbenevides": 109410,
   "_enviados": [
     {
@@ -903,6 +903,37 @@
         "tjgofertass",
         "whatsapp",
         "xbox"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 139.0,
+      "t": 1797290600.195657,
+      "w": [
+        "000eyahf",
+        "4kt1vnz",
+        "akyra",
+        "anuncio",
+        "aoferta",
+        "atx",
+        "bit",
+        "canal",
+        "gabinete",
+        "gamer",
+        "gerais",
+        "grupo",
+        "https",
+        "informatica",
+        "mid",
+        "net",
+        "ninja",
+        "ofertas",
+        "promosgeraistj",
+        "terabyte",
+        "tjgofertass",
+        "tower",
+        "vidro",
+        "whatsapp"
       ]
     }
   ]
