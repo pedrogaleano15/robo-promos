@@ -4,13 +4,13 @@
   "pelandobr": 105535,
   "cupons_desconto": 85303,
   "MerOliveira": 81692,
-  "_atualizado": "2026-12-14T14:23:24+00:00",
+  "_atualizado": "2026-12-14T14:24:28+00:00",
   "terabyteshopoficial": 131744,
   "OQMDVPROMO": 50964,
   "OQMDVCADEIRAS": 925,
   "TJGOFERTASs": 109476,
   "PROMOSGERAISTJ": 39991,
-  "kleitechpromos": 140384,
+  "kleitechpromos": 140385,
   "bizoi_ofertas": 381880,
   "gtOFERTAS": 198028,
   "pcdofafapromo": 75275,
@@ -414,6 +414,33 @@
         "tag",
         "www",
         "xbox"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 281.1,
+      "t": 1797258261.956338,
+      "w": [
+        "750w",
+        "alimentacao",
+        "amazon",
+        "aslisstl",
+        "b09vk3zlns",
+        "bronze",
+        "fonte",
+        "gamemax",
+        "gp750",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "plus",
+        "produto",
+        "ptbr",
+        "ref",
+        "tag",
+        "www"
       ]
     }
   ]
