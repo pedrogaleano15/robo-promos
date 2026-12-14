@@ -1,18 +1,18 @@
 {
-  "pichauofertas": 56107,
+  "pichauofertas": 56108,
   "ofertaskabum": 9352,
   "pelandobr": 105520,
   "cupons_desconto": 85299,
   "MerOliveira": 81655,
-  "_atualizado": "2026-12-14T12:46:26+00:00",
+  "_atualizado": "2026-12-14T12:47:21+00:00",
   "terabyteshopoficial": 131736,
   "OQMDVPROMO": 50962,
   "OQMDVCADEIRAS": 925,
   "TJGOFERTASs": 109464,
   "PROMOSGERAISTJ": 39978,
-  "kleitechpromos": 140348,
+  "kleitechpromos": 140349,
   "bizoi_ofertas": 381787,
-  "gtOFERTAS": 197987,
+  "gtOFERTAS": 197988,
   "pcdofafapromo": 75264,
   "promotop": 263983,
   "betechofertas": 61513,
@@ -155,6 +155,23 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 137.99,
+      "t": 1797252429.425643,
+      "w": [
+        "articulado",
+        "branco",
+        "dois",
+        "gas",
+        "monitores",
+        "nimbo",
+        "pistao",
+        "pol",
+        "suporte",
+        "zinnia"
       ]
     }
   ]
