@@ -1,14 +1,14 @@
 {
   "pichauofertas": 56115,
   "ofertaskabum": 9353,
-  "pelandobr": 105559,
+  "pelandobr": 105560,
   "cupons_desconto": 85313,
   "MerOliveira": 81707,
-  "_atualizado": "2026-12-14T17:00:51+00:00",
+  "_atualizado": "2026-12-14T17:01:24+00:00",
   "terabyteshopoficial": 131757,
   "OQMDVPROMO": 50966,
   "OQMDVCADEIRAS": 925,
-  "TJGOFERTASs": 109488,
+  "TJGOFERTASs": 109489,
   "PROMOSGERAISTJ": 40009,
   "kleitechpromos": 140425,
   "bizoi_ofertas": 381980,
@@ -18,7 +18,7 @@
   "betechofertas": 61525,
   "marcustech": 30258,
   "marcustechofertas": 1297,
-  "ofertasbenevides": 109377,
+  "ofertasbenevides": 109378,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -457,6 +457,34 @@
         "stinger",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.0,
+      "t": 1797267676.497782,
+      "w": [
+        "49ocjkr",
+        "4kt1vnz",
+        "amzn",
+        "anuncio",
+        "bit",
+        "canal",
+        "cloud",
+        "core",
+        "gamer",
+        "gerais",
+        "grupo",
+        "headset",
+        "https",
+        "hyperx",
+        "informatica",
+        "ofertas",
+        "preto",
+        "promosgeraistj",
+        "stinger",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
