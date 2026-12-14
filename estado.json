@@ -1,18 +1,18 @@
 {
-  "pichauofertas": 56124,
+  "pichauofertas": 56125,
   "ofertaskabum": 9361,
   "pelandobr": 105613,
   "cupons_desconto": 85319,
   "MerOliveira": 81742,
-  "_atualizado": "2026-12-14T22:29:27+00:00",
+  "_atualizado": "2026-12-14T22:30:47+00:00",
   "terabyteshopoficial": 131789,
   "OQMDVPROMO": 50979,
   "OQMDVCADEIRAS": 925,
   "TJGOFERTASs": 109507,
   "PROMOSGERAISTJ": 40043,
-  "kleitechpromos": 140539,
-  "bizoi_ofertas": 382170,
-  "gtOFERTAS": 198106,
+  "kleitechpromos": 140540,
+  "bizoi_ofertas": 382172,
+  "gtOFERTAS": 198107,
   "pcdofafapromo": 75291,
   "promotop": 264024,
   "betechofertas": 61542,
@@ -809,6 +809,22 @@
         "soquete",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 99.99,
+      "t": 1797287430.085002,
+      "w": [
+        "articulado",
+        "brateck",
+        "c012uce",
+        "ldt97",
+        "monitor",
+        "pol",
+        "preto",
+        "suporte",
+        "usb"
       ]
     }
   ]
