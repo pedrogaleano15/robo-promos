@@ -4,18 +4,18 @@
   "pelandobr": 105532,
   "cupons_desconto": 85303,
   "MerOliveira": 81689,
-  "_atualizado": "2026-12-14T14:04:28+00:00",
+  "_atualizado": "2026-12-14T14:05:41+00:00",
   "terabyteshopoficial": 131743,
   "OQMDVPROMO": 50963,
   "OQMDVCADEIRAS": 925,
   "TJGOFERTASs": 109476,
   "PROMOSGERAISTJ": 39987,
   "kleitechpromos": 140378,
-  "bizoi_ofertas": 381853,
+  "bizoi_ofertas": 381863,
   "gtOFERTAS": 198021,
   "pcdofafapromo": 75275,
   "promotop": 263990,
-  "betechofertas": 61516,
+  "betechofertas": 61517,
   "marcustech": 30254,
   "marcustechofertas": 1296,
   "ofertasbenevides": 109372,
@@ -360,6 +360,25 @@
         "pcie",
         "produto",
         "ssd"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 170.57,
+      "t": 1797257133.614258,
+      "w": [
+        "amzlink",
+        "az0l4eycntvw5",
+        "fone",
+        "gamer",
+        "h2002d",
+        "havit",
+        "https",
+        "limitadas",
+        "microfone",
+        "ofertas",
+        "ouvido",
+        "prata"
       ]
     }
   ]
