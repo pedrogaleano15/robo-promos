@@ -3,8 +3,8 @@
   "ofertaskabum": 9355,
   "pelandobr": 105571,
   "cupons_desconto": 85313,
-  "MerOliveira": 81711,
-  "_atualizado": "2026-12-14T18:13:26+00:00",
+  "MerOliveira": 81712,
+  "_atualizado": "2026-12-14T18:14:34+00:00",
   "terabyteshopoficial": 131763,
   "OQMDVPROMO": 50970,
   "OQMDVCADEIRAS": 925,
@@ -18,7 +18,7 @@
   "betechofertas": 61529,
   "marcustech": 30258,
   "marcustechofertas": 1301,
-  "ofertasbenevides": 109385,
+  "ofertasbenevides": 109387,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -589,6 +589,32 @@
         "meliasc12",
         "pro",
         "produto"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 145.0,
+      "t": 1797272074.753156,
+      "w": [
+        "2bbsxys",
+        "aliexpress",
+        "benevidespromobot",
+        "bot",
+        "cor",
+        "descontos",
+        "duplo",
+        "gas",
+        "https",
+        "meli",
+        "meliasc12",
+        "mesa",
+        "ofertas",
+        "ofertasbenevides",
+        "pistao",
+        "preto",
+        "sim",
+        "suporte",
+        "telegram"
       ]
     }
   ]
