@@ -4,13 +4,13 @@
   "pelandobr": 105619,
   "cupons_desconto": 85322,
   "MerOliveira": 81745,
-  "_atualizado": "2026-12-14T23:10:25+00:00",
+  "_atualizado": "2026-12-14T23:11:22+00:00",
   "terabyteshopoficial": 131791,
   "OQMDVPROMO": 50980,
   "OQMDVCADEIRAS": 925,
   "TJGOFERTASs": 109512,
   "PROMOSGERAISTJ": 40045,
-  "kleitechpromos": 140560,
+  "kleitechpromos": 140561,
   "bizoi_ofertas": 382195,
   "gtOFERTAS": 198114,
   "pcdofafapromo": 75292,
@@ -872,6 +872,35 @@
         "soundcore",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 121.0,
+      "t": 1797289877.056245,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b088tvhp1f",
+        "fone",
+        "gamer",
+        "h2015d",
+        "havit",
+        "headset",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "ouvido",
+        "produto",
+        "ps4",
+        "ps5",
+        "ptbr",
+        "ref",
+        "tag",
+        "www",
+        "xbox"
       ]
     }
   ]
