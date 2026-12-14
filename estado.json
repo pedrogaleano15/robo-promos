@@ -4,11 +4,11 @@
   "pelandobr": 105527,
   "cupons_desconto": 85300,
   "MerOliveira": 81679,
-  "_atualizado": "2026-12-14T13:28:39+00:00",
+  "_atualizado": "2026-12-14T13:29:21+00:00",
   "terabyteshopoficial": 131739,
   "OQMDVPROMO": 50963,
   "OQMDVCADEIRAS": 925,
-  "TJGOFERTASs": 109472,
+  "TJGOFERTASs": 109473,
   "PROMOSGERAISTJ": 39985,
   "kleitechpromos": 140365,
   "bizoi_ofertas": 381831,
@@ -18,7 +18,7 @@
   "betechofertas": 61515,
   "marcustech": 30254,
   "marcustechofertas": 1296,
-  "ofertasbenevides": 109365,
+  "ofertasbenevides": 109367,
   "_enviados": [
     {
       "p": "Placa-mãe AM5 (B650M/B850M/A620)",
@@ -313,6 +313,35 @@
         "shopee",
         "suporte",
         "zinnia"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 79.0,
+      "t": 1797254961.126895,
+      "w": [
+        "ajuste",
+        "aliexpress",
+        "articulado",
+        "benevidespromobot",
+        "bot",
+        "c012",
+        "descontos",
+        "ergofirst",
+        "g16",
+        "gas",
+        "https",
+        "lpcceky12",
+        "mesa",
+        "monitor",
+        "ofertas",
+        "ofertasbenevides",
+        "pistao",
+        "pr3s3nt3d3z3mbr0",
+        "preto",
+        "shopee",
+        "suporte",
+        "telegram"
       ]
     }
   ]
