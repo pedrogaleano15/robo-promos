@@ -4,7 +4,7 @@
   "pelandobr": 105676,
   "cupons_desconto": 85325,
   "MerOliveira": 81811,
-  "_atualizado": "2026-12-15T14:26:31+00:00",
+  "_atualizado": "2026-12-15T14:27:28+00:00",
   "terabyteshopoficial": 131815,
   "OQMDVPROMO": 50994,
   "OQMDVCADEIRAS": 928,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 40096,
   "kleitechpromos": 140706,
   "bizoi_ofertas": 382423,
-  "gtOFERTAS": 198218,
+  "gtOFERTAS": 198219,
   "pcdofafapromo": 75321,
   "promotop": 264047,
   "betechofertas": 61555,
@@ -20,46 +20,6 @@
   "marcustechofertas": 1313,
   "ofertasbenevides": 109437,
   "_enviados": [
-    {
-      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
-      "v": 409.99,
-      "t": 1797299116.112648,
-      "w": [
-        "am5",
-        "atx",
-        "b850m",
-        "ddr5",
-        "mae",
-        "orion",
-        "pichau",
-        "placa",
-        "socket"
-      ]
-    },
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 148.0,
-      "t": 1797300622.103838,
-      "w": [
-        "100m2",
-        "amazon",
-        "aslisstl",
-        "b0d6nlhv8n",
-        "gamer",
-        "headset",
-        "https",
-        "jbl",
-        "kleitostech",
-        "language",
-        "linkcode",
-        "ll1",
-        "ptbr",
-        "quantum",
-        "ref",
-        "tag",
-        "www"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 129.0,
@@ -548,6 +508,26 @@
         "suporte",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 136.47,
+      "t": 1797344842.019734,
+      "w": [
+        "4ynyip0",
+        "amzn",
+        "anuncio",
+        "estoque",
+        "gamer",
+        "h510",
+        "headset",
+        "https",
+        "lite",
+        "preto",
+        "redragon",
+        "variam",
+        "zeus"
       ]
     }
   ]
