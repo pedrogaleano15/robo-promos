@@ -1,11 +1,11 @@
 {
   "pichauofertas": 56144,
   "ofertaskabum": 9370,
-  "pelandobr": 105714,
+  "pelandobr": 105715,
   "cupons_desconto": 85331,
   "MerOliveira": 81847,
-  "_atualizado": "2026-12-15T18:30:48+00:00",
-  "terabyteshopoficial": 131916,
+  "_atualizado": "2026-12-15T18:31:40+00:00",
+  "terabyteshopoficial": 131919,
   "OQMDVPROMO": 51002,
   "OQMDVCADEIRAS": 929,
   "TJGOFERTASs": 109604,
@@ -14,11 +14,11 @@
   "bizoi_ofertas": 382578,
   "gtOFERTAS": 198270,
   "pcdofafapromo": 75332,
-  "promotop": 264063,
+  "promotop": 264064,
   "betechofertas": 61567,
   "marcustech": 30271,
   "marcustechofertas": 1326,
-  "ofertasbenevides": 109452,
+  "ofertasbenevides": 109453,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -952,6 +952,32 @@
         "tat1109wt",
         "tws",
         "variam"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 80.0,
+      "t": 1797359500.890108,
+      "w": [
+        "1n93sta",
+        "aliexpress",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "destacavel",
+        "gamer",
+        "h2230d",
+        "havit",
+        "headset",
+        "https",
+        "meli",
+        "melirh",
+        "microfone",
+        "ofertas",
+        "ofertasbenevides",
+        "playstation",
+        "telegram",
+        "xbox"
       ]
     }
   ]
