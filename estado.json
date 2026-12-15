@@ -4,15 +4,15 @@
   "pelandobr": 105652,
   "cupons_desconto": 85325,
   "MerOliveira": 81771,
-  "_atualizado": "2026-12-15T12:05:37+00:00",
+  "_atualizado": "2026-12-15T12:06:33+00:00",
   "terabyteshopoficial": 131804,
   "OQMDVPROMO": 50985,
   "OQMDVCADEIRAS": 926,
   "TJGOFERTASs": 109551,
   "PROMOSGERAISTJ": 40079,
   "kleitechpromos": 140654,
-  "bizoi_ofertas": 382320,
-  "gtOFERTAS": 198148,
+  "bizoi_ofertas": 382322,
+  "gtOFERTAS": 198149,
   "pcdofafapromo": 75314,
   "promotop": 264030,
   "betechofertas": 61548,
@@ -396,6 +396,29 @@
         "tr120",
         "tuf",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 121.73,
+      "t": 1797336383.497795,
+      "w": [
+        "477gbot",
+        "amzn",
+        "anuncio",
+        "cartao",
+        "estoque",
+        "fone",
+        "gamer",
+        "h2015d",
+        "havit",
+        "headset",
+        "https",
+        "ouvido",
+        "ps4",
+        "ps5",
+        "variam",
+        "xbox"
       ]
     }
   ]
