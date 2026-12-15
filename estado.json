@@ -3,16 +3,16 @@
   "ofertaskabum": 9365,
   "pelandobr": 105658,
   "cupons_desconto": 85325,
-  "MerOliveira": 81783,
-  "_atualizado": "2026-12-15T12:37:21+00:00",
+  "MerOliveira": 81784,
+  "_atualizado": "2026-12-15T12:38:33+00:00",
   "terabyteshopoficial": 131806,
   "OQMDVPROMO": 50988,
   "OQMDVCADEIRAS": 926,
   "TJGOFERTASs": 109568,
   "PROMOSGERAISTJ": 40086,
-  "kleitechpromos": 140665,
-  "bizoi_ofertas": 382350,
-  "gtOFERTAS": 198170,
+  "kleitechpromos": 140666,
+  "bizoi_ofertas": 382354,
+  "gtOFERTAS": 198171,
   "pcdofafapromo": 75318,
   "promotop": 264035,
   "betechofertas": 61549,
@@ -20,29 +20,6 @@
   "marcustechofertas": 1308,
   "ofertasbenevides": 109426,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 96.0,
-      "t": 1797294675.582655,
-      "w": [
-        "30h",
-        "acabar",
-        "amazon",
-        "anker",
-        "aputa",
-        "bluetooth",
-        "essa",
-        "fone",
-        "https",
-        "ipx5",
-        "momento",
-        "p20i",
-        "pelando",
-        "pode",
-        "qualquer",
-        "soundcore"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 84.0,
@@ -487,6 +464,33 @@
         "www",
         "xbox",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 735.0,
+      "t": 1797338304.080319,
+      "w": [
+        "10x",
+        "172ac3u",
+        "am5",
+        "amd",
+        "asus",
+        "ayw",
+        "b650",
+        "b650m",
+        "cinza",
+        "ddr5",
+        "escuro",
+        "https",
+        "juros",
+        "mae",
+        "matx",
+        "meli",
+        "parceladoo",
+        "placa",
+        "preto",
+        "vemagora"
       ]
     }
   ]
