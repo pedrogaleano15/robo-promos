@@ -4,21 +4,21 @@
   "pelandobr": 105662,
   "cupons_desconto": 85325,
   "MerOliveira": 81796,
-  "_atualizado": "2026-12-15T13:02:33+00:00",
-  "terabyteshopoficial": 131808,
+  "_atualizado": "2026-12-15T13:03:28+00:00",
+  "terabyteshopoficial": 131809,
   "OQMDVPROMO": 50990,
   "OQMDVCADEIRAS": 928,
   "TJGOFERTASs": 109576,
   "PROMOSGERAISTJ": 40089,
   "kleitechpromos": 140688,
-  "bizoi_ofertas": 382367,
-  "gtOFERTAS": 198180,
-  "pcdofafapromo": 75319,
+  "bizoi_ofertas": 382369,
+  "gtOFERTAS": 198183,
+  "pcdofafapromo": 75320,
   "promotop": 264039,
   "betechofertas": 61550,
   "marcustech": 30265,
   "marcustechofertas": 1308,
-  "ofertasbenevides": 109428,
+  "ofertasbenevides": 109429,
   "_enviados": [
     {
       "p": "Air cooler para processador",
@@ -534,6 +534,32 @@
         "monitor",
         "resgate",
         "suporte"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 189.99,
+      "t": 1797339791.846874,
+      "w": [
+        "35mm",
+        "40mm",
+        "5mm",
+        "blk",
+        "bluetooth",
+        "drivers",
+        "fuxi",
+        "gamer",
+        "havit",
+        "headset",
+        "https",
+        "mode",
+        "preto",
+        "produto",
+        "quad",
+        "terabyteshop",
+        "usb",
+        "wireless",
+        "www"
       ]
     }
   ]
