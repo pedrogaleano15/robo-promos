@@ -1,11 +1,11 @@
 {
   "pichauofertas": 56143,
   "ofertaskabum": 9370,
-  "pelandobr": 105710,
+  "pelandobr": 105711,
   "cupons_desconto": 85331,
   "MerOliveira": 81843,
-  "_atualizado": "2026-12-15T18:07:35+00:00",
-  "terabyteshopoficial": 131892,
+  "_atualizado": "2026-12-15T18:08:40+00:00",
+  "terabyteshopoficial": 131893,
   "OQMDVPROMO": 51002,
   "OQMDVCADEIRAS": 929,
   "TJGOFERTASs": 109604,
@@ -18,7 +18,7 @@
   "betechofertas": 61566,
   "marcustech": 30271,
   "marcustechofertas": 1326,
-  "ofertasbenevides": 109446,
+  "ofertasbenevides": 109448,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -823,6 +823,33 @@
         "suporte",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 136.0,
+      "t": 1797358120.240298,
+      "w": [
+        "1lzbgnr",
+        "53mm",
+        "aliexpress",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "drivers",
+        "gamer",
+        "headset",
+        "https",
+        "lite",
+        "meli",
+        "microfone",
+        "ofertas",
+        "ofertasbenevides",
+        "preto",
+        "redragon",
+        "removivel",
+        "telegram",
+        "zeus"
       ]
     }
   ]
