@@ -4,8 +4,8 @@
   "pelandobr": 105706,
   "cupons_desconto": 85331,
   "MerOliveira": 81839,
-  "_atualizado": "2026-12-15T17:35:41+00:00",
-  "terabyteshopoficial": 131860,
+  "_atualizado": "2026-12-15T17:36:34+00:00",
+  "terabyteshopoficial": 131862,
   "OQMDVPROMO": 51001,
   "OQMDVCADEIRAS": 929,
   "TJGOFERTASs": 109602,
@@ -716,6 +716,55 @@
         "terabyteshop",
         "usb",
         "wireless",
+        "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 99.99,
+      "t": 1797356175.154088,
+      "w": [
+        "35mm",
+        "50mm",
+        "5mm",
+        "adquira",
+        "agora",
+        "all",
+        "black",
+        "drivers",
+        "gamer",
+        "h2015d",
+        "havit",
+        "headset",
+        "https",
+        "partir",
+        "produto",
+        "terabyteshop",
+        "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 109.99,
+      "t": 1797356175.657776,
+      "w": [
+        "35mm",
+        "50mm",
+        "5mm",
+        "adquira",
+        "agora",
+        "drivers",
+        "gamer",
+        "h2015d",
+        "havit",
+        "headset",
+        "https",
+        "hvgmh",
+        "partir",
+        "preto",
+        "produto",
+        "tecido",
+        "terabyteshop",
         "www"
       ]
     }
