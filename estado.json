@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56130,
   "ofertaskabum": 9365,
-  "pelandobr": 105637,
+  "pelandobr": 105638,
   "cupons_desconto": 85325,
   "MerOliveira": 81770,
-  "_atualizado": "2026-12-15T10:36:25+00:00",
+  "_atualizado": "2026-12-15T10:37:31+00:00",
   "terabyteshopoficial": 131798,
   "OQMDVPROMO": 50984,
   "OQMDVCADEIRAS": 926,
@@ -20,22 +20,6 @@
   "marcustechofertas": 1308,
   "ofertasbenevides": 109418,
   "_enviados": [
-    {
-      "p": "Suporte TV/monitor (parede ou preso na mesa)",
-      "v": 99.99,
-      "t": 1797287430.085002,
-      "w": [
-        "articulado",
-        "brateck",
-        "c012uce",
-        "ldt97",
-        "monitor",
-        "pol",
-        "preto",
-        "suporte",
-        "usb"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 84.0,
@@ -443,6 +427,29 @@
         "tag",
         "valor",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 63.11,
+      "t": 1797331034.901444,
+      "w": [
+        "33h",
+        "acabar",
+        "amazon",
+        "bluetooth",
+        "essa",
+        "fone",
+        "friac",
+        "havit",
+        "https",
+        "momento",
+        "ouvido",
+        "pelando",
+        "pode",
+        "preto",
+        "qualquer",
+        "tw982"
       ]
     }
   ]
