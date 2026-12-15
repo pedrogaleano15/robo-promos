@@ -4,13 +4,13 @@
   "pelandobr": 105696,
   "cupons_desconto": 85328,
   "MerOliveira": 81827,
-  "_atualizado": "2026-12-15T16:27:34+00:00",
+  "_atualizado": "2026-12-15T16:28:39+00:00",
   "terabyteshopoficial": 131825,
   "OQMDVPROMO": 50998,
   "OQMDVCADEIRAS": 929,
   "TJGOFERTASs": 109592,
   "PROMOSGERAISTJ": 40112,
-  "kleitechpromos": 140730,
+  "kleitechpromos": 140731,
   "bizoi_ofertas": 382536,
   "gtOFERTAS": 198248,
   "pcdofafapromo": 75327,
@@ -587,6 +587,30 @@
         "vidro",
         "white",
         "www"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 104.0,
+      "t": 1797352109.430941,
+      "w": [
+        "100mm",
+        "air",
+        "amd",
+        "b1691a",
+        "b40s",
+        "boreal",
+        "cooler",
+        "dig",
+        "digital",
+        "eioferta",
+        "https",
+        "intel",
+        "kabum",
+        "mach1",
+        "presente",
+        "preto",
+        "vin"
       ]
     }
   ]
