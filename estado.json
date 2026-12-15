@@ -4,7 +4,7 @@
   "pelandobr": 105633,
   "cupons_desconto": 85322,
   "MerOliveira": 81756,
-  "_atualizado": "2026-12-15T00:38:29+00:00",
+  "_atualizado": "2026-12-15T00:39:23+00:00",
   "terabyteshopoficial": 131795,
   "OQMDVPROMO": 50980,
   "OQMDVCADEIRAS": 925,
@@ -16,33 +16,10 @@
   "pcdofafapromo": 75295,
   "promotop": 264026,
   "betechofertas": 61547,
-  "marcustech": 30260,
+  "marcustech": 30261,
   "marcustechofertas": 1308,
   "ofertasbenevides": 109410,
   "_enviados": [
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 329.99,
-      "t": 1797251534.395041,
-      "w": [
-        "750b",
-        "750w",
-        "asrock",
-        "ativo",
-        "atx",
-        "bronze",
-        "fonte",
-        "https",
-        "pcie",
-        "pfc",
-        "plus",
-        "preto",
-        "pro",
-        "produto",
-        "terabyteshop",
-        "www"
-      ]
-    },
     {
       "p": "Suporte duplo ou monitor + notebook",
       "v": 137.99,
@@ -1011,6 +988,38 @@
         "pode",
         "qualquer",
         "soundcore"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 84.0,
+      "t": 1797295161.835569,
+      "w": [
+        "alerta",
+        "alteracao",
+        "amazon",
+        "anker",
+        "anuncio",
+        "apenas",
+        "aviso",
+        "b0fk9utgo",
+        "bluetooth",
+        "fio",
+        "fone",
+        "https",
+        "marcus",
+        "mics",
+        "necessidade",
+        "ofertas",
+        "ouvido",
+        "p20i",
+        "precinho",
+        "precos",
+        "previo",
+        "resgate",
+        "soundcore",
+        "sujeitos",
+        "tech"
       ]
     }
   ]
