@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 56129,
+  "pichauofertas": 56130,
   "ofertaskabum": 9365,
   "pelandobr": 105636,
   "cupons_desconto": 85325,
   "MerOliveira": 81756,
-  "_atualizado": "2026-12-15T01:44:20+00:00",
+  "_atualizado": "2026-12-15T01:45:30+00:00",
   "terabyteshopoficial": 131796,
   "OQMDVPROMO": 50980,
   "OQMDVCADEIRAS": 925,
@@ -20,115 +20,6 @@
   "marcustechofertas": 1308,
   "ofertasbenevides": 109411,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 94.99,
-      "t": 1797254472.594427,
-      "w": [
-        "120mm",
-        "90da0090",
-        "alto",
-        "argb",
-        "asus",
-        "b00000",
-        "baixa",
-        "cabeca",
-        "calor",
-        "clock",
-        "cooler",
-        "dele",
-        "esfria",
-        "esta",
-        "gabinete",
-        "gaming",
-        "https",
-        "mais",
-        "nao",
-        "passando",
-        "preto",
-        "processador",
-        "produto",
-        "pwm",
-        "quando",
-        "rende",
-        "seu",
-        "silencio",
-        "temperatura",
-        "terabyteshop",
-        "total",
-        "tr120",
-        "tuf",
-        "www"
-      ]
-    },
-    {
-      "p": "Suporte TV/monitor (parede ou preso na mesa)",
-      "v": 87.0,
-      "t": 1797254729.328345,
-      "w": [
-        "5aulh1r9ti",
-        "ajustavel",
-        "articulado",
-        "gas",
-        "https",
-        "monitor",
-        "nimbo",
-        "pistao",
-        "pr3s3nt3d3z3mbr0",
-        "preto",
-        "produto",
-        "shopee",
-        "suporte",
-        "zinnia"
-      ]
-    },
-    {
-      "p": "Suporte TV/monitor (parede ou preso na mesa)",
-      "v": 79.0,
-      "t": 1797254961.126895,
-      "w": [
-        "ajuste",
-        "aliexpress",
-        "articulado",
-        "benevidespromobot",
-        "bot",
-        "c012",
-        "descontos",
-        "ergofirst",
-        "g16",
-        "gas",
-        "https",
-        "lpcceky12",
-        "mesa",
-        "monitor",
-        "ofertas",
-        "ofertasbenevides",
-        "pistao",
-        "pr3s3nt3d3z3mbr0",
-        "preto",
-        "shopee",
-        "suporte",
-        "telegram"
-      ]
-    },
-    {
-      "p": "SSD NVMe 1TB",
-      "v": 750.0,
-      "t": 1797255437.58844,
-      "w": [
-        "1adrxvv",
-        "1tb",
-        "correaqui",
-        "https",
-        "interno",
-        "kootion",
-        "meli",
-        "nvme",
-        "pcie",
-        "produto",
-        "ssd"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 170.57,
@@ -956,6 +847,22 @@
         "nosso",
         "pcdofafa",
         "valor"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 409.99,
+      "t": 1797299116.112648,
+      "w": [
+        "am5",
+        "atx",
+        "b850m",
+        "ddr5",
+        "mae",
+        "orion",
+        "pichau",
+        "placa",
+        "socket"
       ]
     }
   ]
