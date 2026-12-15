@@ -3,9 +3,9 @@
   "ofertaskabum": 9370,
   "pelandobr": 105729,
   "cupons_desconto": 85334,
-  "MerOliveira": 81864,
-  "_atualizado": "2026-12-15T20:00:36+00:00",
-  "terabyteshopoficial": 131994,
+  "MerOliveira": 81865,
+  "_atualizado": "2026-12-15T20:01:22+00:00",
+  "terabyteshopoficial": 131998,
   "OQMDVPROMO": 51004,
   "OQMDVCADEIRAS": 929,
   "TJGOFERTASs": 109611,
@@ -14,7 +14,7 @@
   "bizoi_ofertas": 382640,
   "gtOFERTAS": 198303,
   "pcdofafapromo": 75338,
-  "promotop": 264071,
+  "promotop": 264072,
   "betechofertas": 61571,
   "marcustech": 30271,
   "marcustechofertas": 1326,
@@ -1142,6 +1142,33 @@
         "usb",
         "usb35mm",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 159.99,
+      "t": 1797364872.541862,
+      "w": [
+        "adquira",
+        "agora",
+        "brx",
+        "fans",
+        "frontal",
+        "gabinete",
+        "gamer",
+        "glacier",
+        "https",
+        "lateral",
+        "mini",
+        "partir",
+        "preto",
+        "produto",
+        "r41b",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "www",
+        "xtreme"
       ]
     }
   ]
