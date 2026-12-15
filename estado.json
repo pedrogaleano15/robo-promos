@@ -4,8 +4,8 @@
   "pelandobr": 105702,
   "cupons_desconto": 85331,
   "MerOliveira": 81830,
-  "_atualizado": "2026-12-15T17:10:43+00:00",
-  "terabyteshopoficial": 131833,
+  "_atualizado": "2026-12-15T17:11:32+00:00",
+  "terabyteshopoficial": 131837,
   "OQMDVPROMO": 50998,
   "OQMDVCADEIRAS": 929,
   "TJGOFERTASs": 109600,
@@ -636,6 +636,31 @@
         "produto",
         "terabyteshop",
         "wifi6e",
+        "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 309.99,
+      "t": 1797354675.142871,
+      "w": [
+        "650w",
+        "a650bnl",
+        "adquira",
+        "agora",
+        "ativo",
+        "branca",
+        "bronze",
+        "fonte",
+        "https",
+        "mag",
+        "msi",
+        "partir",
+        "pfc",
+        "plus",
+        "produto",
+        "terabyteshop",
+        "white",
         "www"
       ]
     }
