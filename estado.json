@@ -4,12 +4,12 @@
   "pelandobr": 105811,
   "cupons_desconto": 85350,
   "MerOliveira": 81959,
-  "_atualizado": "2026-12-16T13:59:27+00:00",
-  "terabyteshopoficial": 132053,
+  "_atualizado": "2026-12-16T14:00:40+00:00",
+  "terabyteshopoficial": 132055,
   "OQMDVPROMO": 51019,
   "OQMDVCADEIRAS": 931,
   "TJGOFERTASs": 109660,
-  "PROMOSGERAISTJ": 40210,
+  "PROMOSGERAISTJ": 40211,
   "kleitechpromos": 140959,
   "bizoi_ofertas": 382910,
   "gtOFERTAS": 198412,
@@ -20,26 +20,6 @@
   "marcustechofertas": 1329,
   "ofertasbenevides": 109492,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 129.0,
-      "t": 1797386303.418173,
-      "w": [
-        "53mm",
-        "5mm",
-        "8e060a",
-        "branco",
-        "drivers",
-        "eioferta",
-        "gamer",
-        "h2015se",
-        "havit",
-        "headset",
-        "https",
-        "terabyte",
-        "vin"
-      ]
-    },
     {
       "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
       "v": 1408.0,
@@ -354,6 +334,24 @@
         "via",
         "www",
         "zedesconto"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 89.99,
+      "t": 1797429629.070714,
+      "w": [
+        "articulado",
+        "https",
+        "mesa",
+        "monitores",
+        "pol",
+        "preto",
+        "produto",
+        "suporte",
+        "terabyteshop",
+        "www",
+        "xtrike"
       ]
     }
   ]
