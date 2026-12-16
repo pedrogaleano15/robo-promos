@@ -4,13 +4,13 @@
   "pelandobr": 105778,
   "cupons_desconto": 85346,
   "MerOliveira": 81915,
-  "_atualizado": "2026-12-16T01:57:54+00:00",
+  "_atualizado": "2026-12-16T01:58:31+00:00",
   "terabyteshopoficial": 132029,
   "OQMDVPROMO": 51004,
   "OQMDVCADEIRAS": 931,
   "TJGOFERTASs": 109637,
   "PROMOSGERAISTJ": 40176,
-  "kleitechpromos": 140878,
+  "kleitechpromos": 140879,
   "bizoi_ofertas": 382815,
   "gtOFERTAS": 198371,
   "pcdofafapromo": 75356,
@@ -20,26 +20,6 @@
   "marcustechofertas": 1329,
   "ofertasbenevides": 109467,
   "_enviados": [
-    {
-      "p": "Suporte TV/monitor (parede ou preso na mesa)",
-      "v": 79.99,
-      "t": 1797341651.932524,
-      "w": [
-        "2bbx",
-        "articulado",
-        "bluecase",
-        "bspbs01",
-        "ergo",
-        "https",
-        "monitores",
-        "parede",
-        "preto",
-        "produto",
-        "suporte",
-        "terabyteshop",
-        "www"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 136.47,
@@ -980,6 +960,26 @@
         "tjgofertass",
         "tw982",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 129.0,
+      "t": 1797386303.418173,
+      "w": [
+        "53mm",
+        "5mm",
+        "8e060a",
+        "branco",
+        "drivers",
+        "eioferta",
+        "gamer",
+        "h2015se",
+        "havit",
+        "headset",
+        "https",
+        "terabyte",
+        "vin"
       ]
     }
   ]
