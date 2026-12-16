@@ -4,11 +4,11 @@
   "pelandobr": 105802,
   "cupons_desconto": 85350,
   "MerOliveira": 81935,
-  "_atualizado": "2026-12-16T12:51:32+00:00",
+  "_atualizado": "2026-12-16T12:52:26+00:00",
   "terabyteshopoficial": 132043,
-  "OQMDVPROMO": 51014,
+  "OQMDVPROMO": 51017,
   "OQMDVCADEIRAS": 931,
-  "TJGOFERTASs": 109653,
+  "TJGOFERTASs": 109654,
   "PROMOSGERAISTJ": 40202,
   "kleitechpromos": 140926,
   "bizoi_ofertas": 382872,
@@ -18,7 +18,7 @@
   "betechofertas": 61588,
   "marcustech": 30276,
   "marcustechofertas": 1329,
-  "ofertasbenevides": 109481,
+  "ofertasbenevides": 109482,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -158,6 +158,25 @@
         "tjgofertass",
         "whatsapp",
         "xbox"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 179.0,
+      "t": 1797425537.356899,
+      "w": [
+        "1tscjp6",
+        "anuncio",
+        "bluetooth",
+        "buds",
+        "core",
+        "fone",
+        "galaxy",
+        "https",
+        "jmelil18",
+        "meli",
+        "preto",
+        "samsung"
       ]
     }
   ]
