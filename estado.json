@@ -4,12 +4,12 @@
   "pelandobr": 105855,
   "cupons_desconto": 85362,
   "MerOliveira": 82000,
-  "_atualizado": "2026-12-16T18:44:52+00:00",
-  "terabyteshopoficial": 132115,
+  "_atualizado": "2026-12-16T18:45:48+00:00",
+  "terabyteshopoficial": 132117,
   "OQMDVPROMO": 51028,
   "OQMDVCADEIRAS": 932,
   "TJGOFERTASs": 109687,
-  "PROMOSGERAISTJ": 40240,
+  "PROMOSGERAISTJ": 40242,
   "kleitechpromos": 141058,
   "bizoi_ofertas": 383058,
   "gtOFERTAS": 198463,
@@ -532,6 +532,31 @@
         "terabyteshop",
         "tower",
         "vidro",
+        "www"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 119.99,
+      "t": 1797446719.866269,
+      "w": [
+        "100mm",
+        "a40",
+        "adquira",
+        "agora",
+        "air",
+        "amd",
+        "cooler",
+        "gamma",
+        "https",
+        "intel",
+        "ocypus",
+        "partir",
+        "preto",
+        "processador",
+        "produto",
+        "pwm",
+        "terabyteshop",
         "www"
       ]
     }
