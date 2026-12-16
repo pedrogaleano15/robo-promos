@@ -4,7 +4,7 @@
   "pelandobr": 105900,
   "cupons_desconto": 85368,
   "MerOliveira": 82032,
-  "_atualizado": "2026-12-16T23:32:39+00:00",
+  "_atualizado": "2026-12-16T23:33:26+00:00",
   "terabyteshopoficial": 132150,
   "OQMDVPROMO": 51035,
   "OQMDVCADEIRAS": 933,
@@ -18,7 +18,7 @@
   "betechofertas": 61622,
   "marcustech": 30292,
   "marcustechofertas": 1342,
-  "ofertasbenevides": 109537,
+  "ofertasbenevides": 109538,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -892,6 +892,29 @@
         "utmmedium",
         "utmsource",
         "www"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 143.0,
+      "t": 1797464006.0491,
+      "w": [
+        "ag400",
+        "air",
+        "aliexpress",
+        "app",
+        "benevidespromobot",
+        "bot",
+        "c3vsffpb",
+        "cooler",
+        "deepcool",
+        "descontos",
+        "https",
+        "moedas",
+        "ofertas",
+        "ofertasbenevides",
+        "snbr03",
+        "telegram"
       ]
     }
   ]
