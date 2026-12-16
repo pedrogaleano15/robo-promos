@@ -1,17 +1,17 @@
 {
   "pichauofertas": 56170,
   "ofertaskabum": 9372,
-  "pelandobr": 105834,
+  "pelandobr": 105835,
   "cupons_desconto": 85354,
   "MerOliveira": 81984,
-  "_atualizado": "2026-12-16T16:36:39+00:00",
-  "terabyteshopoficial": 132086,
+  "_atualizado": "2026-12-16T16:37:34+00:00",
+  "terabyteshopoficial": 132087,
   "OQMDVPROMO": 51024,
   "OQMDVCADEIRAS": 931,
   "TJGOFERTASs": 109671,
   "PROMOSGERAISTJ": 40222,
-  "kleitechpromos": 141022,
-  "bizoi_ofertas": 382997,
+  "kleitechpromos": 141024,
+  "bizoi_ofertas": 382998,
   "gtOFERTAS": 198442,
   "pcdofafapromo": 75372,
   "promotop": 264098,
@@ -20,34 +20,6 @@
   "marcustechofertas": 1329,
   "ofertasbenevides": 109508,
   "_enviados": [
-    {
-      "p": "Air cooler para processador",
-      "v": 96.0,
-      "t": 1797392609.835708,
-      "w": [
-        "120mm",
-        "27by6r9",
-        "air",
-        "aliexpress",
-        "anuncio",
-        "argb",
-        "b50",
-        "benevidespromobot",
-        "boreal",
-        "bot",
-        "cooler",
-        "descontos",
-        "https",
-        "juros",
-        "mach1",
-        "meli",
-        "ofertas",
-        "ofertasbenevides",
-        "preto",
-        "resgate",
-        "telegram"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 109.99,
@@ -407,6 +379,30 @@
         "pro",
         "produto",
         "shopee"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 219.99,
+      "t": 1797439032.46743,
+      "w": [
+        "60hz",
+        "8ms",
+        "adquira",
+        "agora",
+        "hdmi",
+        "hdmivga",
+        "https",
+        "led",
+        "monitor",
+        "partir",
+        "pol",
+        "pro",
+        "produto",
+        "terabyteshop",
+        "vga",
+        "vx215x",
+        "www"
       ]
     }
   ]
