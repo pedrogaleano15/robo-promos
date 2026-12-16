@@ -1,11 +1,11 @@
 {
   "pichauofertas": 56164,
   "ofertaskabum": 9370,
-  "pelandobr": 105807,
+  "pelandobr": 105808,
   "cupons_desconto": 85350,
-  "MerOliveira": 81949,
-  "_atualizado": "2026-12-16T13:30:36+00:00",
-  "terabyteshopoficial": 132050,
+  "MerOliveira": 81952,
+  "_atualizado": "2026-12-16T13:31:31+00:00",
+  "terabyteshopoficial": 132051,
   "OQMDVPROMO": 51019,
   "OQMDVCADEIRAS": 931,
   "TJGOFERTASs": 109658,
@@ -216,6 +216,29 @@
         "tag",
         "tune",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 35.99,
+      "t": 1797427880.537911,
+      "w": [
+        "100x100mm",
+        "75x75mm",
+        "a007u9y6ms",
+        "aff",
+        "anuncio",
+        "articulado",
+        "https",
+        "lcd",
+        "led",
+        "parede",
+        "plasma",
+        "pol",
+        "shopee",
+        "suporte",
+        "tri",
+        "vesa"
       ]
     }
   ]
