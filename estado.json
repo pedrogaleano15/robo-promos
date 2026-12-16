@@ -4,13 +4,13 @@
   "pelandobr": 105823,
   "cupons_desconto": 85353,
   "MerOliveira": 81976,
-  "_atualizado": "2026-12-16T15:19:51+00:00",
+  "_atualizado": "2026-12-16T15:20:57+00:00",
   "terabyteshopoficial": 132063,
   "OQMDVPROMO": 51021,
   "OQMDVCADEIRAS": 931,
   "TJGOFERTASs": 109666,
   "PROMOSGERAISTJ": 40219,
-  "kleitechpromos": 140999,
+  "kleitechpromos": 141000,
   "bizoi_ofertas": 382970,
   "gtOFERTAS": 198434,
   "pcdofafapromo": 75371,
@@ -20,35 +20,6 @@
   "marcustechofertas": 1329,
   "ofertasbenevides": 109505,
   "_enviados": [
-    {
-      "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
-      "v": 1408.0,
-      "t": 1797389660.429522,
-      "w": [
-        "100001721wof",
-        "1ghz",
-        "7600x3d",
-        "7ghz",
-        "8bf9fc",
-        "am5",
-        "amd",
-        "amdnatalino",
-        "cache",
-        "eioferta",
-        "https",
-        "integrado",
-        "kabum",
-        "max",
-        "nucleos",
-        "processador",
-        "produto",
-        "ryzen",
-        "threads",
-        "turbo",
-        "video",
-        "vin"
-      ]
-    },
     {
       "p": "Air cooler para processador",
       "v": 96.0,
@@ -395,6 +366,29 @@
         "stinger",
         "verde",
         "xbox"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 791.2,
+      "t": 1797434444.733071,
+      "w": [
+        "4qi1sb9zkg",
+        "am5",
+        "amd",
+        "b650",
+        "b650m",
+        "chipset",
+        "ddr5",
+        "https",
+        "mae",
+        "matx",
+        "maxsun",
+        "placa",
+        "produto",
+        "shopee",
+        "terminator",
+        "wifi6"
       ]
     }
   ]
