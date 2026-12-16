@@ -4,11 +4,11 @@
   "pelandobr": 105863,
   "cupons_desconto": 85362,
   "MerOliveira": 82008,
-  "_atualizado": "2026-12-16T19:39:40+00:00",
+  "_atualizado": "2026-12-16T19:40:29+00:00",
   "terabyteshopoficial": 132130,
   "OQMDVPROMO": 51029,
   "OQMDVCADEIRAS": 933,
-  "TJGOFERTASs": 109692,
+  "TJGOFERTASs": 109693,
   "PROMOSGERAISTJ": 40251,
   "kleitechpromos": 141068,
   "bizoi_ofertas": 383088,
@@ -604,6 +604,38 @@
         "pode",
         "qualquer",
         "samsung"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 173.0,
+      "t": 1797450021.135779,
+      "w": [
+        "4byslid",
+        "4kt1vnz",
+        "amzn",
+        "anuncio",
+        "bit",
+        "buds",
+        "canal",
+        "cancelamento",
+        "core",
+        "fio",
+        "fone",
+        "galaxy",
+        "gerais",
+        "grupo",
+        "https",
+        "informatica",
+        "inteligente",
+        "interprete",
+        "ofertas",
+        "ouvido",
+        "promosgeraistj",
+        "ruido",
+        "samsung",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
