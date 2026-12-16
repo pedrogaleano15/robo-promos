@@ -4,13 +4,13 @@
   "pelandobr": 105778,
   "cupons_desconto": 85346,
   "MerOliveira": 81915,
-  "_atualizado": "2026-12-16T02:53:20+00:00",
+  "_atualizado": "2026-12-16T02:54:27+00:00",
   "terabyteshopoficial": 132029,
   "OQMDVPROMO": 51004,
   "OQMDVCADEIRAS": 931,
   "TJGOFERTASs": 109639,
   "PROMOSGERAISTJ": 40177,
-  "kleitechpromos": 140887,
+  "kleitechpromos": 140888,
   "bizoi_ofertas": 382815,
   "gtOFERTAS": 198371,
   "pcdofafapromo": 75356,
@@ -20,66 +20,6 @@
   "marcustechofertas": 1329,
   "ofertasbenevides": 109467,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 136.47,
-      "t": 1797344842.019734,
-      "w": [
-        "4ynyip0",
-        "amzn",
-        "anuncio",
-        "estoque",
-        "gamer",
-        "h510",
-        "headset",
-        "https",
-        "lite",
-        "preto",
-        "redragon",
-        "variam",
-        "zeus"
-      ]
-    },
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 151.62,
-      "t": 1797345441.778456,
-      "w": [
-        "amazon",
-        "b0f1c3mrmf",
-        "cupons",
-        "gamer",
-        "h510",
-        "headset",
-        "https",
-        "lite",
-        "mais",
-        "ofertas",
-        "preto",
-        "redragon",
-        "tag",
-        "www",
-        "zedesconto",
-        "zeus"
-      ]
-    },
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 329.99,
-      "t": 1797345670.012742,
-      "w": [
-        "750w",
-        "aigo",
-        "at750",
-        "ativo",
-        "bronze",
-        "darkflash",
-        "fonte",
-        "pfc",
-        "plus",
-        "preto"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 159.99,
@@ -979,6 +919,35 @@
         "headset",
         "https",
         "terabyte",
+        "vin"
+      ]
+    },
+    {
+      "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
+      "v": 1408.0,
+      "t": 1797389660.429522,
+      "w": [
+        "100001721wof",
+        "1ghz",
+        "7600x3d",
+        "7ghz",
+        "8bf9fc",
+        "am5",
+        "amd",
+        "amdnatalino",
+        "cache",
+        "eioferta",
+        "https",
+        "integrado",
+        "kabum",
+        "max",
+        "nucleos",
+        "processador",
+        "produto",
+        "ryzen",
+        "threads",
+        "turbo",
+        "video",
         "vin"
       ]
     }
