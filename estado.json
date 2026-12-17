@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56202,
   "ofertaskabum": 9388,
-  "pelandobr": 106011,
+  "pelandobr": 106012,
   "cupons_desconto": 85390,
   "MerOliveira": 82202,
-  "_atualizado": "2026-12-17T20:35:27+00:00",
+  "_atualizado": "2026-12-17T20:36:56+00:00",
   "terabyteshopoficial": 132216,
   "OQMDVPROMO": 51069,
   "OQMDVCADEIRAS": 934,
@@ -12,13 +12,13 @@
   "PROMOSGERAISTJ": 40368,
   "kleitechpromos": 141407,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 198724,
+  "gtOFERTAS": 198725,
   "pcdofafapromo": 75459,
   "promotop": 264166,
   "betechofertas": 61650,
   "marcustech": 30309,
   "marcustechofertas": 1355,
-  "ofertasbenevides": 109639,
+  "ofertasbenevides": 109640,
   "_enviados": [
     {
       "p": "Fonte 650W+ 80 Plus",
@@ -969,6 +969,29 @@
         "tag",
         "valor",
         "www",
+        "xbox"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 121.0,
+      "t": 1797539816.769165,
+      "w": [
+        "4lddaow",
+        "aliexpress",
+        "amzn",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "h2015d",
+        "havit",
+        "headset",
+        "https",
+        "ofertas",
+        "ofertasbenevides",
+        "ps4",
+        "ps5",
+        "telegram",
         "xbox"
       ]
     }
