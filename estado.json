@@ -3,9 +3,9 @@
   "ofertaskabum": 9391,
   "pelandobr": 106041,
   "cupons_desconto": 85396,
-  "MerOliveira": 82245,
-  "_atualizado": "2026-12-17T23:46:54+00:00",
-  "terabyteshopoficial": 132232,
+  "MerOliveira": 82246,
+  "_atualizado": "2026-12-17T23:47:48+00:00",
+  "terabyteshopoficial": 132233,
   "OQMDVPROMO": 51071,
   "OQMDVCADEIRAS": 934,
   "TJGOFERTASs": 109803,
@@ -1119,6 +1119,28 @@
         "terabyteshop",
         "usb",
         "wireless",
+        "www"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 159.99,
+      "t": 1797551251.234217,
+      "w": [
+        "120mm",
+        "ag400",
+        "air",
+        "amd",
+        "argb",
+        "bkammg2",
+        "cooler",
+        "deepcool",
+        "https",
+        "intel",
+        "preto",
+        "processador",
+        "produto",
+        "terabyteshop",
         "www"
       ]
     }
