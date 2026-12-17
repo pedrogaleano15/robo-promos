@@ -4,13 +4,13 @@
   "pelandobr": 106006,
   "cupons_desconto": 85390,
   "MerOliveira": 82196,
-  "_atualizado": "2026-12-17T20:02:31+00:00",
+  "_atualizado": "2026-12-17T20:03:30+00:00",
   "terabyteshopoficial": 132214,
   "OQMDVPROMO": 51069,
   "OQMDVCADEIRAS": 934,
-  "TJGOFERTASs": 109787,
+  "TJGOFERTASs": 109788,
   "PROMOSGERAISTJ": 40364,
-  "kleitechpromos": 141396,
+  "kleitechpromos": 141398,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198707,
   "pcdofafapromo": 75455,
@@ -858,6 +858,36 @@
         "tag",
         "tune",
         "www"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 299.0,
+      "t": 1797537802.744091,
+      "w": [
+        "003ejpk4",
+        "120hz",
+        "1ms",
+        "4kt1vnz",
+        "anuncio",
+        "aoferta",
+        "bit",
+        "canal",
+        "fhd",
+        "gamer",
+        "gerais",
+        "grupo",
+        "https",
+        "informatica",
+        "monitor",
+        "net",
+        "ninja",
+        "ofertas",
+        "promosgeraistj",
+        "tenseigan",
+        "terabyte",
+        "tjgofertass",
+        "whatsapp"
       ]
     }
   ]
