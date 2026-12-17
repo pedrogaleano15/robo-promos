@@ -4,13 +4,13 @@
   "pelandobr": 105911,
   "cupons_desconto": 85368,
   "MerOliveira": 82041,
-  "_atualizado": "2026-12-17T00:39:20+00:00",
-  "terabyteshopoficial": 132155,
+  "_atualizado": "2026-12-17T00:40:44+00:00",
+  "terabyteshopoficial": 132156,
   "OQMDVPROMO": 51036,
   "OQMDVCADEIRAS": 933,
   "TJGOFERTASs": 109713,
   "PROMOSGERAISTJ": 40272,
-  "kleitechpromos": 141144,
+  "kleitechpromos": 141145,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198519,
   "pcdofafapromo": 75390,
@@ -20,36 +20,6 @@
   "marcustechofertas": 1342,
   "ofertasbenevides": 109543,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 121.73,
-      "t": 1797424820.78881,
-      "w": [
-        "4kcwlt7",
-        "4kt1vnz",
-        "amzn",
-        "anuncio",
-        "bit",
-        "canal",
-        "fone",
-        "gamer",
-        "gerais",
-        "grupo",
-        "h2015d",
-        "havit",
-        "headset",
-        "https",
-        "informatica",
-        "ofertas",
-        "ouvido",
-        "promosgeraistj",
-        "ps4",
-        "ps5",
-        "tjgofertass",
-        "whatsapp",
-        "xbox"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 179.0,
@@ -997,6 +967,28 @@
         "nosso",
         "pcdofafa",
         "valor"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 129.99,
+      "t": 1797468035.80804,
+      "w": [
+        "35mm",
+        "50mm",
+        "5mm",
+        "branco",
+        "drivers",
+        "gamer",
+        "h2015d",
+        "havit",
+        "headset",
+        "https",
+        "preto",
+        "produto",
+        "terabyteshop",
+        "wht",
+        "www"
       ]
     }
   ]
