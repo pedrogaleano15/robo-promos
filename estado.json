@@ -4,16 +4,16 @@
   "pelandobr": 106027,
   "cupons_desconto": 85393,
   "MerOliveira": 82231,
-  "_atualizado": "2026-12-17T22:14:51+00:00",
-  "terabyteshopoficial": 132224,
+  "_atualizado": "2026-12-17T22:15:28+00:00",
+  "terabyteshopoficial": 132225,
   "OQMDVPROMO": 51071,
   "OQMDVCADEIRAS": 934,
   "TJGOFERTASs": 109795,
   "PROMOSGERAISTJ": 40372,
   "kleitechpromos": 141430,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 198753,
-  "pcdofafapromo": 75466,
+  "gtOFERTAS": 198754,
+  "pcdofafapromo": 75467,
   "promotop": 264167,
   "betechofertas": 61655,
   "marcustech": 30309,
@@ -1094,6 +1094,32 @@
         "ps4",
         "ps5",
         "xbox"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 164.99,
+      "t": 1797545715.723589,
+      "w": [
+        "35mm",
+        "40mm",
+        "5mm",
+        "black",
+        "bluetooth",
+        "drivers",
+        "fuxi",
+        "fuxih3",
+        "gamer",
+        "havit",
+        "headset",
+        "https",
+        "mode",
+        "produto",
+        "quad",
+        "terabyteshop",
+        "usb",
+        "wireless",
+        "www"
       ]
     }
   ]
