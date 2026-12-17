@@ -4,20 +4,20 @@
   "pelandobr": 105973,
   "cupons_desconto": 85387,
   "MerOliveira": 82165,
-  "_atualizado": "2026-12-17T16:46:47+00:00",
+  "_atualizado": "2026-12-17T16:47:47+00:00",
   "terabyteshopoficial": 132194,
   "OQMDVPROMO": 51056,
   "OQMDVCADEIRAS": 934,
   "TJGOFERTASs": 109773,
   "PROMOSGERAISTJ": 40341,
-  "kleitechpromos": 141327,
+  "kleitechpromos": 141328,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 198628,
+  "gtOFERTAS": 198629,
   "pcdofafapromo": 75437,
-  "promotop": 264145,
+  "promotop": 264146,
   "betechofertas": 61639,
   "marcustech": 30303,
-  "marcustechofertas": 1345,
+  "marcustechofertas": 1346,
   "ofertasbenevides": 109610,
   "_enviados": [
     {
@@ -552,6 +552,37 @@
         "qualquer",
         "samsung",
         "uyivy"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 171.0,
+      "t": 1797526055.129048,
+      "w": [
+        "120mm",
+        "amazon",
+        "argb",
+        "aslisstl",
+        "b0gs6zgnrh",
+        "branco",
+        "cooler",
+        "gabinete",
+        "https",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "lite",
+        "ll1",
+        "master",
+        "mf120",
+        "pack",
+        "produto",
+        "ptbr",
+        "ref",
+        "tag",
+        "unidades",
+        "ventoinha",
+        "www"
       ]
     }
   ]
