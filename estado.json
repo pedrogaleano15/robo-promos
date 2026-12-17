@@ -4,7 +4,7 @@
   "pelandobr": 105934,
   "cupons_desconto": 85372,
   "MerOliveira": 82101,
-  "_atualizado": "2026-12-17T12:34:33+00:00",
+  "_atualizado": "2026-12-17T12:35:34+00:00",
   "terabyteshopoficial": 132168,
   "OQMDVPROMO": 51043,
   "OQMDVCADEIRAS": 934,
@@ -12,11 +12,11 @@
   "PROMOSGERAISTJ": 40308,
   "kleitechpromos": 141242,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 198552,
+  "gtOFERTAS": 198553,
   "pcdofafapromo": 75419,
   "promotop": 264126,
   "betechofertas": 61626,
-  "marcustech": 30295,
+  "marcustech": 30296,
   "marcustechofertas": 1342,
   "ofertasbenevides": 109582,
   "_enviados": [
@@ -301,6 +301,34 @@
         "tjgofertass",
         "whatsapp",
         "xpg"
+      ]
+    },
+    {
+      "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
+      "v": 1552.75,
+      "t": 1797510925.107564,
+      "w": [
+        "100001721wof",
+        "1ghz",
+        "30qp1okbve",
+        "6anqscbjuz",
+        "7600x3d",
+        "7ghz",
+        "am5",
+        "amd",
+        "anuncio",
+        "cache",
+        "estoque",
+        "https",
+        "max",
+        "nucleos",
+        "processador",
+        "resgate",
+        "ryzen",
+        "shopee",
+        "threads",
+        "turbo",
+        "variam"
       ]
     }
   ]
