@@ -4,7 +4,7 @@
   "pelandobr": 105932,
   "cupons_desconto": 85372,
   "MerOliveira": 82094,
-  "_atualizado": "2026-12-17T12:21:41+00:00",
+  "_atualizado": "2026-12-17T12:22:37+00:00",
   "terabyteshopoficial": 132168,
   "OQMDVPROMO": 51041,
   "OQMDVCADEIRAS": 934,
@@ -18,7 +18,7 @@
   "betechofertas": 61625,
   "marcustech": 30294,
   "marcustechofertas": 1342,
-  "ofertasbenevides": 109574,
+  "ofertasbenevides": 109575,
   "_enviados": [
     {
       "p": "Air cooler para processador",
@@ -266,6 +266,42 @@
         "tower",
         "vidro",
         "www"
+      ]
+    },
+    {
+      "p": "Ryzen 5 7600",
+      "v": 900.0,
+      "t": 1797510157.325733,
+      "w": [
+        "1ghz",
+        "4fy468wzhs",
+        "80djuodshp",
+        "8ghz",
+        "aliexpress",
+        "am5",
+        "amd",
+        "benevidespromobot",
+        "bot",
+        "cache",
+        "cupons",
+        "descontos",
+        "desta",
+        "https",
+        "integrado",
+        "max",
+        "nucleos",
+        "ofertas",
+        "ofertasbenevides",
+        "pagina",
+        "processador",
+        "resgate",
+        "ryzen",
+        "shopee",
+        "telegram",
+        "threads",
+        "todos",
+        "turbo",
+        "video"
       ]
     }
   ]
