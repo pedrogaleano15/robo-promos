@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 56193,
+  "pichauofertas": 56194,
   "ofertaskabum": 9379,
   "pelandobr": 105954,
   "cupons_desconto": 85384,
-  "MerOliveira": 82144,
-  "_atualizado": "2026-12-17T14:41:54+00:00",
+  "MerOliveira": 82145,
+  "_atualizado": "2026-12-17T14:42:45+00:00",
   "terabyteshopoficial": 132181,
   "OQMDVPROMO": 51052,
   "OQMDVCADEIRAS": 934,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 40327,
   "kleitechpromos": 141286,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 198607,
+  "gtOFERTAS": 198608,
   "pcdofafapromo": 75432,
   "promotop": 264134,
   "betechofertas": 61632,
@@ -552,6 +552,24 @@
         "tjgofertass",
         "tws",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 97.99,
+      "t": 1797518534.471769,
+      "w": [
+        "articulado",
+        "fortress",
+        "gas",
+        "monitor",
+        "parede",
+        "pistao",
+        "pol",
+        "preto",
+        "pro",
+        "suporte",
+        "zinnia"
       ]
     }
   ]
