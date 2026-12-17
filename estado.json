@@ -4,7 +4,7 @@
   "pelandobr": 106009,
   "cupons_desconto": 85390,
   "MerOliveira": 82201,
-  "_atualizado": "2026-12-17T20:19:23+00:00",
+  "_atualizado": "2026-12-17T20:20:31+00:00",
   "terabyteshopoficial": 132215,
   "OQMDVPROMO": 51069,
   "OQMDVCADEIRAS": 934,
@@ -12,8 +12,8 @@
   "PROMOSGERAISTJ": 40366,
   "kleitechpromos": 141402,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 198716,
-  "pcdofafapromo": 75457,
+  "gtOFERTAS": 198717,
+  "pcdofafapromo": 75458,
   "promotop": 264166,
   "betechofertas": 61649,
   "marcustech": 30309,
@@ -911,6 +911,32 @@
         "produto",
         "shopee",
         "wifi"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 299.99,
+      "t": 1797538827.793626,
+      "w": [
+        "120hz",
+        "1ms",
+        "adm",
+        "alerta",
+        "conferiu",
+        "criar",
+        "fhd",
+        "gamer",
+        "geovani",
+        "https",
+        "manualmente",
+        "monitor",
+        "ninja",
+        "nosso",
+        "pcdofafa",
+        "sdu71s",
+        "tenseigan",
+        "terabyte",
+        "valor"
       ]
     }
   ]
