@@ -3,8 +3,8 @@
   "ofertaskabum": 9377,
   "pelandobr": 105936,
   "cupons_desconto": 85375,
-  "MerOliveira": 82105,
-  "_atualizado": "2026-12-17T12:45:37+00:00",
+  "MerOliveira": 82106,
+  "_atualizado": "2026-12-17T12:46:28+00:00",
   "terabyteshopoficial": 132169,
   "OQMDVPROMO": 51043,
   "OQMDVCADEIRAS": 934,
@@ -15,10 +15,10 @@
   "gtOFERTAS": 198556,
   "pcdofafapromo": 75420,
   "promotop": 264127,
-  "betechofertas": 61626,
-  "marcustech": 30297,
+  "betechofertas": 61627,
+  "marcustech": 30298,
   "marcustechofertas": 1342,
-  "ofertasbenevides": 109585,
+  "ofertasbenevides": 109586,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -330,6 +330,26 @@
         "pode",
         "qualquer",
         "soundcore"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 89.9,
+      "t": 1797511584.485226,
+      "w": [
+        "amzlink",
+        "auricular",
+        "az0p7qsh1vd3z",
+        "branco",
+        "fio",
+        "fone",
+        "https",
+        "intra",
+        "jbl",
+        "limitadas",
+        "ofertas",
+        "ouvido",
+        "tune"
       ]
     }
   ]
