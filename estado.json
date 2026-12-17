@@ -3,48 +3,23 @@
   "ofertaskabum": 9377,
   "pelandobr": 105914,
   "cupons_desconto": 85371,
-  "MerOliveira": 82056,
-  "_atualizado": "2026-12-17T02:16:20+00:00",
+  "MerOliveira": 82058,
+  "_atualizado": "2026-12-17T02:17:23+00:00",
   "terabyteshopoficial": 132157,
   "OQMDVPROMO": 51036,
   "OQMDVCADEIRAS": 933,
   "TJGOFERTASs": 109718,
   "PROMOSGERAISTJ": 40276,
-  "kleitechpromos": 141171,
+  "kleitechpromos": 141173,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198520,
-  "pcdofafapromo": 75396,
+  "pcdofafapromo": 75397,
   "promotop": 264117,
   "betechofertas": 61624,
   "marcustech": 30292,
   "marcustechofertas": 1342,
   "ofertasbenevides": 109549,
   "_enviados": [
-    {
-      "p": "Air cooler para processador",
-      "v": 104.0,
-      "t": 1797430468.802547,
-      "w": [
-        "100mm",
-        "air",
-        "amd",
-        "b40s",
-        "boreal",
-        "cooler",
-        "dig",
-        "digital",
-        "eioferta",
-        "f10614",
-        "https",
-        "intel",
-        "kabum",
-        "mach1",
-        "presente",
-        "preto",
-        "produto",
-        "vin"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 199.99,
@@ -822,6 +797,26 @@
         "suporte",
         "titan",
         "zinnia"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 139.0,
+      "t": 1797473837.098634,
+      "w": [
+        "1b9b38",
+        "akyra",
+        "atx",
+        "eioferta",
+        "gabinete",
+        "gamer",
+        "https",
+        "mid",
+        "ninja",
+        "terabyte",
+        "tower",
+        "vin",
+        "white"
       ]
     }
   ]
