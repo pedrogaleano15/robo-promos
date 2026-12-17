@@ -1,15 +1,15 @@
 {
   "pichauofertas": 56187,
   "ofertaskabum": 9377,
-  "pelandobr": 105926,
+  "pelandobr": 105927,
   "cupons_desconto": 85372,
   "MerOliveira": 82079,
-  "_atualizado": "2026-12-17T11:47:34+00:00",
-  "terabyteshopoficial": 132163,
+  "_atualizado": "2026-12-17T11:48:31+00:00",
+  "terabyteshopoficial": 132164,
   "OQMDVPROMO": 51039,
   "OQMDVCADEIRAS": 934,
   "TJGOFERTASs": 109721,
-  "PROMOSGERAISTJ": 40294,
+  "PROMOSGERAISTJ": 40296,
   "kleitechpromos": 141229,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198541,
@@ -20,29 +20,6 @@
   "marcustechofertas": 1342,
   "ofertasbenevides": 109566,
   "_enviados": [
-    {
-      "p": "Air cooler para processador",
-      "v": 143.0,
-      "t": 1797464006.0491,
-      "w": [
-        "ag400",
-        "air",
-        "aliexpress",
-        "app",
-        "benevidespromobot",
-        "bot",
-        "c3vsffpb",
-        "cooler",
-        "deepcool",
-        "descontos",
-        "https",
-        "moedas",
-        "ofertas",
-        "ofertasbenevides",
-        "snbr03",
-        "telegram"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 137.0,
@@ -252,6 +229,28 @@
         "soundcore",
         "tag",
         "via",
+        "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 299.99,
+      "t": 1797508093.442404,
+      "w": [
+        "650b",
+        "650w",
+        "asrock",
+        "ativo",
+        "atx",
+        "bronze",
+        "fonte",
+        "https",
+        "pfc",
+        "plus",
+        "preto",
+        "pro",
+        "produto",
+        "terabyteshop",
         "www"
       ]
     }
