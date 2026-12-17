@@ -4,13 +4,13 @@
   "pelandobr": 105931,
   "cupons_desconto": 85372,
   "MerOliveira": 82094,
-  "_atualizado": "2026-12-17T12:17:27+00:00",
-  "terabyteshopoficial": 132166,
+  "_atualizado": "2026-12-17T12:18:38+00:00",
+  "terabyteshopoficial": 132167,
   "OQMDVPROMO": 51041,
   "OQMDVCADEIRAS": 934,
   "TJGOFERTASs": 109735,
   "PROMOSGERAISTJ": 40306,
-  "kleitechpromos": 141236,
+  "kleitechpromos": 141238,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198548,
   "pcdofafapromo": 75417,
@@ -20,29 +20,6 @@
   "marcustechofertas": 1342,
   "ofertasbenevides": 109573,
   "_enviados": [
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 242.0,
-      "t": 1797466578.401533,
-      "w": [
-        "750steady",
-        "750w",
-        "ativo",
-        "bronze",
-        "eioferta",
-        "fonte",
-        "https",
-        "kabum",
-        "korujao",
-        "mach1",
-        "pfc",
-        "plus",
-        "preto",
-        "produto",
-        "steady",
-        "vin"
-      ]
-    },
     {
       "p": "Air cooler para processador",
       "v": 117.17,
@@ -266,6 +243,29 @@
         "todos",
         "whatsapp",
         "xpg"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 189.99,
+      "t": 1797509895.417418,
+      "w": [
+        "atx",
+        "branco",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "gb1793",
+        "hayom",
+        "https",
+        "mid",
+        "produto",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "www"
       ]
     }
   ]
