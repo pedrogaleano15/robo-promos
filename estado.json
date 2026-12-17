@@ -4,13 +4,13 @@
   "pelandobr": 105988,
   "cupons_desconto": 85387,
   "MerOliveira": 82179,
-  "_atualizado": "2026-12-17T18:17:03+00:00",
+  "_atualizado": "2026-12-17T18:17:46+00:00",
   "terabyteshopoficial": 132203,
   "OQMDVPROMO": 51062,
   "OQMDVCADEIRAS": 934,
-  "TJGOFERTASs": 109782,
+  "TJGOFERTASs": 109783,
   "PROMOSGERAISTJ": 40354,
-  "kleitechpromos": 141356,
+  "kleitechpromos": 141359,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198644,
   "pcdofafapromo": 75445,
@@ -692,6 +692,42 @@
         "ofertasbenevides",
         "pro",
         "telegram"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.0,
+      "t": 1797531454.201087,
+      "w": [
+        "1eqckjw",
+        "60h",
+        "anc",
+        "bkmeli",
+        "bluetooth",
+        "fone",
+        "headset",
+        "https",
+        "meli",
+        "ouvido",
+        "produto",
+        "qcy",
+        "reproducao",
+        "res"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.0,
+      "t": 1797531454.714078,
+      "w": [
+        "1y6w41j",
+        "bkmeli",
+        "buds",
+        "https",
+        "jbl",
+        "meli",
+        "produto",
+        "wave"
       ]
     }
   ]
