@@ -4,21 +4,21 @@
   "pelandobr": 106097,
   "cupons_desconto": 85408,
   "MerOliveira": 82318,
-  "_atualizado": "2026-12-18T15:10:57+00:00",
+  "_atualizado": "2026-12-18T15:12:07+00:00",
   "terabyteshopoficial": 132262,
   "OQMDVPROMO": 51120,
   "OQMDVCADEIRAS": 947,
   "TJGOFERTASs": 109863,
   "PROMOSGERAISTJ": 40415,
-  "kleitechpromos": 141698,
+  "kleitechpromos": 141700,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 198928,
+  "gtOFERTAS": 198929,
   "pcdofafapromo": 75501,
   "promotop": 264199,
   "betechofertas": 61671,
   "marcustech": 30315,
   "marcustechofertas": 1364,
-  "ofertasbenevides": 109744,
+  "ofertasbenevides": 109745,
   "_enviados": [
     {
       "p": "Air cooler para processador",
@@ -361,6 +361,34 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 115.0,
+      "t": 1797606712.177075,
+      "w": [
+        "120mm",
+        "1bomggc5p1",
+        "3b9r4mqd5v",
+        "argb",
+        "cooler",
+        "cpu",
+        "cupons",
+        "fan",
+        "gabinete",
+        "https",
+        "iluminacao",
+        "kit",
+        "led",
+        "pinos",
+        "produto",
+        "resgate",
+        "rgb",
+        "rpm",
+        "shopee",
+        "silencioso",
+        "todos"
       ]
     }
   ]
