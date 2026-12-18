@@ -4,8 +4,8 @@
   "pelandobr": 106138,
   "cupons_desconto": 85417,
   "MerOliveira": 82366,
-  "_atualizado": "2026-12-18T19:39:55+00:00",
-  "terabyteshopoficial": 132369,
+  "_atualizado": "2026-12-18T19:40:48+00:00",
+  "terabyteshopoficial": 132372,
   "OQMDVPROMO": 51138,
   "OQMDVCADEIRAS": 947,
   "TJGOFERTASs": 109892,
@@ -499,6 +499,36 @@
         "produto",
         "rosa",
         "terabyteshop",
+        "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 179.99,
+      "t": 1797622825.904704,
+      "w": [
+        "adquira",
+        "agora",
+        "aquario",
+        "atx",
+        "branco",
+        "cgw1agrh002cb0x",
+        "curva",
+        "fan",
+        "gabinete",
+        "gamer",
+        "https",
+        "live",
+        "mex",
+        "mini",
+        "partir",
+        "produto",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "w1ag",
+        "white",
         "www"
       ]
     }
