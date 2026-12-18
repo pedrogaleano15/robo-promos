@@ -1,24 +1,24 @@
 {
   "pichauofertas": 56233,
   "ofertaskabum": 9410,
-  "pelandobr": 106169,
+  "pelandobr": 106170,
   "cupons_desconto": 85423,
   "MerOliveira": 82407,
-  "_atualizado": "2026-12-18T23:06:26+00:00",
+  "_atualizado": "2026-12-18T23:07:35+00:00",
   "terabyteshopoficial": 132405,
   "OQMDVPROMO": 51144,
   "OQMDVCADEIRAS": 949,
-  "TJGOFERTASs": 109917,
+  "TJGOFERTASs": 109918,
   "PROMOSGERAISTJ": 40451,
-  "kleitechpromos": 141819,
+  "kleitechpromos": 141823,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 199046,
+  "gtOFERTAS": 199047,
   "pcdofafapromo": 75540,
   "promotop": 264224,
   "betechofertas": 61695,
   "marcustech": 30324,
   "marcustechofertas": 1364,
-  "ofertasbenevides": 109815,
+  "ofertasbenevides": 109821,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -828,6 +828,34 @@
         "turbo",
         "video",
         "vin"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 91.0,
+      "t": 1797635246.995162,
+      "w": [
+        "120mm",
+        "7kzpejlx1r",
+        "air",
+        "amd",
+        "argb",
+        "b40",
+        "boreal",
+        "cooler",
+        "cupons",
+        "desta",
+        "dig",
+        "digital",
+        "https",
+        "intel",
+        "lpgdr0nq4",
+        "mach1",
+        "pagina",
+        "preto",
+        "resgate",
+        "shopee",
+        "todos"
       ]
     }
   ]
