@@ -4,13 +4,13 @@
   "pelandobr": 106051,
   "cupons_desconto": 85399,
   "MerOliveira": 82276,
-  "_atualizado": "2026-12-18T03:29:25+00:00",
+  "_atualizado": "2026-12-18T03:30:34+00:00",
   "terabyteshopoficial": 132238,
-  "OQMDVPROMO": 51090,
+  "OQMDVPROMO": 51094,
   "OQMDVCADEIRAS": 942,
   "TJGOFERTASs": 109828,
   "PROMOSGERAISTJ": 40383,
-  "kleitechpromos": 141559,
+  "kleitechpromos": 141560,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198792,
   "pcdofafapromo": 75484,
@@ -18,7 +18,7 @@
   "betechofertas": 61661,
   "marcustech": 30311,
   "marcustechofertas": 1364,
-  "ofertasbenevides": 109680,
+  "ofertasbenevides": 109681,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -892,6 +892,38 @@
         "suporte",
         "todos",
         "zinnia"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 245.0,
+      "t": 1797564634.851017,
+      "w": [
+        "1gk64ccbad",
+        "4fy468wzhs",
+        "750w",
+        "aliexpress",
+        "ativo",
+        "benevidespromobot",
+        "bot",
+        "bronze",
+        "cupons",
+        "descontos",
+        "desta",
+        "fonte",
+        "https",
+        "mach1",
+        "ofertas",
+        "ofertasbenevides",
+        "pagina",
+        "pfc",
+        "plus",
+        "preto",
+        "resgate",
+        "shopee",
+        "steady",
+        "telegram",
+        "todos"
       ]
     }
   ]
