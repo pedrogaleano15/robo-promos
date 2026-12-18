@@ -1,16 +1,16 @@
 {
-  "pichauofertas": 56231,
+  "pichauofertas": 56232,
   "ofertaskabum": 9410,
   "pelandobr": 106165,
   "cupons_desconto": 85420,
   "MerOliveira": 82401,
-  "_atualizado": "2026-12-18T22:31:25+00:00",
+  "_atualizado": "2026-12-18T22:32:32+00:00",
   "terabyteshopoficial": 132403,
   "OQMDVPROMO": 51144,
   "OQMDVCADEIRAS": 949,
   "TJGOFERTASs": 109913,
-  "PROMOSGERAISTJ": 40447,
-  "kleitechpromos": 141809,
+  "PROMOSGERAISTJ": 40448,
+  "kleitechpromos": 141810,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 199036,
   "pcdofafapromo": 75539,
@@ -782,6 +782,21 @@
         "ofertas",
         "ouvido",
         "prata"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 149.99,
+      "t": 1797633137.477078,
+      "w": [
+        "articulado",
+        "branco",
+        "dois",
+        "monitores",
+        "mrz06",
+        "nbjohson",
+        "pol",
+        "suporte"
       ]
     }
   ]
