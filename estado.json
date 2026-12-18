@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56228,
   "ofertaskabum": 9406,
-  "pelandobr": 106145,
+  "pelandobr": 106146,
   "cupons_desconto": 85417,
-  "MerOliveira": 82381,
-  "_atualizado": "2026-12-18T20:21:27+00:00",
+  "MerOliveira": 82382,
+  "_atualizado": "2026-12-18T20:27:43+00:00",
   "terabyteshopoficial": 132396,
   "OQMDVPROMO": 51139,
   "OQMDVCADEIRAS": 947,
@@ -12,10 +12,10 @@
   "PROMOSGERAISTJ": 40442,
   "kleitechpromos": 141782,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 199004,
+  "gtOFERTAS": 199006,
   "pcdofafapromo": 75527,
   "promotop": 264221,
-  "betechofertas": 61686,
+  "betechofertas": 61687,
   "marcustech": 30319,
   "marcustechofertas": 1364,
   "ofertasbenevides": 109804,
@@ -696,6 +696,36 @@
         "tjgofertass",
         "tower",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 125.0,
+      "t": 1797625658.119166,
+      "w": [
+        "4jw9dhh",
+        "amzn",
+        "anuncio",
+        "black",
+        "cartao",
+        "design",
+        "destacavel",
+        "estoque",
+        "falante",
+        "fone",
+        "gamer",
+        "h2038u",
+        "havit",
+        "headband",
+        "https",
+        "iluminacao",
+        "leve",
+        "microfone",
+        "ouvido",
+        "regulavel",
+        "rgb",
+        "usb",
+        "variam"
       ]
     }
   ]
