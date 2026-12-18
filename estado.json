@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56217,
   "ofertaskabum": 9394,
-  "pelandobr": 106079,
+  "pelandobr": 106080,
   "cupons_desconto": 85406,
   "MerOliveira": 82303,
-  "_atualizado": "2026-12-18T13:24:40+00:00",
+  "_atualizado": "2026-12-18T13:25:32+00:00",
   "terabyteshopoficial": 132252,
   "OQMDVPROMO": 51114,
   "OQMDVCADEIRAS": 947,
@@ -13,9 +13,9 @@
   "kleitechpromos": 141641,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198890,
-  "pcdofafapromo": 75495,
+  "pcdofafapromo": 75496,
   "promotop": 264187,
-  "betechofertas": 61665,
+  "betechofertas": 61666,
   "marcustech": 30315,
   "marcustechofertas": 1364,
   "ofertasbenevides": 109726,
@@ -483,6 +483,29 @@
         "preto",
         "produto",
         "vin"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 224.99,
+      "t": 1797600329.828315,
+      "w": [
+        "amzlink",
+        "anc",
+        "az0m0vbkaik5p",
+        "bluetooth",
+        "branco",
+        "cancelamento",
+        "fio",
+        "fones",
+        "haylou",
+        "headphone",
+        "https",
+        "limitadas",
+        "ofertas",
+        "ouvido",
+        "ruido",
+        "s35"
       ]
     }
   ]
