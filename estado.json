@@ -4,7 +4,7 @@
   "pelandobr": 106111,
   "cupons_desconto": 85411,
   "MerOliveira": 82333,
-  "_atualizado": "2026-12-18T16:44:37+00:00",
+  "_atualizado": "2026-12-18T16:45:58+00:00",
   "terabyteshopoficial": 132270,
   "OQMDVPROMO": 51131,
   "OQMDVCADEIRAS": 947,
@@ -14,8 +14,8 @@
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198945,
   "pcdofafapromo": 75504,
-  "promotop": 264203,
-  "betechofertas": 61675,
+  "promotop": 264204,
+  "betechofertas": 61676,
   "marcustech": 30318,
   "marcustechofertas": 1364,
   "ofertasbenevides": 109767,
@@ -292,6 +292,26 @@
         "que",
         "sera",
         "setup"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 89.9,
+      "t": 1797612355.321515,
+      "w": [
+        "amzlink",
+        "auricular",
+        "az0p7qsh1vd3z",
+        "branco",
+        "fio",
+        "fone",
+        "https",
+        "intra",
+        "jbl",
+        "limitadas",
+        "ofertas",
+        "ouvido",
+        "tune"
       ]
     }
   ]
