@@ -4,13 +4,13 @@
   "pelandobr": 106078,
   "cupons_desconto": 85406,
   "MerOliveira": 82302,
-  "_atualizado": "2026-12-18T13:16:45+00:00",
+  "_atualizado": "2026-12-18T13:17:33+00:00",
   "terabyteshopoficial": 132251,
   "OQMDVPROMO": 51114,
   "OQMDVCADEIRAS": 947,
   "TJGOFERTASs": 109852,
   "PROMOSGERAISTJ": 40407,
-  "kleitechpromos": 141636,
+  "kleitechpromos": 141637,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198885,
   "pcdofafapromo": 75495,
@@ -18,7 +18,7 @@
   "betechofertas": 61665,
   "marcustech": 30315,
   "marcustechofertas": 1364,
-  "ofertasbenevides": 109724,
+  "ofertasbenevides": 109726,
   "_enviados": [
     {
       "p": "Fonte 650W+ 80 Plus",
@@ -458,6 +458,31 @@
         "snbr07",
         "ssd",
         "velocidade"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 269.0,
+      "t": 1797599842.690281,
+      "w": [
+        "650w",
+        "achadinho",
+        "ativo",
+        "bn65a",
+        "bronze",
+        "cabo",
+        "eioferta",
+        "ff7661",
+        "fonte",
+        "https",
+        "kabum",
+        "mag",
+        "msi",
+        "pfc",
+        "plus",
+        "preto",
+        "produto",
+        "vin"
       ]
     }
   ]
