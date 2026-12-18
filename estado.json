@@ -4,12 +4,12 @@
   "pelandobr": 106141,
   "cupons_desconto": 85417,
   "MerOliveira": 82371,
-  "_atualizado": "2026-12-18T19:55:33+00:00",
-  "terabyteshopoficial": 132383,
+  "_atualizado": "2026-12-18T19:56:42+00:00",
+  "terabyteshopoficial": 132386,
   "OQMDVPROMO": 51138,
   "OQMDVCADEIRAS": 947,
   "TJGOFERTASs": 109893,
-  "PROMOSGERAISTJ": 40441,
+  "PROMOSGERAISTJ": 40442,
   "kleitechpromos": 141772,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198995,
@@ -18,7 +18,7 @@
   "betechofertas": 61685,
   "marcustech": 30318,
   "marcustechofertas": 1364,
-  "ofertasbenevides": 109785,
+  "ofertasbenevides": 109786,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -588,6 +588,33 @@
         "produto",
         "terabyteshop",
         "wifi",
+        "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 309.99,
+      "t": 1797623792.517979,
+      "w": [
+        "750w",
+        "adquira",
+        "agora",
+        "ativo",
+        "atx",
+        "bp919br",
+        "bronze",
+        "fonte",
+        "https",
+        "live",
+        "partir",
+        "pfc",
+        "plus",
+        "power",
+        "preto",
+        "produto",
+        "quiet",
+        "system",
+        "terabyteshop",
         "www"
       ]
     }
