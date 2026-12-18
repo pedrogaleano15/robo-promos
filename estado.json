@@ -4,13 +4,13 @@
   "pelandobr": 106130,
   "cupons_desconto": 85417,
   "MerOliveira": 82352,
-  "_atualizado": "2026-12-18T18:50:43+00:00",
-  "terabyteshopoficial": 132324,
+  "_atualizado": "2026-12-18T18:51:41+00:00",
+  "terabyteshopoficial": 132327,
   "OQMDVPROMO": 51136,
   "OQMDVCADEIRAS": 947,
-  "TJGOFERTASs": 109885,
+  "TJGOFERTASs": 109886,
   "PROMOSGERAISTJ": 40430,
-  "kleitechpromos": 141756,
+  "kleitechpromos": 141757,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 198978,
   "pcdofafapromo": 75517,
@@ -392,6 +392,34 @@
         "vidro",
         "www",
         "xtreme"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 189.99,
+      "t": 1797619878.950896,
+      "w": [
+        "adquira",
+        "agora",
+        "atx",
+        "branco",
+        "fans",
+        "flux",
+        "flx50mawsf",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "live",
+        "mid",
+        "partir",
+        "produto",
+        "spectrum",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "www"
       ]
     }
   ]
