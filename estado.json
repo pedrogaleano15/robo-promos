@@ -3,10 +3,10 @@
   "ofertaskabum": 9393,
   "pelandobr": 106069,
   "cupons_desconto": 85403,
-  "MerOliveira": 82279,
-  "_atualizado": "2026-12-18T12:15:05+00:00",
+  "MerOliveira": 82280,
+  "_atualizado": "2026-12-18T12:15:41+00:00",
   "terabyteshopoficial": 132246,
-  "OQMDVPROMO": 51102,
+  "OQMDVPROMO": 51105,
   "OQMDVCADEIRAS": 944,
   "TJGOFERTASs": 109836,
   "PROMOSGERAISTJ": 40405,
@@ -18,7 +18,7 @@
   "betechofertas": 61662,
   "marcustech": 30313,
   "marcustechofertas": 1364,
-  "ofertasbenevides": 109694,
+  "ofertasbenevides": 109695,
   "_enviados": [
     {
       "p": "Fonte 650W+ 80 Plus",
@@ -345,6 +345,29 @@
         "tuf",
         "voce",
         "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 529.0,
+      "t": 1797596126.98729,
+      "w": [
+        "1s4nccb",
+        "a620am",
+        "am5",
+        "amd",
+        "anuncio",
+        "asus",
+        "ddr5",
+        "gaming",
+        "https",
+        "mae",
+        "matx",
+        "meli",
+        "placa",
+        "plus",
+        "tuf",
+        "vwmeli"
       ]
     }
   ]
