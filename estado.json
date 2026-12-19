@@ -4,16 +4,16 @@
   "pelandobr": 106245,
   "cupons_desconto": 85446,
   "MerOliveira": 82525,
-  "_atualizado": "2026-12-19T23:31:33+00:00",
+  "_atualizado": "2026-12-19T23:32:29+00:00",
   "terabyteshopoficial": 132451,
   "OQMDVPROMO": 51169,
   "OQMDVCADEIRAS": 954,
   "TJGOFERTASs": 109996,
   "PROMOSGERAISTJ": 40487,
-  "kleitechpromos": 142135,
+  "kleitechpromos": 142136,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 199208,
-  "pcdofafapromo": 75605,
+  "pcdofafapromo": 75606,
   "promotop": 264252,
   "betechofertas": 61717,
   "marcustech": 30333,
@@ -572,6 +572,25 @@
         "qualquer",
         "ruido",
         "samsung"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 99.0,
+      "t": 1797723142.798922,
+      "w": [
+        "2cxj3po",
+        "ajustavel",
+        "articulado",
+        "gas",
+        "https",
+        "meli",
+        "monitor",
+        "nimbo",
+        "pistao",
+        "preto",
+        "suporte",
+        "zinnia"
       ]
     }
   ]
