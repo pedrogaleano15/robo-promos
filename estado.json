@@ -4,13 +4,13 @@
   "pelandobr": 106236,
   "cupons_desconto": 85443,
   "MerOliveira": 82511,
-  "_atualizado": "2026-12-19T21:20:52+00:00",
+  "_atualizado": "2026-12-19T21:21:27+00:00",
   "terabyteshopoficial": 132445,
   "OQMDVPROMO": 51169,
   "OQMDVCADEIRAS": 954,
   "TJGOFERTASs": 109990,
   "PROMOSGERAISTJ": 40486,
-  "kleitechpromos": 142106,
+  "kleitechpromos": 142107,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 199192,
   "pcdofafapromo": 75595,
@@ -506,6 +506,26 @@
         "nosso",
         "pcdofafa",
         "valor"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 189.0,
+      "t": 1797715282.102304,
+      "w": [
+        "6d9bfb",
+        "atx",
+        "eioferta",
+        "flux",
+        "gabinete",
+        "gamer",
+        "https",
+        "mid",
+        "produto",
+        "spectrum",
+        "terabyte",
+        "tower",
+        "vin"
       ]
     }
   ]
