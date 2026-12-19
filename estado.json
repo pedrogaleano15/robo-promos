@@ -4,20 +4,20 @@
   "pelandobr": 106245,
   "cupons_desconto": 85446,
   "MerOliveira": 82525,
-  "_atualizado": "2026-12-19T23:45:34+00:00",
+  "_atualizado": "2026-12-19T23:46:29+00:00",
   "terabyteshopoficial": 132452,
   "OQMDVPROMO": 51169,
   "OQMDVCADEIRAS": 954,
   "TJGOFERTASs": 109996,
   "PROMOSGERAISTJ": 40487,
-  "kleitechpromos": 142138,
+  "kleitechpromos": 142139,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 199208,
-  "pcdofafapromo": 75606,
+  "pcdofafapromo": 75607,
   "promotop": 264252,
   "betechofertas": 61717,
   "marcustech": 30333,
-  "marcustechofertas": 1383,
+  "marcustechofertas": 1384,
   "ofertasbenevides": 109871,
   "_enviados": [
     {
@@ -591,6 +591,37 @@
         "preto",
         "suporte",
         "zinnia"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 96.0,
+      "t": 1797723985.999634,
+      "w": [
+        "120mm",
+        "2sg8xch",
+        "adm",
+        "air",
+        "alerta",
+        "anuncio",
+        "argb",
+        "b50",
+        "boreal",
+        "bot",
+        "conferiu",
+        "cooler",
+        "criar",
+        "descontos",
+        "fafapromobot",
+        "geovani",
+        "https",
+        "mach1",
+        "manualmente",
+        "meli",
+        "nosso",
+        "preto",
+        "resgate",
+        "valor"
       ]
     }
   ]
