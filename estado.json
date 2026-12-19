@@ -4,15 +4,15 @@
   "pelandobr": 106213,
   "cupons_desconto": 85430,
   "MerOliveira": 82476,
-  "_atualizado": "2026-12-19T13:55:38+00:00",
+  "_atualizado": "2026-12-19T13:56:42+00:00",
   "terabyteshopoficial": 132422,
   "OQMDVPROMO": 51163,
   "OQMDVCADEIRAS": 952,
   "TJGOFERTASs": 109959,
   "PROMOSGERAISTJ": 40471,
-  "kleitechpromos": 141995,
+  "kleitechpromos": 141996,
   "bizoi_ofertas": 383088,
-  "gtOFERTAS": 199094,
+  "gtOFERTAS": 199096,
   "pcdofafapromo": 75565,
   "promotop": 264238,
   "betechofertas": 61698,
@@ -20,32 +20,6 @@
   "marcustechofertas": 1369,
   "ofertasbenevides": 109856,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 142.5,
-      "t": 1797644540.679396,
-      "w": [
-        "95c46c",
-        "atx",
-        "dome",
-        "eioferta",
-        "fans",
-        "frontal",
-        "gabinete",
-        "gamer",
-        "hgn30pt",
-        "https",
-        "husky",
-        "kabum",
-        "lateral",
-        "micro",
-        "presente",
-        "preto",
-        "produto",
-        "vidro",
-        "vin"
-      ]
-    },
     {
       "p": "Fonte 650W+ 80 Plus",
       "v": 355.0,
@@ -173,6 +147,32 @@
         "plus",
         "preto",
         "produto"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 147.59,
+      "t": 1797688591.087754,
+      "w": [
+        "33xbt9n",
+        "40h",
+        "bateria",
+        "bluetooth",
+        "cor",
+        "ear",
+        "enc",
+        "fio",
+        "fones",
+        "https",
+        "meli",
+        "meligarante15",
+        "microfones",
+        "ouvido",
+        "preto",
+        "produto",
+        "qcy",
+        "t13",
+        "tws"
       ]
     }
   ]
