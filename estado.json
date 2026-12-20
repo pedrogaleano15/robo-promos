@@ -4,13 +4,13 @@
   "pelandobr": 106250,
   "cupons_desconto": 85446,
   "MerOliveira": 82537,
-  "_atualizado": "2026-12-20T00:30:33+00:00",
+  "_atualizado": "2026-12-20T00:31:31+00:00",
   "terabyteshopoficial": 132454,
   "OQMDVPROMO": 51169,
   "OQMDVCADEIRAS": 955,
   "TJGOFERTASs": 109997,
   "PROMOSGERAISTJ": 40488,
-  "kleitechpromos": 142150,
+  "kleitechpromos": 142151,
   "bizoi_ofertas": 383088,
   "gtOFERTAS": 199218,
   "pcdofafapromo": 75609,
@@ -20,63 +20,6 @@
   "marcustechofertas": 1391,
   "ofertasbenevides": 109872,
   "_enviados": [
-    {
-      "p": "Monitor provisório 21,5–24\"",
-      "v": 299.0,
-      "t": 1797682230.802914,
-      "w": [
-        "001mvwsa",
-        "120hz",
-        "1ms",
-        "4kt1vnz",
-        "anuncio",
-        "aoferta",
-        "bit",
-        "canal",
-        "fhd",
-        "gamer",
-        "gerais",
-        "grupo",
-        "https",
-        "informatica",
-        "monitor",
-        "net",
-        "ninja",
-        "ofertas",
-        "promosgeraistj",
-        "tenseigan",
-        "terabyte",
-        "tjgofertass",
-        "whatsapp"
-      ]
-    },
-    {
-      "p": "Monitor provisório 21,5–24\"",
-      "v": 299.0,
-      "t": 1797682708.478341,
-      "w": [
-        "120hz",
-        "1ms",
-        "alerta",
-        "conferiu",
-        "criar",
-        "equipe",
-        "fafa",
-        "full",
-        "gamer",
-        "https",
-        "manualmente",
-        "monitor",
-        "ninja",
-        "pcdofafa",
-        "pol",
-        "sdu71s",
-        "srgb",
-        "tenseigan",
-        "terabyte",
-        "valor"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 119.0,
@@ -634,6 +577,26 @@
         "utmsource",
         "wireless",
         "www"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 299.0,
+      "t": 1797726684.165669,
+      "w": [
+        "120hz",
+        "1ms",
+        "2a88a2",
+        "eioferta",
+        "fhd",
+        "gamer",
+        "https",
+        "monitor",
+        "ninja",
+        "polegadas",
+        "tenseigan",
+        "terabyte",
+        "vin"
       ]
     }
   ]
