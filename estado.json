@@ -4,13 +4,13 @@
   "pelandobr": 106295,
   "cupons_desconto": 85457,
   "MerOliveira": 82578,
-  "_atualizado": "2026-12-20T17:49:27+00:00",
+  "_atualizado": "2026-12-20T17:50:03+00:00",
   "terabyteshopoficial": 132479,
   "OQMDVPROMO": 51174,
   "OQMDVCADEIRAS": 955,
   "TJGOFERTASs": 110020,
   "PROMOSGERAISTJ": 40503,
-  "kleitechpromos": 142273,
+  "kleitechpromos": 142274,
   "bizoi_ofertas": 383186,
   "gtOFERTAS": 199236,
   "pcdofafapromo": 75627,
@@ -299,6 +299,30 @@
         "pro",
         "terabyte",
         "vin"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 152.0,
+      "t": 1797788993.579113,
+      "w": [
+        "3g6b1tqqop",
+        "41horas",
+        "anc",
+        "baseus",
+        "bluetooth",
+        "bp1",
+        "fio",
+        "fone",
+        "https",
+        "ip55",
+        "musica",
+        "ouvido",
+        "poeira",
+        "portatil",
+        "resistente",
+        "shopee",
+        "suor"
       ]
     }
   ]
