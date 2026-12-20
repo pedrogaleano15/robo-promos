@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 56264,
+  "pichauofertas": 56265,
   "ofertaskabum": 9417,
   "pelandobr": 106278,
   "cupons_desconto": 85452,
   "MerOliveira": 82569,
-  "_atualizado": "2026-12-20T14:21:33+00:00",
+  "_atualizado": "2026-12-20T14:22:45+00:00",
   "terabyteshopoficial": 132469,
   "OQMDVPROMO": 51173,
   "OQMDVCADEIRAS": 955,
@@ -217,6 +217,21 @@
         "preto",
         "produto",
         "vin"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 178.9,
+      "t": 1797776537.072234,
+      "w": [
+        "articulado",
+        "cinza",
+        "dois",
+        "hd200",
+        "monitores",
+        "pichau",
+        "pol",
+        "suporte"
       ]
     }
   ]
