@@ -4,9 +4,9 @@
   "pelandobr": 106265,
   "cupons_desconto": 85449,
   "MerOliveira": 82564,
-  "_atualizado": "2026-12-20T12:31:25+00:00",
+  "_atualizado": "2026-12-20T12:32:41+00:00",
   "terabyteshopoficial": 132463,
-  "OQMDVPROMO": 51171,
+  "OQMDVPROMO": 51172,
   "OQMDVCADEIRAS": 955,
   "TJGOFERTASs": 110004,
   "PROMOSGERAISTJ": 40494,
@@ -20,26 +20,6 @@
   "marcustechofertas": 1396,
   "ofertasbenevides": 109884,
   "_enviados": [
-    {
-      "p": "Monitor provisório 21,5–24\"",
-      "v": 299.0,
-      "t": 1797726684.165669,
-      "w": [
-        "120hz",
-        "1ms",
-        "2a88a2",
-        "eioferta",
-        "fhd",
-        "gamer",
-        "https",
-        "monitor",
-        "ninja",
-        "polegadas",
-        "tenseigan",
-        "terabyte",
-        "vin"
-      ]
-    },
     {
       "p": "Fonte 650W+ 80 Plus",
       "v": 355.0,
@@ -94,6 +74,28 @@
         "resgate",
         "shopee",
         "todos"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 579.0,
+      "t": 1797769945.863081,
+      "w": [
+        "1gu1y6y",
+        "a620am",
+        "am5",
+        "anuncio",
+        "asus",
+        "atx",
+        "ddr5",
+        "gaming",
+        "https",
+        "mae",
+        "meli",
+        "placa",
+        "plus",
+        "tuf",
+        "wifi"
       ]
     }
   ]
