@@ -4,13 +4,13 @@
   "pelandobr": 106290,
   "cupons_desconto": 85454,
   "MerOliveira": 82570,
-  "_atualizado": "2026-12-20T15:39:34+00:00",
+  "_atualizado": "2026-12-20T15:40:35+00:00",
   "terabyteshopoficial": 132472,
   "OQMDVPROMO": 51174,
   "OQMDVCADEIRAS": 955,
   "TJGOFERTASs": 110012,
   "PROMOSGERAISTJ": 40498,
-  "kleitechpromos": 142248,
+  "kleitechpromos": 142249,
   "bizoi_ofertas": 383118,
   "gtOFERTAS": 199231,
   "pcdofafapromo": 75627,
@@ -253,6 +253,33 @@
         "shopee",
         "typhoon",
         "w956sh87w"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 157.0,
+      "t": 1797781229.524357,
+      "w": [
+        "amazon",
+        "aslisstl",
+        "b0h31r46xv",
+        "black",
+        "gabinete",
+        "gamer",
+        "gkribv",
+        "https",
+        "kauri",
+        "kleitostech",
+        "language",
+        "linkcode",
+        "ll1",
+        "pcyes",
+        "produto",
+        "ptbr",
+        "ref",
+        "tag",
+        "vulcan",
+        "www"
       ]
     }
   ]
