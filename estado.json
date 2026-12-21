@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56279,
   "ofertaskabum": 9420,
-  "pelandobr": 106330,
+  "pelandobr": 106331,
   "cupons_desconto": 85469,
   "MerOliveira": 82677,
-  "_atualizado": "2026-12-21T11:24:30+00:00",
+  "_atualizado": "2026-12-21T11:25:33+00:00",
   "terabyteshopoficial": 132505,
   "OQMDVPROMO": 51193,
   "OQMDVCADEIRAS": 955,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 40536,
   "kleitechpromos": 142367,
   "bizoi_ofertas": 383272,
-  "gtOFERTAS": 199257,
+  "gtOFERTAS": 199258,
   "pcdofafapromo": 75643,
   "promotop": 264264,
   "betechofertas": 61735,
@@ -20,28 +20,6 @@
   "marcustechofertas": 1420,
   "ofertasbenevides": 109946,
   "_enviados": [
-    {
-      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
-      "v": 644.0,
-      "t": 1797807707.558305,
-      "w": [
-        "1gl5mfsmu7",
-        "a0uayz",
-        "am5",
-        "asrock",
-        "atx",
-        "b650",
-        "b650m",
-        "ddr5",
-        "https",
-        "mae",
-        "micro",
-        "mxbms0",
-        "placa",
-        "ryzen",
-        "shopee"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 138.0,
@@ -117,6 +95,29 @@
         "tr120",
         "tuf",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 138.0,
+      "t": 1797852319.358945,
+      "w": [
+        "100m2",
+        "acabar",
+        "amazon",
+        "essa",
+        "fone",
+        "gamer",
+        "https",
+        "jbl",
+        "microfone",
+        "momento",
+        "oswge",
+        "ouvido",
+        "pelando",
+        "pode",
+        "qualquer",
+        "quantum"
       ]
     }
   ]
