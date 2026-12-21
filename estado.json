@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56279,
   "ofertaskabum": 9424,
-  "pelandobr": 106389,
+  "pelandobr": 106390,
   "cupons_desconto": 85479,
   "MerOliveira": 82760,
-  "_atualizado": "2026-12-21T17:54:49+00:00",
+  "_atualizado": "2026-12-21T17:55:42+00:00",
   "terabyteshopoficial": 132555,
   "OQMDVPROMO": 51217,
   "OQMDVCADEIRAS": 959,
@@ -13,7 +13,7 @@
   "kleitechpromos": 142453,
   "bizoi_ofertas": 383363,
   "gtOFERTAS": 199373,
-  "pcdofafapromo": 75663,
+  "pcdofafapromo": 75664,
   "promotop": 264301,
   "betechofertas": 61753,
   "marcustech": 30348,
@@ -412,6 +412,34 @@
         "www",
         "z105",
         "z15w1m0k32inn10bn"
+      ]
+    },
+    {
+      "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
+      "v": 1408.0,
+      "t": 1797875736.322049,
+      "w": [
+        "7600x3d",
+        "7ghz",
+        "adm",
+        "alerta",
+        "am5",
+        "amd",
+        "amdnatalino",
+        "conferiu",
+        "cores",
+        "criar",
+        "https",
+        "kabum",
+        "kodaz",
+        "manualmente",
+        "nosso",
+        "pcdofafa",
+        "processador",
+        "rla3fb",
+        "ryzen",
+        "threads",
+        "valor"
       ]
     }
   ]
