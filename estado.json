@@ -4,13 +4,13 @@
   "pelandobr": 106424,
   "cupons_desconto": 85485,
   "MerOliveira": 82788,
-  "_atualizado": "2026-12-21T21:20:33+00:00",
-  "terabyteshopoficial": 132571,
+  "_atualizado": "2026-12-21T21:21:33+00:00",
+  "terabyteshopoficial": 132573,
   "OQMDVPROMO": 51221,
   "OQMDVCADEIRAS": 959,
   "TJGOFERTASs": 110062,
   "PROMOSGERAISTJ": 40596,
-  "kleitechpromos": 142500,
+  "kleitechpromos": 142501,
   "bizoi_ofertas": 383398,
   "gtOFERTAS": 199437,
   "pcdofafapromo": 75672,
@@ -549,6 +549,25 @@
         "usb",
         "wifi",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 149.0,
+      "t": 1797888085.370336,
+      "w": [
+        "3g6crn44tw",
+        "atx",
+        "branco",
+        "gabinete",
+        "gamer",
+        "gstorm",
+        "https",
+        "itx",
+        "micro",
+        "produto",
+        "sentinel",
+        "shopee"
       ]
     }
   ]
