@@ -1,11 +1,11 @@
 {
   "pichauofertas": 56279,
   "ofertaskabum": 9434,
-  "pelandobr": 106519,
+  "pelandobr": 106520,
   "cupons_desconto": 85500,
   "MerOliveira": 82934,
-  "_atualizado": "2026-12-22T17:54:34+00:00",
-  "terabyteshopoficial": 132666,
+  "_atualizado": "2026-12-22T17:55:42+00:00",
+  "terabyteshopoficial": 132667,
   "OQMDVPROMO": 51246,
   "OQMDVCADEIRAS": 961,
   "TJGOFERTASs": 110109,
@@ -471,6 +471,33 @@
         "rs360",
         "terabyteshop",
         "unified",
+        "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 189.99,
+      "t": 1797962120.770901,
+      "w": [
+        "adquira",
+        "agora",
+        "atx",
+        "branco",
+        "fans",
+        "flux",
+        "flx50mawsf",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "mid",
+        "partir",
+        "produto",
+        "spectrum",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
         "www"
       ]
     }
