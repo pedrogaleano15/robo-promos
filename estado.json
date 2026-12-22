@@ -4,8 +4,8 @@
   "pelandobr": 106537,
   "cupons_desconto": 85503,
   "MerOliveira": 82954,
-  "_atualizado": "2026-12-22T20:05:29+00:00",
-  "terabyteshopoficial": 132779,
+  "_atualizado": "2026-12-22T20:06:30+00:00",
+  "terabyteshopoficial": 132783,
   "OQMDVPROMO": 51250,
   "OQMDVCADEIRAS": 961,
   "TJGOFERTASs": 110112,
@@ -13,7 +13,7 @@
   "kleitechpromos": 142742,
   "bizoi_ofertas": 383559,
   "gtOFERTAS": 199676,
-  "pcdofafapromo": 75717,
+  "pcdofafapromo": 75718,
   "promotop": 264359,
   "betechofertas": 61797,
   "marcustech": 30363,
@@ -853,6 +853,32 @@
         "produto",
         "terabyteshop",
         "wifi6e",
+        "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 359.99,
+      "t": 1797969979.391243,
+      "w": [
+        "750w",
+        "adquira",
+        "agora",
+        "ativo",
+        "atx",
+        "bp919br",
+        "bronze",
+        "fonte",
+        "https",
+        "partir",
+        "pfc",
+        "plus",
+        "power",
+        "preto",
+        "produto",
+        "quiet",
+        "system",
+        "terabyteshop",
         "www"
       ]
     }
