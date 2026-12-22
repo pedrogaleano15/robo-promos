@@ -4,8 +4,8 @@
   "pelandobr": 106506,
   "cupons_desconto": 85497,
   "MerOliveira": 82923,
-  "_atualizado": "2026-12-22T16:28:38+00:00",
-  "terabyteshopoficial": 132624,
+  "_atualizado": "2026-12-22T16:29:41+00:00",
+  "terabyteshopoficial": 132625,
   "OQMDVPROMO": 51245,
   "OQMDVCADEIRAS": 961,
   "TJGOFERTASs": 110104,
@@ -341,6 +341,27 @@
         "ouvido",
         "over",
         "tune"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 99.99,
+      "t": 1797956960.53232,
+      "w": [
+        "2bbx",
+        "articulado",
+        "bluecase",
+        "bspts01",
+        "ergo",
+        "flexy",
+        "https",
+        "monitores",
+        "parede",
+        "preto",
+        "produto",
+        "suporte",
+        "terabyteshop",
+        "www"
       ]
     }
   ]
