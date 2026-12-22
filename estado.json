@@ -4,13 +4,13 @@
   "pelandobr": 106446,
   "cupons_desconto": 85488,
   "MerOliveira": 82821,
-  "_atualizado": "2026-12-22T00:26:27+00:00",
+  "_atualizado": "2026-12-22T00:27:27+00:00",
   "terabyteshopoficial": 132589,
   "OQMDVPROMO": 51221,
   "OQMDVCADEIRAS": 959,
   "TJGOFERTASs": 110071,
   "PROMOSGERAISTJ": 40607,
-  "kleitechpromos": 142530,
+  "kleitechpromos": 142531,
   "bizoi_ofertas": 383495,
   "gtOFERTAS": 199483,
   "pcdofafapromo": 75675,
@@ -714,6 +714,27 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Monitor provisório 21,5–24\"",
+      "v": 244.3,
+      "t": 1797899242.486751,
+      "w": [
+        "1080p",
+        "2jckdhp",
+        "agoraoununca",
+        "fhd",
+        "gamer",
+        "hdmi",
+        "https",
+        "ips",
+        "meli",
+        "monitor",
+        "portatil",
+        "produto",
+        "tela",
+        "usb"
       ]
     }
   ]
