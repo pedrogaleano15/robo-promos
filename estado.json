@@ -3,16 +3,16 @@
   "ofertaskabum": 9434,
   "pelandobr": 106495,
   "cupons_desconto": 85496,
-  "MerOliveira": 82919,
-  "_atualizado": "2026-12-22T15:14:31+00:00",
+  "MerOliveira": 82920,
+  "_atualizado": "2026-12-22T15:16:08+00:00",
   "terabyteshopoficial": 132618,
   "OQMDVPROMO": 51245,
   "OQMDVCADEIRAS": 961,
   "TJGOFERTASs": 110100,
   "PROMOSGERAISTJ": 40641,
-  "kleitechpromos": 142678,
+  "kleitechpromos": 142679,
   "bizoi_ofertas": 383495,
-  "gtOFERTAS": 199600,
+  "gtOFERTAS": 199601,
   "pcdofafapromo": 75704,
   "promotop": 264340,
   "betechofertas": 61782,
@@ -293,6 +293,30 @@
         "tower",
         "vidro",
         "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 409.0,
+      "t": 1797952554.042691,
+      "w": [
+        "a620a",
+        "a620am",
+        "am5",
+        "amd",
+        "c8d599",
+        "chipset",
+        "ddr5",
+        "eioferta",
+        "evo",
+        "https",
+        "mae",
+        "matx",
+        "msi",
+        "placa",
+        "pro",
+        "terabyte",
+        "vin"
       ]
     }
   ]
