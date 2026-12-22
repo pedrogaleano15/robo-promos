@@ -4,12 +4,12 @@
   "pelandobr": 106524,
   "cupons_desconto": 85500,
   "MerOliveira": 82942,
-  "_atualizado": "2026-12-22T18:25:40+00:00",
-  "terabyteshopoficial": 132695,
+  "_atualizado": "2026-12-22T18:26:58+00:00",
+  "terabyteshopoficial": 132700,
   "OQMDVPROMO": 51247,
   "OQMDVCADEIRAS": 961,
   "TJGOFERTASs": 110110,
-  "PROMOSGERAISTJ": 40655,
+  "PROMOSGERAISTJ": 40656,
   "kleitechpromos": 142727,
   "bizoi_ofertas": 383541,
   "gtOFERTAS": 199644,
@@ -602,6 +602,53 @@
         "www",
         "z120",
         "z12s2m0k32inn10bn"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 309.99,
+      "t": 1797963991.300445,
+      "w": [
+        "650w",
+        "a650bnl",
+        "adquira",
+        "agora",
+        "ativo",
+        "branca",
+        "bronze",
+        "fonte",
+        "https",
+        "mag",
+        "msi",
+        "partir",
+        "pfc",
+        "plus",
+        "produto",
+        "terabyteshop",
+        "white",
+        "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 279.99,
+      "t": 1797963991.918485,
+      "w": [
+        "750w",
+        "adquira",
+        "agora",
+        "ativo",
+        "bronze",
+        "fonte",
+        "gamemax",
+        "gp750",
+        "https",
+        "partir",
+        "pfc",
+        "plus",
+        "produto",
+        "terabyteshop",
+        "www"
       ]
     }
   ]
