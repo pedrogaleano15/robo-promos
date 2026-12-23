@@ -4,13 +4,13 @@
   "pelandobr": 106607,
   "cupons_desconto": 85520,
   "MerOliveira": 83150,
-  "_atualizado": "2026-12-23T15:26:38+00:00",
+  "_atualizado": "2026-12-23T15:27:53+00:00",
   "terabyteshopoficial": 132827,
-  "OQMDVPROMO": 51307,
+  "OQMDVPROMO": 51312,
   "OQMDVCADEIRAS": 967,
   "TJGOFERTASs": 110217,
   "PROMOSGERAISTJ": 40695,
-  "kleitechpromos": 143003,
+  "kleitechpromos": 143004,
   "bizoi_ofertas": 383644,
   "gtOFERTAS": 199909,
   "pcdofafapromo": 75765,
@@ -437,6 +437,35 @@
         "produto",
         "steady",
         "vin"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 107.0,
+      "t": 1798039663.642958,
+      "w": [
+        "120mm",
+        "4fymqh6jul",
+        "6fjren3wdx",
+        "air",
+        "amd",
+        "argb",
+        "b40",
+        "boreal",
+        "cooler",
+        "cupons",
+        "desta",
+        "dig",
+        "digital",
+        "https",
+        "intel",
+        "mach1",
+        "pagina",
+        "preto",
+        "produto",
+        "resgate",
+        "shopee",
+        "todos"
       ]
     }
   ]
