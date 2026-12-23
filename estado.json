@@ -1,15 +1,15 @@
 {
   "pichauofertas": 56285,
   "ofertaskabum": 9440,
-  "pelandobr": 106609,
+  "pelandobr": 106610,
   "cupons_desconto": 85520,
   "MerOliveira": 83150,
-  "_atualizado": "2026-12-23T15:42:41+00:00",
+  "_atualizado": "2026-12-23T15:43:32+00:00",
   "terabyteshopoficial": 132828,
   "OQMDVPROMO": 51312,
   "OQMDVCADEIRAS": 967,
   "TJGOFERTASs": 110225,
-  "PROMOSGERAISTJ": 40695,
+  "PROMOSGERAISTJ": 40696,
   "kleitechpromos": 143014,
   "bizoi_ofertas": 383644,
   "gtOFERTAS": 199911,
@@ -20,36 +20,6 @@
   "marcustechofertas": 1463,
   "ofertasbenevides": 110143,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 161.0,
-      "t": 1797997296.874649,
-      "w": [
-        "4qicguksjs",
-        "5av2f6j7kp",
-        "aquario",
-        "atx",
-        "cupons",
-        "desta",
-        "fans",
-        "fonte",
-        "gabinete",
-        "gamer",
-        "gb1784",
-        "hayom",
-        "https",
-        "mini",
-        "pagina",
-        "preto",
-        "produto",
-        "resgate",
-        "shopee",
-        "temperado",
-        "todos",
-        "tower",
-        "vidro"
-      ]
-    },
     {
       "p": "Fone de ouvido bom (marca confiável)",
       "v": 159.0,
@@ -474,6 +444,27 @@
         "shopee",
         "telegram",
         "todos"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 33.0,
+      "t": 1798040598.695845,
+      "w": [
+        "acabar",
+        "amazon",
+        "essa",
+        "https",
+        "inclinavel",
+        "momento",
+        "pelando",
+        "pode",
+        "pol",
+        "qualquer",
+        "stf",
+        "suporte",
+        "v6scl",
+        "vinik"
       ]
     }
   ]
