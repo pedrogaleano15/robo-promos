@@ -4,13 +4,13 @@
   "pelandobr": 106668,
   "cupons_desconto": 85531,
   "MerOliveira": 83191,
-  "_atualizado": "2026-12-23T22:15:51+00:00",
+  "_atualizado": "2026-12-23T22:16:25+00:00",
   "terabyteshopoficial": 132867,
   "OQMDVPROMO": 51326,
   "OQMDVCADEIRAS": 967,
   "TJGOFERTASs": 110244,
   "PROMOSGERAISTJ": 40703,
-  "kleitechpromos": 143115,
+  "kleitechpromos": 143116,
   "bizoi_ofertas": 383676,
   "gtOFERTAS": 200016,
   "pcdofafapromo": 75773,
@@ -657,6 +657,32 @@
         "prime",
         "produto",
         "vin"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 152.99,
+      "t": 1798064181.152323,
+      "w": [
+        "53mm",
+        "branco",
+        "drivers",
+        "eca89f",
+        "eioferta",
+        "gamer",
+        "h2002d",
+        "h2002wr",
+        "havit",
+        "headset",
+        "https",
+        "kabum",
+        "korujao",
+        "one",
+        "produto",
+        "ps4",
+        "vermelho",
+        "vin",
+        "xbox"
       ]
     }
   ]
