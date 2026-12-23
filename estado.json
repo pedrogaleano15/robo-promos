@@ -4,13 +4,13 @@
   "pelandobr": 106578,
   "cupons_desconto": 85514,
   "MerOliveira": 83070,
-  "_atualizado": "2026-12-23T12:09:27+00:00",
+  "_atualizado": "2026-12-23T12:10:35+00:00",
   "terabyteshopoficial": 132811,
   "OQMDVPROMO": 51295,
   "OQMDVCADEIRAS": 967,
-  "TJGOFERTASs": 110157,
+  "TJGOFERTASs": 110158,
   "PROMOSGERAISTJ": 40673,
-  "kleitechpromos": 142890,
+  "kleitechpromos": 142891,
   "bizoi_ofertas": 383611,
   "gtOFERTAS": 199790,
   "pcdofafapromo": 75749,
@@ -18,7 +18,7 @@
   "betechofertas": 61810,
   "marcustech": 30364,
   "marcustechofertas": 1463,
-  "ofertasbenevides": 110098,
+  "ofertasbenevides": 110100,
   "_enviados": [
     {
       "p": "SSD NVMe 1TB",
@@ -264,6 +264,42 @@
         "turbo",
         "video",
         "whatsapp"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 99.0,
+      "t": 1798027835.19256,
+      "w": [
+        "120mm",
+        "4fy468wzhs",
+        "6fi40spepg",
+        "aliexpress",
+        "argb",
+        "benevidespromobot",
+        "bot",
+        "controle",
+        "cupons",
+        "descontos",
+        "desktop",
+        "desta",
+        "fans",
+        "gabinete",
+        "gamer",
+        "https",
+        "kit",
+        "luz",
+        "ofertas",
+        "ofertasbenevides",
+        "pagina",
+        "pinos",
+        "resgate",
+        "rgb",
+        "rpm",
+        "shopee",
+        "silencioso",
+        "telegram",
+        "todos"
       ]
     }
   ]
