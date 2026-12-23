@@ -4,13 +4,13 @@
   "pelandobr": 106675,
   "cupons_desconto": 85534,
   "MerOliveira": 83195,
-  "_atualizado": "2026-12-23T23:40:48+00:00",
-  "terabyteshopoficial": 132873,
+  "_atualizado": "2026-12-23T23:41:26+00:00",
+  "terabyteshopoficial": 132874,
   "OQMDVPROMO": 51327,
   "OQMDVCADEIRAS": 969,
   "TJGOFERTASs": 110249,
   "PROMOSGERAISTJ": 40703,
-  "kleitechpromos": 143140,
+  "kleitechpromos": 143142,
   "bizoi_ofertas": 383680,
   "gtOFERTAS": 200029,
   "pcdofafapromo": 75777,
@@ -720,6 +720,33 @@
         "signature",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 32.0,
+      "t": 1798069280.333612,
+      "w": [
+        "1pswjwl",
+        "articulado",
+        "braco",
+        "cor",
+        "https",
+        "inclinavel",
+        "lcd",
+        "led",
+        "longo",
+        "meli",
+        "ofertaespecial",
+        "plasmas",
+        "polegadas",
+        "preto",
+        "produto",
+        "reforcado",
+        "regulavel",
+        "suporte",
+        "tri",
+        "universal"
       ]
     }
   ]
