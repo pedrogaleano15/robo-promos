@@ -4,13 +4,13 @@
   "pelandobr": 106729,
   "cupons_desconto": 85543,
   "MerOliveira": 83269,
-  "_atualizado": "2026-12-24T16:22:32+00:00",
+  "_atualizado": "2026-12-24T16:23:52+00:00",
   "terabyteshopoficial": 133046,
   "OQMDVPROMO": 51344,
   "OQMDVCADEIRAS": 971,
   "TJGOFERTASs": 110280,
   "PROMOSGERAISTJ": 40725,
-  "kleitechpromos": 143224,
+  "kleitechpromos": 143225,
   "bizoi_ofertas": 383700,
   "gtOFERTAS": 200033,
   "pcdofafapromo": 75802,
@@ -541,6 +541,31 @@
         "ouvido",
         "ruido",
         "samsung"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 129.0,
+      "t": 1798129423.067906,
+      "w": [
+        "4c3a5e",
+        "atx",
+        "branco",
+        "eioferta",
+        "fan",
+        "gabinete",
+        "gamer",
+        "gstorm",
+        "https",
+        "itx",
+        "kabum",
+        "micro",
+        "produto",
+        "rainbow",
+        "sentinel",
+        "temperado",
+        "vidro",
+        "vin"
       ]
     }
   ]
