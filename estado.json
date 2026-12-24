@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 56296,
+  "pichauofertas": 56297,
   "ofertaskabum": 9455,
   "pelandobr": 106757,
   "cupons_desconto": 85549,
   "MerOliveira": 83275,
-  "_atualizado": "2026-12-24T20:15:33+00:00",
+  "_atualizado": "2026-12-24T20:16:38+00:00",
   "terabyteshopoficial": 133065,
   "OQMDVPROMO": 51346,
   "OQMDVCADEIRAS": 971,
@@ -617,6 +617,26 @@
         "tower",
         "vidro",
         "vin"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 399.99,
+      "t": 1798143378.946539,
+      "w": [
+        "750w",
+        "acag",
+        "atx",
+        "bbr",
+        "cooler",
+        "fonte",
+        "gold",
+        "master",
+        "mpe",
+        "mwe",
+        "pichau",
+        "plus",
+        "preto"
       ]
     }
   ]
