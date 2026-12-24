@@ -4,8 +4,8 @@
   "pelandobr": 106713,
   "cupons_desconto": 85540,
   "MerOliveira": 83267,
-  "_atualizado": "2026-12-24T14:19:29+00:00",
-  "terabyteshopoficial": 133004,
+  "_atualizado": "2026-12-24T14:20:43+00:00",
+  "terabyteshopoficial": 133006,
   "OQMDVPROMO": 51341,
   "OQMDVCADEIRAS": 971,
   "TJGOFERTASs": 110274,
@@ -462,6 +462,35 @@
         "pro",
         "produto",
         "terabyteshop",
+        "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 189.99,
+      "t": 1798122026.440254,
+      "w": [
+        "adquira",
+        "agora",
+        "atx",
+        "fans",
+        "flux",
+        "flx50mabsf",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "live",
+        "mid",
+        "natal",
+        "partir",
+        "preto",
+        "produto",
+        "spectrum",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
         "www"
       ]
     }
