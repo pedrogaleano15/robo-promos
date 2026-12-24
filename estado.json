@@ -4,7 +4,7 @@
   "pelandobr": 106684,
   "cupons_desconto": 85537,
   "MerOliveira": 83215,
-  "_atualizado": "2026-12-24T01:01:31+00:00",
+  "_atualizado": "2026-12-24T01:02:41+00:00",
   "terabyteshopoficial": 132877,
   "OQMDVPROMO": 51327,
   "OQMDVCADEIRAS": 969,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 40703,
   "kleitechpromos": 143163,
   "bizoi_ofertas": 383680,
-  "gtOFERTAS": 200029,
+  "gtOFERTAS": 200031,
   "pcdofafapromo": 75782,
   "promotop": 264419,
   "betechofertas": 61846,
@@ -20,48 +20,6 @@
   "marcustechofertas": 1464,
   "ofertasbenevides": 110190,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 139.99,
-      "t": 1798030886.401398,
-      "w": [
-        "acegeek",
-        "gabinete",
-        "gamer",
-        "lateral",
-        "mini",
-        "rosa",
-        "shadow",
-        "tower",
-        "vidro"
-      ]
-    },
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 189.99,
-      "t": 1798030888.395597,
-      "w": [
-        "adquira",
-        "agora",
-        "atx",
-        "branco",
-        "fans",
-        "fonte",
-        "gabinete",
-        "gamer",
-        "gb1793",
-        "hayom",
-        "https",
-        "mid",
-        "partir",
-        "produto",
-        "temperado",
-        "terabyteshop",
-        "tower",
-        "vidro",
-        "www"
-      ]
-    },
     {
       "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
       "v": 1408.0,
