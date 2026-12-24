@@ -4,8 +4,8 @@
   "pelandobr": 106712,
   "cupons_desconto": 85540,
   "MerOliveira": 83261,
-  "_atualizado": "2026-12-24T13:30:41+00:00",
-  "terabyteshopoficial": 132949,
+  "_atualizado": "2026-12-24T13:31:35+00:00",
+  "terabyteshopoficial": 132953,
   "OQMDVPROMO": 51339,
   "OQMDVCADEIRAS": 971,
   "TJGOFERTASs": 110272,
@@ -20,28 +20,6 @@
   "marcustechofertas": 1465,
   "ofertasbenevides": 110211,
   "_enviados": [
-    {
-      "p": "Air cooler para processador",
-      "v": 117.0,
-      "t": 1798075476.583501,
-      "w": [
-        "120mm",
-        "494e0b",
-        "achadinho",
-        "air",
-        "alisius",
-        "argb",
-        "cooler",
-        "display",
-        "eioferta",
-        "gamer",
-        "https",
-        "husky",
-        "kabum",
-        "produto",
-        "vin"
-      ]
-    },
     {
       "p": "SSD NVMe 1TB",
       "v": 625.47,
@@ -321,6 +299,58 @@
         "virtual",
         "wireless",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 49.99,
+      "t": 1798119077.639229,
+      "w": [
+        "adquira",
+        "agora",
+        "articulado",
+        "https",
+        "live",
+        "monitores",
+        "natal",
+        "office",
+        "parede",
+        "partir",
+        "pistao",
+        "pol",
+        "produto",
+        "suporte",
+        "terabyteshop",
+        "titan",
+        "www",
+        "z105",
+        "z15w1m0k32inn10bn"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 59.99,
+      "t": 1798119078.265682,
+      "w": [
+        "adquira",
+        "agora",
+        "articulado",
+        "https",
+        "live",
+        "monitores",
+        "natal",
+        "office",
+        "parede",
+        "partir",
+        "pistao",
+        "pol",
+        "produto",
+        "suporte",
+        "terabyteshop",
+        "titan",
+        "www",
+        "z115",
+        "z11w1m0k32inn10bn"
       ]
     }
   ]
