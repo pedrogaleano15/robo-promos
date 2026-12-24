@@ -4,8 +4,8 @@
   "pelandobr": 106714,
   "cupons_desconto": 85540,
   "MerOliveira": 83267,
-  "_atualizado": "2026-12-24T14:32:33+00:00",
-  "terabyteshopoficial": 133022,
+  "_atualizado": "2026-12-24T14:33:29+00:00",
+  "terabyteshopoficial": 133027,
   "OQMDVPROMO": 51341,
   "OQMDVCADEIRAS": 971,
   "TJGOFERTASs": 110276,
@@ -520,6 +520,35 @@
         "produto",
         "terabyteshop",
         "wifi",
+        "www"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 499.99,
+      "t": 1798122797.269936,
+      "w": [
+        "adquira",
+        "agora",
+        "am5",
+        "amd",
+        "b650",
+        "b650m",
+        "battle",
+        "chipset",
+        "colorful",
+        "ddr5",
+        "https",
+        "live",
+        "mae",
+        "matx",
+        "natal",
+        "partir",
+        "placa",
+        "pro",
+        "produto",
+        "terabyteshop",
+        "v14",
         "www"
       ]
     }
