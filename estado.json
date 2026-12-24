@@ -4,12 +4,12 @@
   "pelandobr": 106713,
   "cupons_desconto": 85540,
   "MerOliveira": 83263,
-  "_atualizado": "2026-12-24T13:59:32+00:00",
-  "terabyteshopoficial": 132982,
+  "_atualizado": "2026-12-24T14:00:45+00:00",
+  "terabyteshopoficial": 132983,
   "OQMDVPROMO": 51341,
   "OQMDVCADEIRAS": 971,
   "TJGOFERTASs": 110273,
-  "PROMOSGERAISTJ": 40716,
+  "PROMOSGERAISTJ": 40717,
   "kleitechpromos": 143204,
   "bizoi_ofertas": 383696,
   "gtOFERTAS": 200033,
@@ -20,31 +20,6 @@
   "marcustechofertas": 1465,
   "ofertasbenevides": 110211,
   "_enviados": [
-    {
-      "p": "SSD NVMe 1TB",
-      "v": 625.47,
-      "t": 1798077077.268751,
-      "w": [
-        "10x",
-        "1tb",
-        "2500mb",
-        "3200mb",
-        "amazon",
-        "anuncio",
-        "b0cn3n3591",
-        "bless0ba",
-        "gravacao",
-        "https",
-        "juros",
-        "leitura",
-        "nvme",
-        "plus",
-        "sandisk",
-        "ssd",
-        "tag",
-        "www"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 178.5,
@@ -433,6 +408,33 @@
         "rs360",
         "terabyteshop",
         "unified",
+        "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 309.99,
+      "t": 1798120831.335535,
+      "w": [
+        "650w",
+        "a650bnl",
+        "adquira",
+        "agora",
+        "ativo",
+        "branca",
+        "bronze",
+        "fonte",
+        "https",
+        "live",
+        "mag",
+        "msi",
+        "natal",
+        "partir",
+        "pfc",
+        "plus",
+        "produto",
+        "terabyteshop",
+        "white",
         "www"
       ]
     }
