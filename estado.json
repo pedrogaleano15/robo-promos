@@ -4,7 +4,7 @@
   "pelandobr": 106684,
   "cupons_desconto": 85537,
   "MerOliveira": 83230,
-  "_atualizado": "2026-12-24T02:56:31+00:00",
+  "_atualizado": "2026-12-24T02:57:29+00:00",
   "terabyteshopoficial": 132877,
   "OQMDVPROMO": 51329,
   "OQMDVCADEIRAS": 969,
@@ -13,37 +13,13 @@
   "kleitechpromos": 143179,
   "bizoi_ofertas": 383680,
   "gtOFERTAS": 200031,
-  "pcdofafapromo": 75790,
+  "pcdofafapromo": 75791,
   "promotop": 264419,
   "betechofertas": 61846,
   "marcustech": 30373,
   "marcustechofertas": 1465,
   "ofertasbenevides": 110192,
   "_enviados": [
-    {
-      "p": "Fonte 650W+ 80 Plus",
-      "v": 251.0,
-      "t": 1798035336.247478,
-      "w": [
-        "750steady",
-        "750w",
-        "achadinho",
-        "ativo",
-        "bronze",
-        "eioferta",
-        "f653f8",
-        "fonte",
-        "https",
-        "kabum",
-        "mach1",
-        "pfc",
-        "plus",
-        "preto",
-        "produto",
-        "steady",
-        "vin"
-      ]
-    },
     {
       "p": "Air cooler para processador",
       "v": 107.0,
@@ -522,6 +498,34 @@
         "ssd",
         "tag",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 178.5,
+      "t": 1798081045.552514,
+      "w": [
+        "3vmoh2rmbf",
+        "acegeek",
+        "adm",
+        "alerta",
+        "bot",
+        "conferiu",
+        "criar",
+        "descontos",
+        "fafapromobot",
+        "fans",
+        "gabinete",
+        "gamer",
+        "geovani",
+        "https",
+        "manualmente",
+        "mini",
+        "nosso",
+        "ori",
+        "shopee",
+        "tower",
+        "valor"
       ]
     }
   ]
