@@ -4,7 +4,7 @@
   "pelandobr": 106700,
   "cupons_desconto": 85537,
   "MerOliveira": 83248,
-  "_atualizado": "2026-12-24T12:23:25+00:00",
+  "_atualizado": "2026-12-24T12:24:30+00:00",
   "terabyteshopoficial": 132885,
   "OQMDVPROMO": 51335,
   "OQMDVCADEIRAS": 971,
@@ -18,7 +18,7 @@
   "betechofertas": 61847,
   "marcustech": 30374,
   "marcustechofertas": 1465,
-  "ofertasbenevides": 110203,
+  "ofertasbenevides": 110204,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -224,6 +224,35 @@
         "tuf",
         "verao",
         "www"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 37.0,
+      "t": 1798115070.275221,
+      "w": [
+        "aliexpress",
+        "articulado",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "essentials",
+        "gaming",
+        "https",
+        "kabum",
+        "kbm",
+        "kesme100pt",
+        "monitor",
+        "monitores",
+        "ofertas",
+        "ofertasbenevides",
+        "ofertou",
+        "polegadas",
+        "presente",
+        "sdsq",
+        "sme100",
+        "suporte",
+        "telegram"
       ]
     }
   ]
