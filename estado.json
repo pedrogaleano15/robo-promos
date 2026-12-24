@@ -4,7 +4,7 @@
   "pelandobr": 106723,
   "cupons_desconto": 85543,
   "MerOliveira": 83269,
-  "_atualizado": "2026-12-24T15:25:31+00:00",
+  "_atualizado": "2026-12-24T15:26:36+00:00",
   "terabyteshopoficial": 133040,
   "OQMDVPROMO": 51342,
   "OQMDVCADEIRAS": 971,
@@ -15,44 +15,11 @@
   "gtOFERTAS": 200033,
   "pcdofafapromo": 75801,
   "promotop": 264437,
-  "betechofertas": 61856,
+  "betechofertas": 61857,
   "marcustech": 30379,
   "marcustechofertas": 1465,
   "ofertasbenevides": 110212,
   "_enviados": [
-    {
-      "p": "Ryzen 7 7800X3D / Ryzen 5 7600X3D",
-      "v": 1408.0,
-      "t": 1798082545.094973,
-      "w": [
-        "100001721wof",
-        "1ghz",
-        "6frkr7",
-        "7600x3d",
-        "96mb",
-        "adm",
-        "alerta",
-        "am5",
-        "amd",
-        "amdnatalino",
-        "cache",
-        "conferiu",
-        "criar",
-        "geovani",
-        "https",
-        "integrado",
-        "kabum",
-        "manualmente",
-        "nosso",
-        "nucleos",
-        "pcdofafa",
-        "processador",
-        "ryzen",
-        "threads",
-        "valor",
-        "video"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 109.99,
@@ -551,6 +518,29 @@
         "ouvido",
         "over",
         "tune"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 239.72,
+      "t": 1798125993.549752,
+      "w": [
+        "amzlink",
+        "az0qvwkrhsact",
+        "buds",
+        "cancelamento",
+        "core",
+        "fio",
+        "fone",
+        "galaxy",
+        "https",
+        "inteligente",
+        "interprete",
+        "limitadas",
+        "ofertas",
+        "ouvido",
+        "ruido",
+        "samsung"
       ]
     }
   ]
