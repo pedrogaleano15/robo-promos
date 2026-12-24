@@ -3,10 +3,10 @@
   "ofertaskabum": 9448,
   "pelandobr": 106684,
   "cupons_desconto": 85537,
-  "MerOliveira": 83235,
-  "_atualizado": "2026-12-24T03:06:25+00:00",
+  "MerOliveira": 83236,
+  "_atualizado": "2026-12-24T03:07:42+00:00",
   "terabyteshopoficial": 132877,
-  "OQMDVPROMO": 51331,
+  "OQMDVPROMO": 51333,
   "OQMDVCADEIRAS": 970,
   "TJGOFERTASs": 110259,
   "PROMOSGERAISTJ": 40703,
@@ -526,6 +526,29 @@
         "shopee",
         "tower",
         "valor"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 83.0,
+      "t": 1798081654.75393,
+      "w": [
+        "5leupy6q9s",
+        "5vxuch6cov",
+        "anuncio",
+        "bayou",
+        "cupons",
+        "f80",
+        "gas",
+        "https",
+        "mesa",
+        "monitor",
+        "north",
+        "pistao",
+        "resgate",
+        "shopee",
+        "suporte",
+        "todos"
       ]
     }
   ]
