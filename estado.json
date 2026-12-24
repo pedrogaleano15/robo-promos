@@ -4,11 +4,11 @@
   "pelandobr": 106713,
   "cupons_desconto": 85540,
   "MerOliveira": 83263,
-  "_atualizado": "2026-12-24T14:00:45+00:00",
-  "terabyteshopoficial": 132983,
+  "_atualizado": "2026-12-24T14:01:26+00:00",
+  "terabyteshopoficial": 132987,
   "OQMDVPROMO": 51341,
   "OQMDVCADEIRAS": 971,
-  "TJGOFERTASs": 110273,
+  "TJGOFERTASs": 110274,
   "PROMOSGERAISTJ": 40717,
   "kleitechpromos": 143204,
   "bizoi_ofertas": 383696,
@@ -435,6 +435,33 @@
         "produto",
         "terabyteshop",
         "white",
+        "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 279.99,
+      "t": 1798120876.599307,
+      "w": [
+        "650b",
+        "650w",
+        "adquira",
+        "agora",
+        "asrock",
+        "ativo",
+        "atx",
+        "bronze",
+        "fonte",
+        "https",
+        "live",
+        "natal",
+        "partir",
+        "pfc",
+        "plus",
+        "preto",
+        "pro",
+        "produto",
+        "terabyteshop",
         "www"
       ]
     }
