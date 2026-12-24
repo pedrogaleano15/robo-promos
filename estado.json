@@ -4,14 +4,14 @@
   "pelandobr": 106751,
   "cupons_desconto": 85549,
   "MerOliveira": 83272,
-  "_atualizado": "2026-12-24T19:11:28+00:00",
+  "_atualizado": "2026-12-24T19:12:28+00:00",
   "terabyteshopoficial": 133060,
   "OQMDVPROMO": 51346,
   "OQMDVCADEIRAS": 971,
   "TJGOFERTASs": 110284,
   "PROMOSGERAISTJ": 40736,
-  "kleitechpromos": 143241,
-  "bizoi_ofertas": 383707,
+  "kleitechpromos": 143242,
+  "bizoi_ofertas": 383712,
   "gtOFERTAS": 200033,
   "pcdofafapromo": 75803,
   "promotop": 264452,
@@ -591,6 +591,32 @@
         "terabyte",
         "vin",
         "wifi"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 185.0,
+      "t": 1798139541.801523,
+      "w": [
+        "5530f0",
+        "eioferta",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "kabum",
+        "kalkan",
+        "klk00039",
+        "matx",
+        "mid",
+        "midgard",
+        "preto",
+        "produto",
+        "temperado",
+        "tower",
+        "vidro",
+        "vin"
       ]
     }
   ]
