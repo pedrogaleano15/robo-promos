@@ -4,18 +4,18 @@
   "pelandobr": 106762,
   "cupons_desconto": 85555,
   "MerOliveira": 83278,
-  "_atualizado": "2026-12-25T00:04:32+00:00",
+  "_atualizado": "2026-12-25T00:05:28+00:00",
   "terabyteshopoficial": 133084,
   "OQMDVPROMO": 51349,
   "OQMDVCADEIRAS": 971,
   "TJGOFERTASs": 110286,
   "PROMOSGERAISTJ": 40740,
-  "kleitechpromos": 143260,
+  "kleitechpromos": 143261,
   "bizoi_ofertas": 383737,
   "gtOFERTAS": 200033,
   "pcdofafapromo": 75807,
   "promotop": 264455,
-  "betechofertas": 61882,
+  "betechofertas": 61883,
   "marcustech": 30379,
   "marcustechofertas": 1465,
   "ofertasbenevides": 110229,
@@ -663,6 +663,27 @@
         "produto",
         "ryzen",
         "vin"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 236.55,
+      "t": 1798157127.256711,
+      "w": [
+        "36h",
+        "aberto",
+        "amzlink",
+        "anker",
+        "az0bb1iw0xbwa",
+        "bluetooth",
+        "esportivo",
+        "fone",
+        "https",
+        "limitadas",
+        "ofertas",
+        "ouvido",
+        "soundcore",
+        "v20i"
       ]
     }
   ]
