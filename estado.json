@@ -1,11 +1,11 @@
 {
   "pichauofertas": 56314,
-  "ofertaskabum": 9475,
+  "ofertaskabum": 9476,
   "pelandobr": 106867,
   "cupons_desconto": 85599,
   "MerOliveira": 83357,
-  "_atualizado": "2026-12-26T21:00:36+00:00",
-  "terabyteshopoficial": 133192,
+  "_atualizado": "2026-12-26T21:01:25+00:00",
+  "terabyteshopoficial": 133193,
   "OQMDVPROMO": 51354,
   "OQMDVCADEIRAS": 974,
   "TJGOFERTASs": 110324,
@@ -361,6 +361,24 @@
         "tag",
         "valor",
         "www"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 377.77,
+      "t": 1798318875.937201,
+      "w": [
+        "650w",
+        "ativo",
+        "bn65a",
+        "bronze",
+        "cabo",
+        "fonte",
+        "mag",
+        "msi",
+        "pfc",
+        "plus",
+        "preto"
       ]
     }
   ]
