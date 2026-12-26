@@ -1,18 +1,18 @@
 {
-  "pichauofertas": 56308,
+  "pichauofertas": 56309,
   "ofertaskabum": 9469,
   "pelandobr": 106837,
   "cupons_desconto": 85587,
   "MerOliveira": 83313,
-  "_atualizado": "2026-12-26T13:30:46+00:00",
+  "_atualizado": "2026-12-26T13:31:48+00:00",
   "terabyteshopoficial": 133161,
   "OQMDVPROMO": 51353,
   "OQMDVCADEIRAS": 974,
   "TJGOFERTASs": 110309,
   "PROMOSGERAISTJ": 40788,
   "kleitechpromos": 143341,
-  "bizoi_ofertas": 383861,
-  "gtOFERTAS": 200078,
+  "bizoi_ofertas": 383862,
+  "gtOFERTAS": 200079,
   "pcdofafapromo": 75812,
   "promotop": 264472,
   "betechofertas": 61883,
@@ -20,26 +20,6 @@
   "marcustechofertas": 1465,
   "ofertasbenevides": 110236,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 189.99,
-      "t": 1798247664.397519,
-      "w": [
-        "38d5c6",
-        "atx",
-        "eioferta",
-        "flux",
-        "gabinete",
-        "gamer",
-        "https",
-        "mid",
-        "produto",
-        "spectrum",
-        "terabyte",
-        "tower",
-        "vin"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 109.99,
@@ -167,6 +147,24 @@
         "rapida",
         "tune",
         "variam"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 349.99,
+      "t": 1798291890.615742,
+      "w": [
+        "650w",
+        "aigo",
+        "darkflash",
+        "fonte",
+        "full",
+        "gold",
+        "modular",
+        "pichau",
+        "plus",
+        "pmt650a3",
+        "preto"
       ]
     }
   ]
