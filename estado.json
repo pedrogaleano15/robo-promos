@@ -4,13 +4,13 @@
   "pelandobr": 106888,
   "cupons_desconto": 85608,
   "MerOliveira": 83417,
-  "_atualizado": "2026-12-27T13:07:27+00:00",
+  "_atualizado": "2026-12-27T13:08:25+00:00",
   "terabyteshopoficial": 133222,
   "OQMDVPROMO": 51356,
   "OQMDVCADEIRAS": 976,
   "TJGOFERTASs": 110340,
   "PROMOSGERAISTJ": 40808,
-  "kleitechpromos": 143446,
+  "kleitechpromos": 143447,
   "bizoi_ofertas": 383975,
   "gtOFERTAS": 200200,
   "pcdofafapromo": 75845,
@@ -20,34 +20,6 @@
   "marcustechofertas": 1465,
   "ofertasbenevides": 110246,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 178.51,
-      "t": 1798333403.670635,
-      "w": [
-        "3vmoh2rmbf",
-        "acegeek",
-        "adm",
-        "alerta",
-        "bot",
-        "conferiu",
-        "criar",
-        "descontos",
-        "fafapromobot",
-        "fans",
-        "gabinete",
-        "gamer",
-        "geovani",
-        "https",
-        "manualmente",
-        "mini",
-        "nosso",
-        "ori",
-        "shopee",
-        "tower",
-        "valor"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 178.51,
@@ -139,6 +111,27 @@
         "sme100",
         "suporte",
         "valor"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 129.0,
+      "t": 1798376900.774153,
+      "w": [
+        "20d79e",
+        "atx",
+        "branco",
+        "eioferta",
+        "gabinete",
+        "gamer",
+        "gstorm",
+        "https",
+        "itx",
+        "kabum",
+        "micro",
+        "produto",
+        "sentinel",
+        "vin"
       ]
     }
   ]
