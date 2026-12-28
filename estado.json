@@ -1,11 +1,11 @@
 {
   "pichauofertas": 56325,
   "ofertaskabum": 9492,
-  "pelandobr": 107012,
+  "pelandobr": 107013,
   "cupons_desconto": 85642,
   "MerOliveira": 83536,
-  "_atualizado": "2026-12-28T17:00:38+00:00",
-  "terabyteshopoficial": 133302,
+  "_atualizado": "2026-12-28T17:01:31+00:00",
+  "terabyteshopoficial": 133304,
   "OQMDVPROMO": 51388,
   "OQMDVCADEIRAS": 978,
   "TJGOFERTASs": 110401,
@@ -13,7 +13,7 @@
   "kleitechpromos": 143614,
   "bizoi_ofertas": 384123,
   "gtOFERTAS": 200315,
-  "pcdofafapromo": 75877,
+  "pcdofafapromo": 75878,
   "promotop": 264516,
   "betechofertas": 61917,
   "marcustech": 30394,
@@ -348,6 +348,30 @@
         "temperado",
         "vidro",
         "vin"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 89.99,
+      "t": 1798477281.54488,
+      "w": [
+        "adquira",
+        "agora",
+        "articulado",
+        "https",
+        "mesa",
+        "monitores",
+        "office",
+        "partir",
+        "pistao",
+        "pol",
+        "produto",
+        "suporte",
+        "terabyteshop",
+        "titan",
+        "www",
+        "z100",
+        "z10t1m0k32inn10bn"
       ]
     }
   ]
