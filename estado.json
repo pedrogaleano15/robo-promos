@@ -3,20 +3,20 @@
   "ofertaskabum": 9490,
   "pelandobr": 106982,
   "cupons_desconto": 85633,
-  "MerOliveira": 83487,
-  "_atualizado": "2026-12-28T13:34:23+00:00",
+  "MerOliveira": 83489,
+  "_atualizado": "2026-12-28T13:35:30+00:00",
   "terabyteshopoficial": 133286,
   "OQMDVPROMO": 51381,
   "OQMDVCADEIRAS": 977,
   "TJGOFERTASs": 110388,
   "PROMOSGERAISTJ": 40835,
-  "kleitechpromos": 143568,
+  "kleitechpromos": 143569,
   "bizoi_ofertas": 384102,
-  "gtOFERTAS": 200273,
+  "gtOFERTAS": 200274,
   "pcdofafapromo": 75867,
   "promotop": 264508,
   "betechofertas": 61907,
-  "marcustech": 30393,
+  "marcustech": 30394,
   "marcustechofertas": 1465,
   "ofertasbenevides": 110291,
   "_enviados": [
@@ -261,6 +261,19 @@
         "produto",
         "steady",
         "vin"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 63.11,
+      "t": 1798464928.86477,
+      "w": [
+        "bluetooth",
+        "fio",
+        "fone",
+        "havit",
+        "ouvido",
+        "tw982"
       ]
     }
   ]
