@@ -4,13 +4,13 @@
   "pelandobr": 106995,
   "cupons_desconto": 85637,
   "MerOliveira": 83519,
-  "_atualizado": "2026-12-28T15:11:32+00:00",
+  "_atualizado": "2026-12-28T15:12:34+00:00",
   "terabyteshopoficial": 133295,
-  "OQMDVPROMO": 51386,
+  "OQMDVPROMO": 51387,
   "OQMDVCADEIRAS": 978,
   "TJGOFERTASs": 110393,
   "PROMOSGERAISTJ": 40838,
-  "kleitechpromos": 143595,
+  "kleitechpromos": 143597,
   "bizoi_ofertas": 384107,
   "gtOFERTAS": 200304,
   "pcdofafapromo": 75872,
@@ -18,7 +18,7 @@
   "betechofertas": 61912,
   "marcustech": 30394,
   "marcustechofertas": 1470,
-  "ofertasbenevides": 110303,
+  "ofertasbenevides": 110304,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -320,6 +320,34 @@
         "preto",
         "produto",
         "series"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 199.99,
+      "t": 1798470746.767024,
+      "w": [
+        "4fbfb5",
+        "atx",
+        "eioferta",
+        "fans",
+        "frontal",
+        "gabinete",
+        "galaxy",
+        "gamer",
+        "ggmn",
+        "glass",
+        "https",
+        "kabum",
+        "lateral",
+        "mini",
+        "mode",
+        "preto",
+        "produto",
+        "rise",
+        "temperado",
+        "vidro",
+        "vin"
       ]
     }
   ]
