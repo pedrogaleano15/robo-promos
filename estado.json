@@ -4,21 +4,21 @@
   "pelandobr": 107064,
   "cupons_desconto": 85651,
   "MerOliveira": 83568,
-  "_atualizado": "2026-12-28T23:47:25+00:00",
+  "_atualizado": "2026-12-28T23:48:26+00:00",
   "terabyteshopoficial": 133328,
   "OQMDVPROMO": 51395,
   "OQMDVCADEIRAS": 978,
   "TJGOFERTASs": 110429,
   "PROMOSGERAISTJ": 40860,
   "kleitechpromos": 143683,
-  "bizoi_ofertas": 384209,
-  "gtOFERTAS": 200412,
+  "bizoi_ofertas": 384211,
+  "gtOFERTAS": 200414,
   "pcdofafapromo": 75888,
   "promotop": 264538,
   "betechofertas": 61938,
   "marcustech": 30401,
   "marcustechofertas": 1495,
-  "ofertasbenevides": 110315,
+  "ofertasbenevides": 110317,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -506,6 +506,30 @@
         "ouvido",
         "ruido",
         "s35"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 173.4,
+      "t": 1798501703.038946,
+      "w": [
+        "4biceoj",
+        "amzn",
+        "anuncio",
+        "buds",
+        "cancelamento",
+        "core",
+        "estoque",
+        "fio",
+        "fone",
+        "galaxy",
+        "https",
+        "inteligente",
+        "interprete",
+        "ouvido",
+        "ruido",
+        "samsung",
+        "variam"
       ]
     }
   ]
