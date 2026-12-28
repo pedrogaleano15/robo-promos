@@ -1,24 +1,24 @@
 {
-  "pichauofertas": 56325,
+  "pichauofertas": 56326,
   "ofertaskabum": 9493,
   "pelandobr": 107023,
   "cupons_desconto": 85642,
   "MerOliveira": 83540,
-  "_atualizado": "2026-12-28T18:01:27+00:00",
+  "_atualizado": "2026-12-28T18:02:29+00:00",
   "terabyteshopoficial": 133307,
   "OQMDVPROMO": 51388,
   "OQMDVCADEIRAS": 978,
   "TJGOFERTASs": 110406,
   "PROMOSGERAISTJ": 40844,
   "kleitechpromos": 143623,
-  "bizoi_ofertas": 384134,
-  "gtOFERTAS": 200333,
+  "bizoi_ofertas": 384135,
+  "gtOFERTAS": 200334,
   "pcdofafapromo": 75880,
   "promotop": 264522,
   "betechofertas": 61920,
   "marcustech": 30394,
   "marcustechofertas": 1476,
-  "ofertasbenevides": 110311,
+  "ofertasbenevides": 110312,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -372,6 +372,25 @@
         "www",
         "z100",
         "z10t1m0k32inn10bn"
+      ]
+    },
+    {
+      "p": "Suporte duplo ou monitor + notebook",
+      "v": 219.99,
+      "t": 1798480936.904508,
+      "w": [
+        "articulado",
+        "bl01",
+        "monitores",
+        "pichau",
+        "pol",
+        "preto",
+        "pro",
+        "suporte",
+        "tms",
+        "tms180pro",
+        "zinnia",
+        "zno"
       ]
     }
   ]
