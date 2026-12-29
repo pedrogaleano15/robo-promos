@@ -1,10 +1,10 @@
 {
-  "pichauofertas": 56334,
-  "ofertaskabum": 9503,
-  "pelandobr": 107151,
+  "pichauofertas": 56335,
+  "ofertaskabum": 9504,
+  "pelandobr": 107152,
   "cupons_desconto": 85665,
   "MerOliveira": 83681,
-  "_atualizado": "2026-12-29T20:00:42+00:00",
+  "_atualizado": "2026-12-29T20:01:30+00:00",
   "terabyteshopoficial": 133550,
   "OQMDVPROMO": 51421,
   "OQMDVCADEIRAS": 983,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 40890,
   "kleitechpromos": 143835,
   "bizoi_ofertas": 384377,
-  "gtOFERTAS": 200613,
+  "gtOFERTAS": 200614,
   "pcdofafapromo": 75922,
   "promotop": 264573,
   "betechofertas": 61963,
@@ -849,6 +849,26 @@
         "tower",
         "vidro",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.99,
+      "t": 1798574474.868492,
+      "w": [
+        "40mm",
+        "6h9b8a",
+        "cloudx",
+        "core",
+        "drivers",
+        "gamer",
+        "headset",
+        "hyperx",
+        "pichau",
+        "preto",
+        "stinger",
+        "verde",
+        "xbox"
       ]
     }
   ]
