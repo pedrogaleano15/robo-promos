@@ -3,14 +3,14 @@
   "ofertaskabum": 9497,
   "pelandobr": 107108,
   "cupons_desconto": 85659,
-  "MerOliveira": 83640,
-  "_atualizado": "2026-12-29T14:43:22+00:00",
+  "MerOliveira": 83641,
+  "_atualizado": "2026-12-29T14:44:26+00:00",
   "terabyteshopoficial": 133353,
   "OQMDVPROMO": 51404,
   "OQMDVCADEIRAS": 981,
   "TJGOFERTASs": 110486,
   "PROMOSGERAISTJ": 40871,
-  "kleitechpromos": 143758,
+  "kleitechpromos": 143759,
   "bizoi_ofertas": 384294,
   "gtOFERTAS": 200518,
   "pcdofafapromo": 75913,
@@ -18,7 +18,7 @@
   "betechofertas": 61947,
   "marcustech": 30405,
   "marcustechofertas": 1495,
-  "ofertasbenevides": 110338,
+  "ofertasbenevides": 110339,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -168,6 +168,26 @@
         "pro",
         "terabyte",
         "vin"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 66.0,
+      "t": 1798555458.58408,
+      "w": [
+        "2g5lf21",
+        "ajustavel",
+        "anuncio",
+        "articulado",
+        "cor",
+        "dapon",
+        "https",
+        "meli",
+        "monitor",
+        "preto",
+        "resgate",
+        "suporte",
+        "vesa"
       ]
     }
   ]
