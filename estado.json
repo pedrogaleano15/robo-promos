@@ -4,8 +4,8 @@
   "pelandobr": 107145,
   "cupons_desconto": 85664,
   "MerOliveira": 83677,
-  "_atualizado": "2026-12-29T19:15:37+00:00",
-  "terabyteshopoficial": 133502,
+  "_atualizado": "2026-12-29T19:16:51+00:00",
+  "terabyteshopoficial": 133507,
   "OQMDVPROMO": 51421,
   "OQMDVCADEIRAS": 983,
   "TJGOFERTASs": 110507,
@@ -13,7 +13,7 @@
   "kleitechpromos": 143828,
   "bizoi_ofertas": 384370,
   "gtOFERTAS": 200599,
-  "pcdofafapromo": 75920,
+  "pcdofafapromo": 75921,
   "promotop": 264569,
   "betechofertas": 61961,
   "marcustech": 30407,
@@ -734,6 +734,34 @@
         "produto",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 189.99,
+      "t": 1798571794.716055,
+      "w": [
+        "adquira",
+        "agora",
+        "branco",
+        "brx",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "https",
+        "live",
+        "mid",
+        "partir",
+        "produto",
+        "r28w",
+        "temperado",
+        "terabyteshop",
+        "tower",
+        "vidro",
+        "white",
+        "www",
+        "xpectro"
       ]
     }
   ]
