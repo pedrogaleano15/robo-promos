@@ -4,15 +4,15 @@
   "pelandobr": 107109,
   "cupons_desconto": 85659,
   "MerOliveira": 83644,
-  "_atualizado": "2026-12-29T14:50:47+00:00",
+  "_atualizado": "2026-12-29T14:51:26+00:00",
   "terabyteshopoficial": 133353,
   "OQMDVPROMO": 51405,
   "OQMDVCADEIRAS": 981,
-  "TJGOFERTASs": 110488,
+  "TJGOFERTASs": 110489,
   "PROMOSGERAISTJ": 40871,
-  "kleitechpromos": 143763,
+  "kleitechpromos": 143764,
   "bizoi_ofertas": 384296,
-  "gtOFERTAS": 200521,
+  "gtOFERTAS": 200522,
   "pcdofafapromo": 75916,
   "promotop": 264555,
   "betechofertas": 61948,
@@ -20,34 +20,6 @@
   "marcustechofertas": 1495,
   "ofertasbenevides": 110342,
   "_enviados": [
-    {
-      "p": "Gabinete (para o PC novo)",
-      "v": 166.16,
-      "t": 1798512382.91593,
-      "w": [
-        "2laxocwif4",
-        "adm",
-        "aigo",
-        "alerta",
-        "bot",
-        "c196m",
-        "conferiu",
-        "criar",
-        "descontos",
-        "fafapromobot",
-        "gabinete",
-        "gamer",
-        "geovani",
-        "https",
-        "manualmente",
-        "mini",
-        "nosso",
-        "rgb",
-        "shopee",
-        "tower",
-        "valor"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 109.99,
@@ -188,6 +160,30 @@
         "resgate",
         "suporte",
         "vesa"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 173.0,
+      "t": 1798555882.072784,
+      "w": [
+        "4biceoj",
+        "amzn",
+        "anuncio",
+        "buds",
+        "cancelamento",
+        "core",
+        "estoque",
+        "fio",
+        "fone",
+        "galaxy",
+        "https",
+        "inteligente",
+        "interprete",
+        "ouvido",
+        "ruido",
+        "samsung",
+        "variam"
       ]
     }
   ]
