@@ -1,24 +1,24 @@
 {
   "pichauofertas": 56335,
   "ofertaskabum": 9505,
-  "pelandobr": 107157,
+  "pelandobr": 107158,
   "cupons_desconto": 85665,
   "MerOliveira": 83685,
-  "_atualizado": "2026-12-29T20:36:28+00:00",
+  "_atualizado": "2026-12-29T20:37:30+00:00",
   "terabyteshopoficial": 133557,
   "OQMDVPROMO": 51423,
   "OQMDVCADEIRAS": 983,
   "TJGOFERTASs": 110511,
   "PROMOSGERAISTJ": 40892,
-  "kleitechpromos": 143840,
-  "bizoi_ofertas": 384391,
-  "gtOFERTAS": 200629,
+  "kleitechpromos": 143841,
+  "bizoi_ofertas": 384392,
+  "gtOFERTAS": 200630,
   "pcdofafapromo": 75924,
   "promotop": 264574,
   "betechofertas": 61965,
   "marcustech": 30407,
   "marcustechofertas": 1499,
-  "ofertasbenevides": 110355,
+  "ofertasbenevides": 110356,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -869,6 +869,26 @@
         "stinger",
         "verde",
         "xbox"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 171.28,
+      "t": 1798576645.122883,
+      "w": [
+        "2mgcxtd",
+        "anuncio",
+        "controle",
+        "estoque",
+        "h390",
+        "headset",
+        "https",
+        "logitech",
+        "meli",
+        "microfone",
+        "usb",
+        "variam",
+        "volume"
       ]
     }
   ]
