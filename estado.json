@@ -1,10 +1,10 @@
 {
   "pichauofertas": 56331,
   "ofertaskabum": 9500,
-  "pelandobr": 107132,
+  "pelandobr": 107133,
   "cupons_desconto": 85661,
   "MerOliveira": 83667,
-  "_atualizado": "2026-12-29T17:54:28+00:00",
+  "_atualizado": "2026-12-29T17:55:33+00:00",
   "terabyteshopoficial": 133427,
   "OQMDVPROMO": 51410,
   "OQMDVCADEIRAS": 983,
@@ -12,7 +12,7 @@
   "PROMOSGERAISTJ": 40884,
   "kleitechpromos": 143800,
   "bizoi_ofertas": 384355,
-  "gtOFERTAS": 200557,
+  "gtOFERTAS": 200559,
   "pcdofafapromo": 75920,
   "promotop": 264564,
   "betechofertas": 61957,
@@ -461,6 +461,39 @@
         "temp",
         "terabyteshop",
         "www"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 159.0,
+      "t": 1798566929.330093,
+      "w": [
+        "003jrxxw",
+        "anuncio",
+        "aoferta",
+        "app",
+        "auricular",
+        "bluetooth",
+        "branco",
+        "buds",
+        "buds30",
+        "cancelamento",
+        "core",
+        "esportivo",
+        "estoque",
+        "fone",
+        "https",
+        "intra",
+        "magalu",
+        "microfone",
+        "net",
+        "ouvido",
+        "pelo",
+        "ruido",
+        "samsung",
+        "true",
+        "variam",
+        "wireless"
       ]
     }
   ]
