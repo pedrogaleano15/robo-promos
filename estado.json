@@ -4,8 +4,8 @@
   "pelandobr": 107246,
   "cupons_desconto": 85688,
   "MerOliveira": 83789,
-  "_atualizado": "2026-12-30T20:14:34+00:00",
-  "terabyteshopoficial": 133619,
+  "_atualizado": "2026-12-30T20:15:37+00:00",
+  "terabyteshopoficial": 133620,
   "OQMDVPROMO": 51437,
   "OQMDVCADEIRAS": 985,
   "TJGOFERTASs": 110569,
@@ -602,6 +602,29 @@
         "produto",
         "steady",
         "vin"
+      ]
+    },
+    {
+      "p": "Fone de ouvido bom (marca confiável)",
+      "v": 199.99,
+      "t": 1798661724.749214,
+      "w": [
+        "53mm",
+        "5mm",
+        "diomedes",
+        "drivers",
+        "gamer",
+        "h386",
+        "headset",
+        "https",
+        "preto",
+        "produto",
+        "redragon",
+        "terabyteshop",
+        "usb",
+        "usb35mm",
+        "virtual",
+        "www"
       ]
     }
   ]
