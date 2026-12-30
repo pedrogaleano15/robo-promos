@@ -4,13 +4,13 @@
   "pelandobr": 107191,
   "cupons_desconto": 85677,
   "MerOliveira": 83742,
-  "_atualizado": "2026-12-30T12:54:39+00:00",
+  "_atualizado": "2026-12-30T12:55:28+00:00",
   "terabyteshopoficial": 133582,
   "OQMDVPROMO": 51426,
   "OQMDVCADEIRAS": 984,
   "TJGOFERTASs": 110538,
   "PROMOSGERAISTJ": 40906,
-  "kleitechpromos": 143941,
+  "kleitechpromos": 143942,
   "bizoi_ofertas": 384510,
   "gtOFERTAS": 200744,
   "pcdofafapromo": 75943,
@@ -125,6 +125,25 @@
         "placa",
         "pro",
         "terabyte",
+        "vin"
+      ]
+    },
+    {
+      "p": "Kit upgrade Ryzen 7 5700X + placa AM4 (opção AM4)",
+      "v": 1309.0,
+      "t": 1798635323.597612,
+      "w": [
+        "5700x",
+        "a520m",
+        "cooler",
+        "eioferta",
+        "https",
+        "kit",
+        "mae",
+        "placa",
+        "ryzen",
+        "terabyte",
+        "upgrade",
         "vin"
       ]
     }
