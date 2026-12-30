@@ -1,18 +1,18 @@
 {
   "pichauofertas": 56341,
   "ofertaskabum": 9513,
-  "pelandobr": 107236,
+  "pelandobr": 107237,
   "cupons_desconto": 85688,
   "MerOliveira": 83786,
-  "_atualizado": "2026-12-30T18:42:35+00:00",
-  "terabyteshopoficial": 133612,
-  "OQMDVPROMO": 51433,
+  "_atualizado": "2026-12-30T18:43:28+00:00",
+  "terabyteshopoficial": 133613,
+  "OQMDVPROMO": 51435,
   "OQMDVCADEIRAS": 985,
   "TJGOFERTASs": 110563,
   "PROMOSGERAISTJ": 40917,
   "kleitechpromos": 144024,
   "bizoi_ofertas": 384662,
-  "gtOFERTAS": 200847,
+  "gtOFERTAS": 200848,
   "pcdofafapromo": 75954,
   "promotop": 264606,
   "betechofertas": 61996,
@@ -455,6 +455,29 @@
         "produto",
         "pwm",
         "terabyteshop",
+        "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 149.99,
+      "t": 1798656196.428451,
+      "w": [
+        "atx",
+        "fans",
+        "fonte",
+        "gabinete",
+        "gamer",
+        "gb1727",
+        "hayom",
+        "https",
+        "lateral",
+        "mid",
+        "preto",
+        "produto",
+        "terabyteshop",
+        "tower",
+        "vidro",
         "www"
       ]
     }
