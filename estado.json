@@ -4,8 +4,8 @@
   "pelandobr": 107305,
   "cupons_desconto": 85705,
   "MerOliveira": 83871,
-  "_atualizado": "2026-12-31T15:39:26+00:00",
-  "terabyteshopoficial": 133790,
+  "_atualizado": "2026-12-31T15:40:28+00:00",
+  "terabyteshopoficial": 133791,
   "OQMDVPROMO": 51457,
   "OQMDVCADEIRAS": 991,
   "TJGOFERTASs": 110613,
@@ -20,37 +20,6 @@
   "marcustechofertas": 1515,
   "ofertasbenevides": 110451,
   "_enviados": [
-    {
-      "p": "Air cooler para processador",
-      "v": 125.99,
-      "t": 1798686567.021253,
-      "w": [
-        "120mm",
-        "220w",
-        "adm",
-        "air",
-        "alerta",
-        "alisius",
-        "amd",
-        "argb",
-        "conferiu",
-        "cooler",
-        "criar",
-        "display",
-        "dmy3j7",
-        "gamer",
-        "geovani",
-        "hac500pt",
-        "https",
-        "husky",
-        "intel",
-        "kabum",
-        "manualmente",
-        "nosso",
-        "pcdofafa",
-        "valor"
-      ]
-    },
     {
       "p": "Gabinete (para o PC novo)",
       "v": 189.9,
@@ -531,6 +500,39 @@
         "ouvido",
         "ruido",
         "samsung"
+      ]
+    },
+    {
+      "p": "Placa-mãe AM5 (B650M/B850M/A620)",
+      "v": 870.99,
+      "t": 1798731616.491146,
+      "w": [
+        "alicerce",
+        "am5",
+        "amd",
+        "asrock",
+        "b650",
+        "b650m",
+        "build",
+        "chipset",
+        "ddr5",
+        "faltava",
+        "gabinete",
+        "https",
+        "lightning",
+        "mae",
+        "matx",
+        "nova",
+        "papel",
+        "placa",
+        "pro",
+        "produto",
+        "projeto",
+        "que",
+        "sair",
+        "terabyteshop",
+        "tira",
+        "www"
       ]
     }
   ]
