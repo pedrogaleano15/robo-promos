@@ -3,8 +3,8 @@
   "ofertaskabum": 9540,
   "pelandobr": 107391,
   "cupons_desconto": 85729,
-  "MerOliveira": 84076,
-  "_atualizado": "2027-01-01T18:11:25+00:00",
+  "MerOliveira": 84079,
+  "_atualizado": "2027-01-01T18:12:26+00:00",
   "terabyteshopoficial": 133843,
   "OQMDVPROMO": 51596,
   "OQMDVCADEIRAS": 997,
@@ -18,7 +18,7 @@
   "betechofertas": 62050,
   "marcustech": 30424,
   "marcustechofertas": 1515,
-  "ofertasbenevides": 110666,
+  "ofertasbenevides": 110672,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -508,6 +508,37 @@
         "shopee",
         "todos",
         "typhoon"
+      ]
+    },
+    {
+      "p": "Fonte 650W+ 80 Plus",
+      "v": 302.0,
+      "t": 1798827146.649179,
+      "w": [
+        "1d01s0n4sh0",
+        "750w",
+        "aliexpress",
+        "ativo",
+        "benevidespromobot",
+        "bkcbr",
+        "bot",
+        "bvmwxrxch",
+        "cabo",
+        "descontos",
+        "fixo",
+        "fonte",
+        "gold",
+        "https",
+        "kyber",
+        "kyber750g",
+        "ofertas",
+        "ofertasbenevides",
+        "pfc",
+        "plus",
+        "preta",
+        "shopee",
+        "telegram",
+        "xpg"
       ]
     }
   ]
