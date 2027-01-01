@@ -4,7 +4,7 @@
   "pelandobr": 107396,
   "cupons_desconto": 85732,
   "MerOliveira": 84087,
-  "_atualizado": "2027-01-01T18:50:30+00:00",
+  "_atualizado": "2027-01-01T18:51:30+00:00",
   "terabyteshopoficial": 133845,
   "OQMDVPROMO": 51596,
   "OQMDVCADEIRAS": 999,
@@ -18,7 +18,7 @@
   "betechofertas": 62050,
   "marcustech": 30425,
   "marcustechofertas": 1515,
-  "ofertasbenevides": 110679,
+  "ofertasbenevides": 110680,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -572,6 +572,32 @@
         "tudo",
         "upgrade",
         "www"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 540.0,
+      "t": 1798829490.358712,
+      "w": [
+        "1tb",
+        "aliexpress",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "gvxn",
+        "https",
+        "j12",
+        "kabum",
+        "kdnv1t",
+        "keepdata",
+        "leitura",
+        "ofertas",
+        "ofertasbenevides",
+        "ofertou",
+        "preto",
+        "ssd",
+        "telegram",
+        "turbo"
       ]
     }
   ]
