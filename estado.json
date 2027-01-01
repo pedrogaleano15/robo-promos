@@ -3,8 +3,8 @@
   "ofertaskabum": 9534,
   "pelandobr": 107351,
   "cupons_desconto": 85720,
-  "MerOliveira": 83932,
-  "_atualizado": "2027-01-01T03:42:27+00:00",
+  "MerOliveira": 83933,
+  "_atualizado": "2027-01-01T03:43:20+00:00",
   "terabyteshopoficial": 133818,
   "OQMDVPROMO": 51505,
   "OQMDVCADEIRAS": 991,
@@ -12,13 +12,13 @@
   "PROMOSGERAISTJ": 40962,
   "kleitechpromos": 144214,
   "bizoi_ofertas": 385160,
-  "gtOFERTAS": 201006,
+  "gtOFERTAS": 201007,
   "pcdofafapromo": 75991,
   "promotop": 264654,
   "betechofertas": 62050,
   "marcustech": 30416,
   "marcustechofertas": 1515,
-  "ofertasbenevides": 110518,
+  "ofertasbenevides": 110519,
   "_enviados": [
     {
       "p": "Fone de ouvido bom (marca confiável)",
@@ -222,6 +222,31 @@
         "shopee",
         "todos",
         "w9rsx4pzl"
+      ]
+    },
+    {
+      "p": "Suporte TV/monitor (parede ou preso na mesa)",
+      "v": 79.0,
+      "t": 1798775000.632906,
+      "w": [
+        "7vjbnxixds",
+        "aliexpress",
+        "bayou",
+        "benevidespromobot",
+        "bot",
+        "descontos",
+        "f80",
+        "gas",
+        "https",
+        "mesa",
+        "monitor",
+        "north",
+        "ofertas",
+        "ofertasbenevides",
+        "pistao",
+        "shopee",
+        "suporte",
+        "telegram"
       ]
     }
   ]
