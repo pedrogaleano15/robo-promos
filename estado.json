@@ -4,7 +4,7 @@
   "pelandobr": 107388,
   "cupons_desconto": 85729,
   "MerOliveira": 84066,
-  "_atualizado": "2027-01-01T17:44:22+00:00",
+  "_atualizado": "2027-01-01T17:45:25+00:00",
   "terabyteshopoficial": 133842,
   "OQMDVPROMO": 51592,
   "OQMDVCADEIRAS": 997,
@@ -16,7 +16,7 @@
   "pcdofafapromo": 75996,
   "promotop": 264669,
   "betechofertas": 62050,
-  "marcustech": 30421,
+  "marcustech": 30422,
   "marcustechofertas": 1515,
   "ofertasbenevides": 110659,
   "_enviados": [
@@ -415,6 +415,45 @@
         "site",
         "somente",
         "uso"
+      ]
+    },
+    {
+      "p": "SSD NVMe 1TB",
+      "v": 259.78,
+      "t": 1798825524.431495,
+      "w": [
+        "0x4",
+        "11ae03",
+        "1tb",
+        "256gb",
+        "aliexpress",
+        "anuncio",
+        "c3bfkpo7",
+        "canal",
+        "click",
+        "clique",
+        "codigo",
+        "desktop",
+        "disco",
+        "estado",
+        "https",
+        "interno",
+        "kootion",
+        "laptop",
+        "marcus",
+        "moedas",
+        "nvme",
+        "ofertas",
+        "partir",
+        "pcie",
+        "primeiro",
+        "solido",
+        "ssd",
+        "tech",
+        "usando",
+        "valor",
+        "versao",
+        "x15lite"
       ]
     }
   ]
