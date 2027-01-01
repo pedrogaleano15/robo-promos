@@ -4,13 +4,13 @@
   "pelandobr": 107391,
   "cupons_desconto": 85729,
   "MerOliveira": 84070,
-  "_atualizado": "2027-01-01T18:07:31+00:00",
+  "_atualizado": "2027-01-01T18:08:33+00:00",
   "terabyteshopoficial": 133843,
-  "OQMDVPROMO": 51593,
+  "OQMDVPROMO": 51596,
   "OQMDVCADEIRAS": 997,
-  "TJGOFERTASs": 110689,
+  "TJGOFERTASs": 110690,
   "PROMOSGERAISTJ": 40994,
-  "kleitechpromos": 144318,
+  "kleitechpromos": 144321,
   "bizoi_ofertas": 385244,
   "gtOFERTAS": 201073,
   "pcdofafapromo": 75997,
@@ -18,7 +18,7 @@
   "betechofertas": 62050,
   "marcustech": 30424,
   "marcustechofertas": 1515,
-  "ofertasbenevides": 110661,
+  "ofertasbenevides": 110663,
   "_enviados": [
     {
       "p": "Gabinete (para o PC novo)",
@@ -454,6 +454,60 @@
         "valor",
         "versao",
         "x15lite"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 107.0,
+      "t": 1798826898.529597,
+      "w": [
+        "120mm",
+        "1lizpypwb4",
+        "2lb6bom8zi",
+        "a60",
+        "air",
+        "amd",
+        "anuncio",
+        "argb",
+        "cooler",
+        "cupons",
+        "desta",
+        "https",
+        "intel",
+        "mach1",
+        "pagina",
+        "preto",
+        "resgate",
+        "shopee",
+        "todos",
+        "wind"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 139.0,
+      "t": 1798826899.285279,
+      "w": [
+        "120mm",
+        "1qeq0tjzyo",
+        "a60",
+        "air",
+        "amd",
+        "anuncio",
+        "argb",
+        "branco",
+        "cooler",
+        "cupons",
+        "desta",
+        "https",
+        "intel",
+        "mach1",
+        "pagina",
+        "qmiodnnaa",
+        "resgate",
+        "shopee",
+        "todos",
+        "typhoon"
       ]
     }
   ]
