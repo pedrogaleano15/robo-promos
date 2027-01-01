@@ -3,8 +3,8 @@
   "ofertaskabum": 9534,
   "pelandobr": 107354,
   "cupons_desconto": 85720,
-  "MerOliveira": 83973,
-  "_atualizado": "2027-01-01T11:34:20+00:00",
+  "MerOliveira": 83975,
+  "_atualizado": "2027-01-01T11:35:54+00:00",
   "terabyteshopoficial": 133823,
   "OQMDVPROMO": 51533,
   "OQMDVCADEIRAS": 995,
@@ -20,27 +20,6 @@
   "marcustechofertas": 1515,
   "ofertasbenevides": 110571,
   "_enviados": [
-    {
-      "p": "Fone de ouvido bom (marca confiável)",
-      "v": 129.73,
-      "t": 1798755621.006202,
-      "w": [
-        "2buytku",
-        "53mm",
-        "drivers",
-        "gamer",
-        "headset",
-        "https",
-        "lite",
-        "meli",
-        "microfone",
-        "preto",
-        "produto",
-        "redragon",
-        "removivel",
-        "zeus"
-      ]
-    },
     {
       "p": "SSD NVMe 1TB",
       "v": 656.0,
@@ -243,6 +222,40 @@
         "tuf",
         "voce",
         "www"
+      ]
+    },
+    {
+      "p": "Gabinete (para o PC novo)",
+      "v": 83.0,
+      "t": 1798803341.462484,
+      "w": [
+        "11ae01",
+        "adaptador",
+        "add",
+        "aliexpress",
+        "anuncio",
+        "app",
+        "argb",
+        "c3mrzc9o",
+        "c4twrve4",
+        "carrinho",
+        "click",
+        "controlador",
+        "divisor",
+        "gabinete",
+        "https",
+        "hub",
+        "ifpz8dh2",
+        "kebidumei",
+        "magnetica",
+        "moedas",
+        "pinos",
+        "portas",
+        "pwm",
+        "refrigeracao",
+        "site",
+        "succao",
+        "ventiladores"
       ]
     }
   ]
