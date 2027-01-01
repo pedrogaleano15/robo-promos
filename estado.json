@@ -4,11 +4,11 @@
   "pelandobr": 107355,
   "cupons_desconto": 85723,
   "MerOliveira": 84005,
-  "_atualizado": "2027-01-01T12:44:25+00:00",
+  "_atualizado": "2027-01-01T12:45:28+00:00",
   "terabyteshopoficial": 133827,
   "OQMDVPROMO": 51544,
   "OQMDVCADEIRAS": 995,
-  "TJGOFERTASs": 110655,
+  "TJGOFERTASs": 110656,
   "PROMOSGERAISTJ": 40978,
   "kleitechpromos": 144256,
   "bizoi_ofertas": 385162,
@@ -18,7 +18,7 @@
   "betechofertas": 62050,
   "marcustech": 30416,
   "marcustechofertas": 1515,
-  "ofertasbenevides": 110588,
+  "ofertasbenevides": 110590,
   "_enviados": [
     {
       "p": "SSD NVMe 1TB",
@@ -256,6 +256,41 @@
         "site",
         "succao",
         "ventiladores"
+      ]
+    },
+    {
+      "p": "Air cooler para processador",
+      "v": 63.0,
+      "t": 1798807528.423711,
+      "w": [
+        "120mm",
+        "17pa",
+        "8kqe2tzdvc",
+        "air",
+        "aliexpress",
+        "amd",
+        "argb",
+        "benevidespromobot",
+        "bot",
+        "cooler",
+        "cupons",
+        "descontos",
+        "desta",
+        "https",
+        "hyper",
+        "intel",
+        "master",
+        "ofertas",
+        "ofertasbenevides",
+        "pagina",
+        "preto",
+        "resgate",
+        "s4na",
+        "shopee",
+        "spectrum",
+        "telegram",
+        "todos",
+        "w9rqlkeop"
       ]
     }
   ]
